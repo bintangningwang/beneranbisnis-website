@@ -9,7 +9,7 @@ Website statis untuk beneranbisnis.id: belajar bangun bisnis produk digital dari
 - `paket.html` Paket & harga
 - `asisten.html` Asisten AI
 - `tentang.html` Tentang & FAQ
-- `lembar-kerja-615da2f4.html` Lembar kerja interaktif ebook *Buka Usaha Kok Nunggu Resign???* (khusus pembeli): 10 lembar (Bab 1–9 + Rencana 30 Hari), skor, umpan balik, laporan PDF, dan penawaran paket "Lanjutkan bisnismu dari 0"
+- `lembar-kerja-615da2f4.html` Lembar kerja interaktif ebook *Jangan Resign Dulu, Bisnis Itu Rumit?* (khusus pembeli): 10 lembar (Bab 1–9 + Rencana 30 Hari), skor, umpan balik, laporan PDF, dan penawaran paket "Lanjutkan bisnismu dari 0"
 
 ## Lembar kerja pembeli
 - Dibuka lewat link langsung, tanpa kode. Nama file sengaja acak dan tidak ditautkan dari halaman lain; bagikan link hanya lewat ebook dan pesan pengiriman Lynk.id.
