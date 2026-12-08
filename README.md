@@ -1,6 +1,6 @@
 # beneranbisnis.id
 
-Website statis untuk beneranbisnis.id: belajar bangun bisnis produk digital dari nol, tanpa modal besar dan tanpa resign.
+Website statis untuk beneranbisnis.id: belajar bangun bisnis dari nol, tanpa modal besar dan tanpa resign.
 
 ## Halaman
 - `index.html` Beranda
