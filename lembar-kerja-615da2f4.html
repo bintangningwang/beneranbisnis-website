@@ -299,7 +299,6 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
           <label class="choice"><input type="radio" name="model" value="po"><span><b>Pre-order terjadwal</b><small>Buka pesanan Senin–Kamis, produksi akhir pekan.</small></span></label>
           <label class="choice"><input type="radio" name="model" value="reseller"><span><b>Reseller / kurator produk</b><small>Fokus pemasaran dan pelayanan.</small></span></label>
           <label class="choice"><input type="radio" name="model" value="jasa"><span><b>Jasa keahlian</b><small>Desain, penulisan, pembukuan, konsultasi.</small></span></label>
-          <label class="choice"><input type="radio" name="model" value="digital"><span><b>Produk digital</b><small>Template, panduan, kelas rekaman.</small></span></label>
           <label class="choice"><input type="radio" name="model" value="toko"><span><b>Toko / kedai fisik</b><small>Buka setiap hari di lokasi sewa.</small></span></label>
         </div>
         <div class="note hidden" id="fb-model"></div>
@@ -599,7 +598,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     { j: 'Minggu 3 (Hari 15–21)', f: 'Buka pre-order perdana (kuota 10–15 pembeli), kirim pesan personal ke 20–30 kontak relevan, catat semua pesanan.', w: 'Selepas jam kantor (18.00–21.00)' },
     { j: 'Minggu 4 (Hari 22–30)', f: 'Produksi dan kirim di akhir pekan, kumpulkan testimoni jujur, rekap buku kas, evaluasi perbaikan batch ke-2.', w: 'Jumat malam, Sabtu & Minggu' }
   ];
-  var MODEL = { po: 'Pre-order terjadwal', reseller: 'Reseller / kurator produk', jasa: 'Jasa keahlian', digital: 'Produk digital', toko: 'Toko / kedai fisik' };
+  var MODEL = { po: 'Pre-order terjadwal', reseller: 'Reseller / kurator produk', jasa: 'Jasa keahlian', toko: 'Toko / kedai fisik' };
   var STATUS = { karyawan: 'Karyawan / pegawai', irt: 'Ibu rumah tangga', mahasiswa: 'Mahasiswa', freelance: 'Freelancer / pekerja lepas', lainnya: 'Lainnya' };
   var PADANAN = {
     karyawan: { gaji: 'gaji', tip: 'Ebook ini ditulis dari sudut pandang karyawan, jadi semua lembar bisa kamu isi apa adanya.', hint: 'Gaji bersih yang diterima tiap bulan.' },
@@ -771,7 +770,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     // bab 5
     var kr = (d.kriteria || []).length; $('out-ide').textContent = kr + '/4'; $('bar-ide').style.width = (kr * 25) + '%'; $('bar-ide').style.background = kr >= 3 ? '#013FF4' : kr === 2 ? '#CA8A04' : '#E11D48';
     var fmd = $('fb-model');
-    if (d.model) { fmd.classList.remove('hidden'); fmd.className = 'note ' + (d.model === 'toko' ? 'bad' : 'ok'); fmd.textContent = d.model === 'toko' ? 'Toko fisik sejak hari pertama adalah jebakan padat modal dan padat waktu. Coba mulai dari pre-order atau reseller, lalu buka toko saat tim sudah siap.' : 'Model ini ramah untuk pekerja: bisa dijalankan di luar jam kantor tanpa sewa tempat mahal.'; } else fmd.classList.add('hidden');
+    if (MODEL[d.model]) { fmd.classList.remove('hidden'); fmd.className = 'note ' + (d.model === 'toko' ? 'bad' : 'ok'); fmd.textContent = d.model === 'toko' ? 'Toko fisik sejak hari pertama adalah jebakan padat modal dan padat waktu. Coba mulai dari pre-order atau reseller, lalu buka toko saat tim sudah siap.' : 'Model ini ramah untuk pekerja: bisa dijalankan di luar jam kantor tanpa sewa tempat mahal.'; } else fmd.classList.add('hidden');
     // bab 6
     var kal = [d.b6_produk, d.b6_siapa && 'untuk ' + d.b6_siapa, d.b6_hasil && 'yang ingin ' + d.b6_hasil, d.b6_hambatan && 'tanpa ' + d.b6_hambatan].filter(Boolean).join(' ');
     $('out-kalimat').textContent = kal ? kal.charAt(0).toUpperCase() + kal.slice(1) + '.' : '-';
@@ -840,8 +839,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     area('bab-4', 'Bab 4 · Keuangan pribadi', s4, f.wajib ? 'Dana daruratmu menutup ' + (Math.round(f.bulan * 10) / 10).toLocaleString('id-ID') + ' bulan pengeluaran' + (f.gap ? ', kurang ' + rupiah(f.gap) + ' dari target.' : ', sudah memenuhi target.') + (len(d.rekening) ? '' : ' Segera tentukan rekening khusus usaha.') : 'Isi pengeluaran wajib dan dana darurat agar batas aman modal usahamu terlihat jelas.');
     // 5
     var kr = (d.kriteria || []).length;
-    var s5 = (len(d.b5_ide) ? 2 : 0) + kr + (d.model && d.model !== 'toko' ? 2 : 0) + (len(d.b5_p1) ? 1 : 0) + ((d.jebakan || []).length >= 2 ? 1 : 0);
-    area('bab-5', 'Bab 5 · Ide & model', s5, d.model === 'toko' ? 'Toko fisik di awal itu padat modal dan waktu. Pertimbangkan pre-order atau reseller dulu.' : 'Idemu memenuhi ' + kr + ' dari 4 kriteria ramah karyawan' + (d.model ? ' dengan model ' + MODEL[d.model].toLowerCase() + '.' : '.') + (kr < 3 ? ' Cari penyesuaian agar lebih fleksibel dan minim biaya tetap.' : ''));
+    var s5 = (len(d.b5_ide) ? 2 : 0) + kr + (MODEL[d.model] && d.model !== 'toko' ? 2 : 0) + (len(d.b5_p1) ? 1 : 0) + ((d.jebakan || []).length >= 2 ? 1 : 0);
+    area('bab-5', 'Bab 5 · Ide & model', s5, d.model === 'toko' ? 'Toko fisik di awal itu padat modal dan waktu. Pertimbangkan pre-order atau reseller dulu.' : 'Idemu memenuhi ' + kr + ' dari 4 kriteria ramah karyawan' + (MODEL[d.model] ? ' dengan model ' + MODEL[d.model].toLowerCase() + '.' : '.') + (kr < 3 ? ' Cari penyesuaian agar lebih fleksibel dan minim biaya tetap.' : ''));
     // 6
     var kuota = num(d.b6_kuota), kontak = num(d.b6_kontak);
     var s6 = (len(d.b6_mvp) ? 2 : 0) + (len(d.b6_produk) && len(d.b6_siapa) ? 2 : 0) + (kuota >= 5 && kuota <= 30 ? 2 : kuota ? 1 : 0) + (num(d.b6_harga) ? 1 : 0) + (kontak >= 20 ? 2 : kontak ? 1 : 0) + (d.sinyal ? 1 : 0);
@@ -885,8 +884,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     if (langkahList.length < 3) langkahList = langkahList.concat(['Jalankan Minggu 1 rencana 30 hari dan centang setiap minggu yang selesai.', 'Kumpulkan testimoni jujur dari pembeli pertama dan rekap buku kas setiap akhir pekan.', 'Buka lagi lembar ini setelah 30 hari dan bandingkan skormu.']).slice(0, 3);
 
     var rek = 'starter';
-    if (d.model === 'digital' || d.model === 'jasa') rek = 'pro';
-    if (total >= 80 && d.model !== 'digital') rek = 'lengkap';
+    if (d.model === 'jasa') rek = 'pro';
+    if (total >= 80) rek = 'lengkap';
     return { areas: A, total: total, level: level, warna: warna, judul: judul, ringkas: ringkas, langkah: langkahList, rek: rek, fin: f, hpp: h, resign: r, tj: tj, cp: cp };
   }
 
@@ -975,7 +974,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     }).join('');
     $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
     $('upsell-judul').textContent = h.total >= 55 ? 'Fondasimu sudah ada. Saatnya bangun bisnisnya.' : 'Biar langkah berikutnya tidak kamu jalani sendirian.';
-    var alasan = { starter: 'Cocok untukmu: ebook Mulai Bisnis Beneran dari Nol beserta lembar kerjanya, plus 20 prompt siap pakai untuk langkah berikutnya.', pro: 'Cocok untuk model ' + (MODEL[d.model] || 'digital').toLowerCase() + ': kamu dapat SOP dan hak jual ulang ebook, jadi bisa langsung punya produk untuk dijual.', lengkap: 'Skormu tinggi. Asisten AI dan pendampingan 1 bulan membantumu bergerak lebih cepat dari ide ke penjualan rutin.' };
+    var alasan = { starter: 'Cocok untukmu: ebook Mulai Bisnis Beneran dari Nol beserta lembar kerjanya, plus 20 prompt siap pakai untuk langkah berikutnya.', pro: (MODEL[d.model] ? 'Cocok untuk model ' + MODEL[d.model].toLowerCase() + ': ' : 'Cocok untukmu: ') + 'SOP Beneran Bisnis merapikan alur kerjamu, dan ebook 30 Hari Jualan Pertama menemanimu sampai 10 pembeli pertama.', lengkap: 'Skormu tinggi. Asisten AI dan pendampingan 1 bulan membantumu bergerak lebih cepat dari ide ke penjualan rutin.' };
     $('upsell-teks').textContent = 'Ebook ini membereskan pola pikir dan hitungan dasar. ' + alasan[h.rek];
     $('paket-list').innerHTML = PAKET.map(function (p) {
       return '<div class="pkg-card' + (p.id === h.rek ? ' rec' : '') + '">' + (p.id === h.rek ? '<span class="badge">Disarankan untukmu</span>' : '') + '<b style="font-size:17px">' + p.nama + '</b><span class="price">' + p.harga + '</span><ul>' + p.isi.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';
@@ -985,7 +984,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   function kesimpulan(d, h) {
     var f = h.fin, hp = h.hpp, r = h.resign, nm = d.nama ? '<b>' + esc(d.nama) + '</b>, ' : '', out = [];
     var ide = d.b5_p1 || d.b5_ide;
-    out.push(nm + (ide ? 'kamu siap menguji <b>' + esc(ide) + '</b>' + (d.model ? ' dengan model <b>' + MODEL[d.model].toLowerCase() + '</b>' : '') + ', ' : 'kamu sedang merintis usaha ') + 'memakai sekitar <b>' + (h.tj ? h.tj.toLocaleString('id-ID') : '0') + ' jam per minggu</b> ' + (d.status && d.status !== 'karyawan' ? 'di luar kewajiban utamamu' : 'di luar jam kerja') + ((d.integritas || []).length === 4 ? ' tanpa melanggar batas etika dan amanahmu.' : '. Masih ada pagar integritas yang perlu dijaga.'));
+    out.push(nm + (ide ? 'kamu siap menguji <b>' + esc(ide) + '</b>' + (MODEL[d.model] ? ' dengan model <b>' + MODEL[d.model].toLowerCase() + '</b>' : '') + ', ' : 'kamu sedang merintis usaha ') + 'memakai sekitar <b>' + (h.tj ? h.tj.toLocaleString('id-ID') : '0') + ' jam per minggu</b> ' + (d.status && d.status !== 'karyawan' ? 'di luar kewajiban utamamu' : 'di luar jam kerja') + ((d.integritas || []).length === 4 ? ' tanpa melanggar batas etika dan amanahmu.' : '. Masih ada pagar integritas yang perlu dijaga.'));
     if (f.wajib) out.push('Secara keuangan, dana daruratmu menutup <b>' + (Math.round(f.bulan * 10) / 10).toLocaleString('id-ID') + ' bulan</b> pengeluaran' + (f.gap ? ', kurang ' + rupiah(f.gap) + ' dari target. Karena itu modal uji coba sebaiknya diambil dari alokasi rutin ' + (f.alok ? rupiah(f.alok) + '/bulan' : 'gaji') + ', bukan dari dana darurat.' : ', sudah aman. Batas kerugian yang kamu relakan ' + (f.loss ? rupiah(f.loss) : 'belum ditentukan') + '.'));
     if (hp.hpp) out.push('Dengan HPP <b>' + rupiah(hp.hpp) + '</b> per unit, harga jual sehatmu <b>' + rupiah(Math.ceil(hp.jual / 500) * 500) + '</b>' + (hp.rencana && hp.rencana < hp.hpp * 1.3 ? ', sementara harga rencanamu ' + rupiah(hp.rencana) + ' masih terlalu tipis.' : ' dengan laba sekitar ' + rupiah(hp.laba) + ' per batch.'));
     out.push(r.persen >= 85 ? 'Indikator resign sudah terpenuhi (<b>' + r.persen + '%</b>). Jika memilih resign, lakukan dengan exit yang rapi dan bermartabat.' : 'Kesiapan resign baru <b>' + r.persen + '%</b>, jadi <b>belum saatnya resign</b>. Pertahankan ' + pad(d).gaji + ' sebagai investor pertamamu dan jalankan dua jalur dulu.');
