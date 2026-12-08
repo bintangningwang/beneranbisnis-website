@@ -525,8 +525,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     <p style="color:#CBD5E1" id="upsell-teks">Ebook ini membereskan pola pikir dan hitungan dasar. Paket belajar beneranbisnis.id menemanimu sampai punya produk dan pembeli pertama.</p>
     <div class="pkg" id="paket-list"></div>
     <div class="row">
-      <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0 sekarang</a>
-      <span style="font-size:14px;color:#94A3B8">Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Hubungi admin WhatsApp dengan bukti pembelian.</span>
+      <a class="btn btn-yellow" id="btn-upsell" href="paket.html#upgrade">Lanjutkan bisnismu dari 0 sekarang</a>
+      <span style="font-size:14px;color:#94A3B8">Kamu sudah punya Superlite, jadi cukup ambil produk upgrade: ke Starter Rp30rb, ke Pro Rp80rb, ke Lengkap Rp130rb.</span>
     </div>
   </div>
 
@@ -614,9 +614,9 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   var MEDIA = { buku: 'Buku kas khusus', sheet: 'Spreadsheet', web: 'Buku kas di halaman ini' };
   var GENGSI = { kantor: 'Takut teman kantor tahu', gaji: 'Takut dikira kurang gaji', ahli: 'Merasa belum cukup ahli', tolak: 'Takut ditolak' };
   var PAKET = [
-    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Ebook Mulai Bisnis Beneran dari Nol', 'Lembar kerja interaktif ebook tersebut', '20 template prompt bisnis'] },
-    { id: 'pro', nama: 'Pro (PLR)', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol', 'SOP Bisnis Digital', 'Ebook 30 Hari Jualan Pertama', '35 template prompt bisnis'] },
-    { id: 'lengkap', nama: 'Lengkap', harga: 'Rp149rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
+    { id: 'starter', nama: 'Starter', harga: 'Upgrade Rp30rb', isi: ['Ebook Mulai Bisnis Beneran dari Nol', 'Lembar kerja interaktif ebook tersebut', '20 template prompt bisnis'] },
+    { id: 'pro', nama: 'Pro (PLR)', harga: 'Upgrade Rp80rb', isi: ['Semua isi Starter', 'Hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol', 'SOP Bisnis Digital', 'Ebook 30 Hari Jualan Pertama', '35 template prompt bisnis'] },
+    { id: 'lengkap', nama: 'Lengkap', harga: 'Upgrade Rp130rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
   ];
 
   /* ---------- bangun elemen dinamis ---------- */
@@ -1059,7 +1059,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
       '<div data-pb="1" style="margin-top:8px;border:1.5px dashed #CA8A04;background:#FEFCE8;border-radius:8px;padding:8px 12px;font-size:9.5pt"><i>"Saya berjanji menjaga integritas penuh selama jam kerja kantor dan memanfaatkan waktu sisa setelah pulang kerja secara disiplin untuk membangun aset masa depan saya."</i><br><b>' + ((d.komitmen || []).length ? '✔ Disetujui' : '☐ Belum disetujui') + '</b>' + (d.ttd ? ' · Tanda tangan: <i style="font-size:12pt">' + esc(d.ttd) + '</i>' : '') + '</div>');
 
     var pk = PAKET.filter(function (p) { return p.id === h.rek; })[0];
-    o += '<div data-pb="1" style="margin-top:14px;background:#0A1B52;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FFD23F;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0 SEKARANG</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Disarankan untukmu: Paket ' + pk.nama + ' (' + pk.harga + ')</div><div style="font-size:9.5pt;color:#CBD5E1">' + pk.isi.join(' · ') + '. Paket lain: Starter Rp49rb, Pro Rp99rb, Lengkap Rp149rb. Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Lihat di bintangningwang.github.io/beneranbisnis-website/paket.html</div></div>';
+    o += '<div data-pb="1" style="margin-top:14px;background:#0A1B52;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FFD23F;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0 SEKARANG</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Disarankan untukmu: Paket ' + pk.nama + ' (' + pk.harga + ')</div><div style="font-size:9.5pt;color:#CBD5E1">' + pk.isi.join(' · ') + '. Karena sudah punya Superlite, cukup ambil produk upgrade: ke Starter Rp30rb, ke Pro Rp80rb, ke Lengkap Rp130rb. Lihat di bintangningwang.github.io/beneranbisnis-website/paket.html#upgrade</div></div>';
     o += '<div style="margin-top:10px;font-size:8pt;color:#78716C">Skor adalah alat refleksi pribadi berdasarkan jawabanmu, bukan jaminan keberhasilan usaha. Buka lagi laporan ini setelah 30 hari untuk melihat progresmu.</div></div>';
     return o;
   }
