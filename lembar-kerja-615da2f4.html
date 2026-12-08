@@ -120,10 +120,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
 <header style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0F172A; background: #FFFFFF; border-bottom: 1px solid #E7E5DF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
 <a href="index.html" style="display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: #0F172A; text-decoration: none"><span style="width: 34px; height: 34px; border-radius: 10px; background: #0F766E; color: #FACC15; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 800">bb</span><span>beneranbisnis<span style="color: #0F766E">.id</span></span></a>
-<nav aria-label="Menu utama" style="display: flex; flex-wrap: wrap; gap: 4px">
-<a href="index.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;color:#44403C;">Beranda</a><a href="katalog.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;background:#CCFBF1;color:#0F766E;">Belajar</a><a href="asisten.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;color:#44403C;">Asisten AI</a><a href="paket.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;color:#44403C;">Paket</a><a href="tentang.html" style="display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;color:#44403C;">Tentang</a>
-</nav>
-<a href="paket.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #0F172A; color: #FFFFFF; font-weight: 700; font-size: 15px; border-radius: 10px; text-decoration: none">Lihat Paket</a>
+<span style="font-size:13px;font-weight:700;color:#0F766E;background:#F0FDFA;padding:8px 12px;border-radius:999px">Lembar Kerja Pembeli</span>
 </div>
 </header>
 
@@ -134,7 +131,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   <div class="card" style="gap:16px;margin-bottom:20px;background:#0F766E;border-color:#0F766E;color:#FFFFFF">
     <span class="eyebrow" style="color:#FACC15">Khusus pembeli ebook</span>
     <h1 style="color:#FFFFFF">Lembar Kerja Interaktif<br><span style="color:#FACC15">Buka Usaha Kok Nunggu Resign???</span></h1>
-    <p style="color:#CCFBF1">Sepuluh lembar kerja yang mengikuti Bab 1 sampai Bab 9 dan Lampiran ebook. Hitungan dana darurat, HPP, harga jual, buku kas, dan kesiapan resign berjalan otomatis. Di akhir kamu mendapat skor, umpan balik, dan laporan PDF yang bisa diunduh.</p>
+    <p style="color:#CCFBF1">Sepuluh lembar kerja yang mengikuti Bab 1 sampai Bab 9 dan Lampiran ebook. Hitungan dana darurat, HPP, harga jual, buku kas, dan kesiapan resign berjalan otomatis. Setelah kesepuluh lembar terisi, kesimpulanmu langsung tampil lengkap dengan skor dan umpan balik, dan bisa diunduh sebagai laporan PDF.</p>
     <p style="color:#CCFBF1;font-size:14px">Jawaban tersimpan otomatis di browser perangkat ini saja, tidak dikirim ke mana pun. Kamu boleh mengisi bertahap, langsung lompat ke bab mana pun.</p>
   </div>
 </section>
@@ -148,7 +145,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     </div>
     <div class="progress" aria-hidden="true"><div id="progress-bar" style="width:0%"></div></div>
     <div class="steps" id="step-labels" role="tablist" aria-label="Pilih lembar kerja"></div>
-    <div class="row between small muted"><span id="lbl-isi">0 dari 10 lembar sudah terisi</span><button class="btn btn-ghost btn-sm" type="button" id="btn-hasil-atas">Lihat hasil sekarang</button></div>
+    <div class="row between small muted"><span id="lbl-isi">0 dari 10 lembar sudah terisi</span><span>Isi semua lembar untuk membuka kesimpulanmu</span></div>
   </div>
 
   <form id="form-lembar" class="card" novalidate autocomplete="off">
@@ -490,6 +487,12 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     </div>
   </div>
 
+  <div class="card" style="margin-top:20px;border:2px solid #0F766E">
+    <span class="eyebrow">Kesimpulan</span>
+    <h2>Gambaran usahamu saat ini</h2>
+    <div id="kesimpulan" style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.65"></div>
+  </div>
+
   <div class="card" style="margin-top:20px">
     <h2>Angka kunci usahamu</h2>
     <div class="calc" id="angka-kunci"></div>
@@ -505,19 +508,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     <ol class="clean" id="langkah"></ol>
   </div>
 
-  <div class="card" style="margin-top:20px;background:#0F172A;border-color:#0F172A;color:#FFFFFF" id="upsell">
-    <span class="eyebrow" style="color:#FACC15">Langkah selanjutnya</span>
-    <h2 id="upsell-judul" style="color:#FFFFFF">Fondasimu sudah ada. Saatnya bangun bisnisnya.</h2>
-    <p style="color:#CBD5E1" id="upsell-teks">Ebook ini membereskan pola pikir dan hitungan dasar. Paket belajar beneranbisnis.id menemanimu sampai punya produk dan pembeli pertama.</p>
-    <div class="pkg" id="paket-list"></div>
-    <div class="row">
-      <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0</a>
-      <span style="font-size:14px;color:#94A3B8">Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Hubungi admin WhatsApp dengan bukti pembelian.</span>
-    </div>
-  </div>
-
   <div class="card" style="margin-top:20px">
-    <h2>Unduh laporanmu</h2>
+    <h2>Unduh kesimpulanmu</h2>
     <p class="muted small">Laporan PDF berisi skor, umpan balik, angka keuangan, HPP, buku kas, rencana 30 hari, dan semua jawabanmu. Simpan dan buka lagi setelah 30 hari untuk mengevaluasi progres.</p>
     <div class="row">
       <button class="btn btn-yellow" type="button" id="btn-pdf">Unduh laporan PDF</button>
@@ -526,6 +518,17 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     </div>
     <div class="error" id="pdf-error" role="alert"></div>
   </div>
+  <div class="card" style="margin-top:20px;background:#0F172A;border-color:#0F172A;color:#FFFFFF" id="upsell">
+    <span class="eyebrow" style="color:#FACC15">Lembar kerjamu sudah lengkap · langkah selanjutnya</span>
+    <h2 id="upsell-judul" style="color:#FFFFFF">Fondasimu sudah ada. Saatnya bangun bisnisnya.</h2>
+    <p style="color:#CBD5E1" id="upsell-teks">Ebook ini membereskan pola pikir dan hitungan dasar. Paket belajar beneranbisnis.id menemanimu sampai punya produk dan pembeli pertama.</p>
+    <div class="pkg" id="paket-list"></div>
+    <div class="row">
+      <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0 sekarang</a>
+      <span style="font-size:14px;color:#94A3B8">Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Hubungi admin WhatsApp dengan bukti pembelian.</span>
+    </div>
+  </div>
+
 </section>
 
 </main>
@@ -538,7 +541,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
 <p style="margin: 0; font-size: 15px; line-height: 1.6">Belajar bangun bisnis produk digital dari nol, dengan cara yang jujur dan beneran jalan.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
-<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Menu</span><a href="katalog.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Belajar</a><a href="asisten.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Asisten AI</a><a href="paket.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Paket</a><a href="tentang.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Tentang &amp; FAQ</a></div>
+
 <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><span style="font-size: 15px">Instagram: [@beneranbisnis]</span><span style="font-size: 15px">TikTok: [@beneranbisnis]</span><span style="font-size: 15px">WhatsApp: [08xx-xxxx-xxxx]</span></div>
 </div>
 </div>
@@ -886,7 +889,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
       if (!el.name || el.name === 'tanggungan' || el.name === 'c_margin') return;
       if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) ada = true; } else if (el.value.trim()) ada = true;
     });
-    if (n === 8 && kas.length) ada = true;
+    if (n === 8 && kas.some(function (r) { return num(r.m) || num(r.k) || (r.d && r.d.indexOf('Setoran modal awal') !== 0); })) ada = true;
     return ada;
   }
   function tandaiTerisi() {
@@ -932,7 +935,16 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   });
 
   /* ---------- hasil ---------- */
+  function lembarKosong() { var k = []; for (var i = 1; i <= TOTAL; i++) if (!terisi(i)) k.push(i); return k; }
   function tampilHasil() {
+    var kosong = lembarKosong();
+    if (kosong.length) {
+      var nm = kosong.map(function (n) { return n < 10 ? 'Bab ' + n : 'Rencana 30 Hari'; });
+      bukaLangkah(kosong[0]);
+      $('form-error').textContent = 'Kesimpulan terbuka setelah semua lembar terisi. Masih kosong: ' + nm.join(', ') + '.';
+      return;
+    }
+    $('form-error').textContent = '';
     var d = ambilData(), h = nilai(d); dataTerakhir = d; hasilTerakhir = h; simpanLS(KUNCI, d);
     $('lembar').classList.add('hidden'); $('pembuka').classList.add('hidden'); $('hasil').classList.remove('hidden');
     try { history.replaceState(null, '', '#hasil'); } catch (e) {}
@@ -941,6 +953,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     $('ring-text').textContent = h.total;
     $('level-badge').textContent = h.level; $('level-badge').style.background = h.warna[0]; $('level-badge').style.color = h.warna[1];
     $('hasil-judul').textContent = h.judul; $('hasil-ringkas').textContent = h.ringkas;
+    $('kesimpulan').innerHTML = kesimpulan(d, h).map(function (k) { return '<p>' + k + '</p>'; }).join('');
     $('angka-kunci').innerHTML = angkaKunci(d, h).map(function (a) { return '<div class="line"><span>' + esc(a[0]) + '</span><b>' + esc(a[1]) + '</b></div>'; }).join('');
     $('umpan-balik').innerHTML = h.areas.map(function (a, i) {
       var r = a.skor / a.maks;
@@ -957,6 +970,16 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     }).join('');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
+  function kesimpulan(d, h) {
+    var f = h.fin, hp = h.hpp, r = h.resign, nm = d.nama ? '<b>' + esc(d.nama) + '</b>, ' : '', out = [];
+    var ide = d.b5_p1 || d.b5_ide;
+    out.push(nm + (ide ? 'kamu siap menguji <b>' + esc(ide) + '</b>' + (d.model ? ' dengan model <b>' + MODEL[d.model].toLowerCase() + '</b>' : '') + ', ' : 'kamu sedang merintis usaha ') + 'memakai sekitar <b>' + (h.tj ? h.tj.toLocaleString('id-ID') : '0') + ' jam per minggu</b> di luar jam kerja' + ((d.integritas || []).length === 4 ? ' tanpa melanggar batas etika kantor.' : '. Masih ada pagar integritas kantor yang perlu dijaga.'));
+    if (f.wajib) out.push('Secara keuangan, dana daruratmu menutup <b>' + (Math.round(f.bulan * 10) / 10).toLocaleString('id-ID') + ' bulan</b> pengeluaran' + (f.gap ? ', kurang ' + rupiah(f.gap) + ' dari target. Karena itu modal uji coba sebaiknya diambil dari alokasi rutin ' + (f.alok ? rupiah(f.alok) + '/bulan' : 'gaji') + ', bukan dari dana darurat.' : ', sudah aman. Batas kerugian yang kamu relakan ' + (f.loss ? rupiah(f.loss) : 'belum ditentukan') + '.'));
+    if (hp.hpp) out.push('Dengan HPP <b>' + rupiah(hp.hpp) + '</b> per unit, harga jual sehatmu <b>' + rupiah(Math.ceil(hp.jual / 500) * 500) + '</b>' + (hp.rencana && hp.rencana < hp.hpp * 1.3 ? ', sementara harga rencanamu ' + rupiah(hp.rencana) + ' masih terlalu tipis.' : ' dengan laba sekitar ' + rupiah(hp.laba) + ' per batch.'));
+    out.push(r.persen >= 85 ? 'Indikator resign sudah terpenuhi (<b>' + r.persen + '%</b>). Jika memilih resign, lakukan dengan exit yang rapi dan bermartabat.' : 'Kesiapan resign baru <b>' + r.persen + '%</b>, jadi <b>belum saatnya resign</b>. Pertahankan gaji sebagai investor pertamamu dan jalankan dua jalur dulu.');
+    out.push('Skor totalmu <b>' + h.total + '/100 (' + h.level.toLowerCase() + ')</b>. Fokus terdekat: ' + esc(h.langkah[0].replace(/ \(Lembar \d+\)\.?$/, '').toLowerCase()) + (d.r_mulai ? ', dimulai ' + tglID(d.r_mulai) + '.' : '.'));
+    return out;
+  }
   function angkaKunci(d, h) {
     var a = [];
     a.push(['Waktu usaha per minggu', h.tj ? h.tj.toLocaleString('id-ID') + ' jam' : '-']);
@@ -970,7 +993,6 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     return a;
   }
   $('btn-hasil').addEventListener('click', tampilHasil);
-  $('btn-hasil-atas').addEventListener('click', tampilHasil);
   $('umpan-balik').addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); bukaLangkah(idKeLangkah(a.getAttribute('href'))); });
   $('btn-edit').addEventListener('click', function () { bukaLangkah(1); });
   $('btn-reset').addEventListener('click', function () {
@@ -995,6 +1017,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     o += '<table style="width:100%;border-collapse:collapse"><tr><td style="width:110px;vertical-align:middle"><div style="width:92px;height:92px;border-radius:50%;border:8px solid ' + warnaBar(h.total / 100) + ';text-align:center;box-sizing:border-box;padding-top:18px"><div style="font-size:22pt;font-weight:bold;line-height:1">' + h.total + '</div><div style="font-size:8pt;color:#78716C">dari 100</div></div></td>' +
       '<td style="vertical-align:middle"><span style="display:inline-block;font-size:8.5pt;font-weight:bold;padding:3px 8px;border-radius:10px;background:' + h.warna[0] + ';color:' + h.warna[1] + '">' + h.level + '</span><div style="font-size:14pt;font-weight:bold;margin:4px 0">' + esc(h.judul) + '</div><div style="font-size:10pt;color:#44403C">' + esc(h.ringkas) + '</div></td></tr></table>';
 
+    o += blok('Kesimpulan', kesimpulan(d, h).map(function (k) { return '<p style="margin:0 0 5px;font-size:10pt">' + k + '</p>'; }).join(''));
     o += blok('Angka kunci', tabel(angkaKunci(d, h).map(function (a) { return [esc(a[0]), '<b>' + esc(a[1]) + '</b>']; })));
     o += '<div style="' + H2 + '">Skor &amp; umpan balik per bab</div>';
     h.areas.forEach(function (a) { var q = a.skor / a.maks; o += '<div data-pb="1" style="border:1px solid #E7E5DF;border-left:4px solid ' + warnaBar(q) + ';border-radius:6px;padding:6px 10px;margin-bottom:5px;page-break-inside:avoid"><div style="font-weight:bold;font-size:10pt">' + esc(a.judul) + ' <span style="font-weight:normal;color:' + warnaBar(q) + '">· ' + labelTag(q) + ' (' + a.skor + '/10)</span></div><div style="font-size:9.5pt;color:#44403C">' + esc(a.pesan) + '</div></div>'; });
@@ -1024,7 +1047,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
       '<div data-pb="1" style="margin-top:8px;border:1.5px dashed #CA8A04;background:#FEFCE8;border-radius:8px;padding:8px 12px;font-size:9.5pt"><i>"Saya berjanji menjaga integritas penuh selama jam kerja kantor dan memanfaatkan waktu sisa setelah pulang kerja secara disiplin untuk membangun aset masa depan saya."</i><br><b>' + ((d.komitmen || []).length ? '✔ Disetujui' : '☐ Belum disetujui') + '</b>' + (d.ttd ? ' · Tanda tangan: <i style="font-size:12pt">' + esc(d.ttd) + '</i>' : '') + '</div>');
 
     var pk = PAKET.filter(function (p) { return p.id === h.rek; })[0];
-    o += '<div data-pb="1" style="margin-top:14px;background:#0F172A;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FACC15;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Disarankan untukmu: Paket ' + pk.nama + ' (' + pk.harga + ')</div><div style="font-size:9.5pt;color:#CBD5E1">' + pk.isi.join(' · ') + '. Paket lain: Starter Rp49rb, Pro Rp99rb, Lengkap Rp149rb. Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Lihat di bintangningwang.github.io/beneranbisnis-website/paket.html</div></div>';
+    o += '<div data-pb="1" style="margin-top:14px;background:#0F172A;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FACC15;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0 SEKARANG</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Disarankan untukmu: Paket ' + pk.nama + ' (' + pk.harga + ')</div><div style="font-size:9.5pt;color:#CBD5E1">' + pk.isi.join(' · ') + '. Paket lain: Starter Rp49rb, Pro Rp99rb, Lengkap Rp149rb. Sudah beli ebook ini? Upgrade cukup bayar selisih harga. Lihat di bintangningwang.github.io/beneranbisnis-website/paket.html</div></div>';
     o += '<div style="margin-top:10px;font-size:8pt;color:#78716C">Skor adalah alat refleksi pribadi berdasarkan jawabanmu, bukan jaminan keberhasilan usaha. Buka lagi laporan ini setelah 30 hari untuk melihat progresmu.</div></div>';
     return o;
   }
