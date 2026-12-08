@@ -157,8 +157,9 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
       <div class="grid2">
         <div class="field"><label for="nama">Nama panggilan <span class="hint">(untuk laporan)</span></label><input id="nama" name="nama" type="text" maxlength="40" placeholder="Contoh: Rina"></div>
         <div class="field"><label for="status">Saat ini kamu sebagai apa?</label>
-          <select id="status" name="status"><option value="">Pilih salah satu</option><option value="karyawan">Karyawan / pegawai</option><option value="irt">Ibu rumah tangga</option><option value="mahasiswa">Mahasiswa</option><option value="lainnya">Lainnya</option></select></div>
+          <select id="status" name="status"><option value="">Pilih salah satu</option><option value="karyawan">Karyawan / pegawai</option><option value="irt">Ibu rumah tangga</option><option value="mahasiswa">Mahasiswa</option><option value="freelance">Freelancer / pekerja lepas</option><option value="lainnya">Lainnya</option></select></div>
       </div>
+      <div class="note info hidden" id="tip-status"></div>
       <div class="field">
         <span class="legend">Saat ini kamu lebih mirip siapa?</span>
         <div class="choices">
@@ -260,7 +261,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     <div class="step hidden" data-step="4" data-id="bab-4" data-label="Keuangan" data-judul="Bab 4 · Audit Finansial Pribadi">
       <div class="field" style="gap:4px"><span class="eyebrow">Lembar 4 · Bab 4 &amp; Lampiran 1</span><h2>Audit finansial pribadi &amp; modal dingin</h2></div>
       <div class="grid2">
-        <div class="field"><label for="gaji">Penghasilan bersih bulanan (Rp)</label><input id="gaji" name="gaji" type="number" min="0" step="50000" inputmode="numeric" placeholder="5000000"></div>
+        <div class="field"><label for="gaji">Penghasilan bersih bulanan (Rp)</label><span class="hint" id="hint-gaji">Gaji bersih yang diterima tiap bulan.</span><input id="gaji" name="gaji" type="number" min="0" step="50000" inputmode="numeric" placeholder="5000000"></div>
         <div class="field"><label for="wajib">Pengeluaran wajib bulanan (Rp)</label><input id="wajib" name="wajib" type="number" min="0" step="50000" inputmode="numeric" placeholder="3500000"><span class="hint">Kebutuhan pokok + cicilan.</span></div>
         <div class="field"><label for="darurat">Saldo dana darurat saat ini (Rp)</label><input id="darurat" name="darurat" type="number" min="0" step="50000" inputmode="numeric" placeholder="7000000"></div>
         <div class="field"><label for="tanggungan">Tanggungan</label><select id="tanggungan" name="tanggungan"><option value="3">Sendiri / tanpa tanggungan (3×)</option><option value="6">Punya tanggungan keluarga (6×)</option></select></div>
@@ -599,7 +600,15 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     { j: 'Minggu 4 (Hari 22–30)', f: 'Produksi dan kirim di akhir pekan, kumpulkan testimoni jujur, rekap buku kas, evaluasi perbaikan batch ke-2.', w: 'Jumat malam, Sabtu & Minggu' }
   ];
   var MODEL = { po: 'Pre-order terjadwal', reseller: 'Reseller / kurator produk', jasa: 'Jasa keahlian', digital: 'Produk digital', toko: 'Toko / kedai fisik' };
-  var STATUS = { karyawan: 'Karyawan / pegawai', irt: 'Ibu rumah tangga', mahasiswa: 'Mahasiswa', lainnya: 'Lainnya' };
+  var STATUS = { karyawan: 'Karyawan / pegawai', irt: 'Ibu rumah tangga', mahasiswa: 'Mahasiswa', freelance: 'Freelancer / pekerja lepas', lainnya: 'Lainnya' };
+  var PADANAN = {
+    karyawan: { gaji: 'gaji', tip: 'Ebook ini ditulis dari sudut pandang karyawan, jadi semua lembar bisa kamu isi apa adanya.', hint: 'Gaji bersih yang diterima tiap bulan.' },
+    irt: { gaji: 'pemasukan rumah tangga', tip: 'Baca "gaji" sebagai dana yang disepakati bersama pasangan (bukan uang belanja pokok), dan "jam kantor" sebagai waktu pengasuhan dan urusan rumah. Slot usaha terbaik biasanya saat anak tidur siang, sekolah, atau malam hari.', hint: 'Pemasukan rumah tangga yang kamu kelola per bulan.' },
+    mahasiswa: { gaji: 'uang saku', tip: 'Baca "gaji" sebagai sisa uang saku atau hasil kerja paruh waktu (jangan pakai dana kuliah atau beasiswa), dan "jam kantor" sebagai jadwal kuliah. Restu utamamu datang dari orang tua atau wali.', hint: 'Uang saku atau penghasilan kerja paruh waktu per bulan.' },
+    freelance: { gaji: 'rata-rata pemasukan proyek', tip: 'Karena pemasukanmu tidak tetap, pakai rata-rata 3–6 bulan terakhir sebagai "gaji" dan siapkan dana darurat lebih tebal (pilih 6× di Lembar 4). "Jam kantor"-mu adalah tenggat klien.', hint: 'Rata-rata pemasukan proyek per bulan (3–6 bulan terakhir).' },
+    lainnya: { gaji: 'pemasukan utama', tip: 'Baca "gaji" sebagai pemasukan utamamu saat ini, dan "jam kantor" sebagai kewajiban utama yang sedang kamu jalani.', hint: 'Pemasukan utama per bulan.' }
+  };
+  function pad(d) { return PADANAN[d.status] || PADANAN.karyawan; }
   var SINYAL = { belum: 'Belum diuji', hijau: 'Hijau', kuning: 'Kuning', merah: 'Merah' };
   var KANAL = { wa: 'WhatsApp Business', ig: 'Instagram', market: 'Marketplace', lain: 'Lainnya' };
   var MEDIA = { buku: 'Buku kas khusus', sheet: 'Spreadsheet', web: 'Buku kas di halaman ini' };
@@ -739,6 +748,9 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
       f.classList.remove('hidden'); f.className = 'fbq note ' + (v === 'ok' ? 'ok' : 'bad');
       f.textContent = v === 'ok' ? 'Betul. Itu cara pandang side-hustler tangguh: pisahkan fakta lapangan dari reaksi emosional.' : 'Ini jebakan pikiran pemula. Satu-dua kejadian bukan kesimpulan akhir. Catat perbaikannya, lalu lanjut.';
     });
+    var ts = $('tip-status');
+    if (d.status) { ts.classList.remove('hidden'); ts.textContent = pad(d).tip; } else ts.classList.add('hidden');
+    $('hint-gaji').textContent = pad(d).hint;
     // bab 3
     $('b3_benturan').classList.toggle('hidden', !(d.benturan === 'mungkin' || d.benturan === 'ya'));
     $('note-nonkantor').classList.toggle('hidden', !d.status || d.status === 'karyawan');
@@ -843,7 +855,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     area('bab-8', 'Bab 8 · Penjualan pertama', s8, (len(d.b8_pesan) ? 'Pesan penawaranmu lolos ' + cp + ' dari 5 cek. ' : 'Tulis draf pesan penawaran 3–4 kalimat. ') + (kas.length ? 'Buku kas sudah berisi ' + kas.length + ' transaksi.' : 'Catat transaksi pertama di buku kas, sekecil apa pun.'));
     // 9
     var s9 = (num(d.b9_laba) || d.b9_laba === '0' ? 2 : 0) + (d.b9_bulan !== '' ? 1 : 0) + r.dijawab + (len(d.b9_ekspansi) ? 2 : 0);
-    area('bab-9', 'Bab 9 · Kesiapan resign', s9, 'Kesiapan resign ' + r.persen + '%. ' + (r.persen >= 85 ? 'Indikator utama terpenuhi, rencanakan exit yang bermartabat.' : 'Belum saatnya resign. Tetap di dua jalur sampai laba stabil ≥ gaji selama 6 bulan.'));
+    area('bab-9', 'Bab 9 · Kesiapan resign', s9, 'Kesiapan resign ' + r.persen + '%. ' + (r.persen >= 85 ? 'Indikator utama terpenuhi, rencanakan exit yang bermartabat.' : 'Belum saatnya resign. Tetap di dua jalur sampai laba stabil ≥ ' + pad(d).gaji + ' selama 6 bulan.'));
     // 10
     var tgtIsi = [0, 1, 2, 3].filter(function (i) { return len(d['w' + i + '_target']); }).length;
     var s10 = (d.r_mulai ? 2 : 0) + tgtIsi + ((d.komitmen || []).length ? 2 : 0) + (len(d.ttd) ? 2 : 0);
@@ -976,7 +988,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     out.push(nm + (ide ? 'kamu siap menguji <b>' + esc(ide) + '</b>' + (d.model ? ' dengan model <b>' + MODEL[d.model].toLowerCase() + '</b>' : '') + ', ' : 'kamu sedang merintis usaha ') + 'memakai sekitar <b>' + (h.tj ? h.tj.toLocaleString('id-ID') : '0') + ' jam per minggu</b> di luar jam kerja' + ((d.integritas || []).length === 4 ? ' tanpa melanggar batas etika kantor.' : '. Masih ada pagar integritas kantor yang perlu dijaga.'));
     if (f.wajib) out.push('Secara keuangan, dana daruratmu menutup <b>' + (Math.round(f.bulan * 10) / 10).toLocaleString('id-ID') + ' bulan</b> pengeluaran' + (f.gap ? ', kurang ' + rupiah(f.gap) + ' dari target. Karena itu modal uji coba sebaiknya diambil dari alokasi rutin ' + (f.alok ? rupiah(f.alok) + '/bulan' : 'gaji') + ', bukan dari dana darurat.' : ', sudah aman. Batas kerugian yang kamu relakan ' + (f.loss ? rupiah(f.loss) : 'belum ditentukan') + '.'));
     if (hp.hpp) out.push('Dengan HPP <b>' + rupiah(hp.hpp) + '</b> per unit, harga jual sehatmu <b>' + rupiah(Math.ceil(hp.jual / 500) * 500) + '</b>' + (hp.rencana && hp.rencana < hp.hpp * 1.3 ? ', sementara harga rencanamu ' + rupiah(hp.rencana) + ' masih terlalu tipis.' : ' dengan laba sekitar ' + rupiah(hp.laba) + ' per batch.'));
-    out.push(r.persen >= 85 ? 'Indikator resign sudah terpenuhi (<b>' + r.persen + '%</b>). Jika memilih resign, lakukan dengan exit yang rapi dan bermartabat.' : 'Kesiapan resign baru <b>' + r.persen + '%</b>, jadi <b>belum saatnya resign</b>. Pertahankan gaji sebagai investor pertamamu dan jalankan dua jalur dulu.');
+    out.push(r.persen >= 85 ? 'Indikator resign sudah terpenuhi (<b>' + r.persen + '%</b>). Jika memilih resign, lakukan dengan exit yang rapi dan bermartabat.' : 'Kesiapan resign baru <b>' + r.persen + '%</b>, jadi <b>belum saatnya resign</b>. Pertahankan ' + pad(d).gaji + ' sebagai investor pertamamu dan jalankan dua jalur dulu.');
     out.push('Skor totalmu <b>' + h.total + '/100 (' + h.level.toLowerCase() + ')</b>. Fokus terdekat: ' + esc(h.langkah[0].replace(/ \(Lembar \d+\)\.?$/, '').toLowerCase()) + (d.r_mulai ? ', dimulai ' + tglID(d.r_mulai) + '.' : '.'));
     return out;
   }
