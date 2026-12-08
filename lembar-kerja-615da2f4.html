@@ -284,6 +284,21 @@ table.time input{padding:9px 10px}
     <ol class="clean" id="langkah"></ol>
   </div>
 
+  <div class="card" style="margin-top:20px;background:#0F172A;border-color:#0F172A;color:#FFFFFF">
+    <span class="eyebrow" style="color:#FACC15">Langkah selanjutnya</span>
+    <h2 id="upsell-judul" style="color:#FFFFFF">Pola pikirmu sudah siap. Saatnya bangun bisnisnya.</h2>
+    <p style="color:#CBD5E1">Ebook ini membereskan isi kepala. Paket belajar beneranbisnis.id menemanimu sampai punya produk dan pembeli pertama.</p>
+    <ul class="clean" style="color:#E2E8F0">
+      <li>Ebook <b style="color:#FFFFFF">Bisnis Digital dari Nol</b>: dari bingung mau jual apa sampai produk siap dijual</li>
+      <li>Ebook <b style="color:#FFFFFF">30 Hari Jualan Pertama</b>: langkah harian mendapatkan pembeli</li>
+      <li>Template konten, prompt AI, dan bimbingan WhatsApp 1-on-1</li>
+    </ul>
+    <div class="row">
+      <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0</a>
+      <span style="font-size:14px;color:#94A3B8">Paket mulai Rp99rb · sekali bayar</span>
+    </div>
+  </div>
+
   <div class="card" style="margin-top:20px">
     <h2>Simpan hasilmu</h2>
     <p class="muted small">Unduh laporan berisi semua jawaban, skor, dan umpan balik. Simpan dan buka lagi saat mengevaluasi progresmu setelah 90 hari.</p>
@@ -608,6 +623,7 @@ table.time input{padding:9px 10px}
         '<div class="bar"><div style="width:' + Math.round(r * 100) + '%;background:' + warnaBar(r) + '"></div></div><p class="muted small">' + a.pesan + '</p></div>';
     }).join('');
     $('checklist').innerHTML = h.checklist.map(function (c) { return '<div class="check"><b class="' + (c.ok ? 'y' : 'n') + '">' + (c.ok ? '✓' : '') + '</b><span>' + c.teks + '</span></div>'; }).join('');
+    $('upsell-judul').textContent = h.total >= 55 ? 'Pola pikirmu sudah siap. Saatnya bangun bisnisnya.' : 'Fondasi sudah dimulai. Biar langkah berikutnya tidak sendirian.';
     $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + l + '</li>'; }).join('');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -619,7 +635,7 @@ table.time input{padding:9px 10px}
     var tgl = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
     var s = 'font-family:Helvetica,Arial,sans-serif;color:#0F172A;font-size:11pt;line-height:1.5;';
     var th = 'text-align:left;padding:6px 8px;border-bottom:1px solid #E7E5DF;background:#F5F5F4;font-size:9.5pt;';
-    var td = 'padding:6px 8px;border-bottom:1px solid #E7E5DF;vertical-align:top;font-size:10pt;';
+    var td = 'padding:4px 8px;border-bottom:1px solid #E7E5DF;vertical-align:top;font-size:10pt;';
     var h2 = 'font-size:13pt;margin:18px 0 8px;color:#0F766E;';
     function baris(k, v) { return '<tr><td style="' + td + 'width:34%;color:#57534E">' + k + '</td><td style="' + td + '">' + (v ? esc(v) : '-') + '</td></tr>'; }
 
@@ -642,6 +658,7 @@ table.time input{padding:9px 10px}
 
     out += '<div data-pb="1" style="page-break-inside:avoid"><div style="' + h2 + '">Langkah berikutnya</div><ol style="margin:0;padding-left:18px;font-size:10pt">' + h.langkah.map(function (l) { return '<li style="margin:3px 0">' + l + '</li>'; }).join('') + '</ol></div>';
 
+    out += '<div data-pb="1" style="margin-top:12px;border:1.5px solid #FACC15;background:#FEFCE8;border-radius:8px;padding:10px 12px;font-size:10pt;page-break-inside:avoid"><b>Lanjutkan bisnismu dari 0.</b> Paket belajar berisi ebook Bisnis Digital dari Nol, 30 Hari Jualan Pertama, template, prompt AI, dan bimbingan WhatsApp. Lihat di beneranbisnis.id/paket.html</div>';
     out += '<div style="' + h2 + 'margin-top:24px">Jawabanmu</div><table style="width:100%;border-collapse:collapse">';
     out += baris('Status', status) + baris('Alasan berbisnis', d.alasan) + baris('Ketakutan jika resign', d.takut.filter(Boolean).join('; ')) +
       baris('Anggapan yang paling menahan', (MITOS[d.mitos] || {}).teks) + baris('Bantahan versiku', d.bantahan) +
@@ -654,7 +671,7 @@ table.time input{padding:9px 10px}
     HARI.forEach(function (hr, i) { out += '<tr><td style="' + td + '">' + hr + '</td><td style="' + td + '">' + (d.jam[i] ? d.jam[i].toLocaleString('id-ID') : '-') + '</td><td style="' + td + '">' + (d.rencana[i] ? esc(d.rencana[i]) : '-') + '</td></tr>'; });
     out += '<tr><td style="' + td + 'font-weight:bold">Total</td><td style="' + td + 'font-weight:bold">' + (Math.round(h.totalJam * 10) / 10).toLocaleString('id-ID') + ' jam</td><td style="' + td + '"></td></tr></table>';
 
-    out += '<div style="margin-top:18px;font-size:8.5pt;color:#78716C">Skor adalah alat refleksi pribadi berdasarkan jawabanmu, bukan penilaian peluang sukses bisnis. Buka lagi laporan ini setelah 90 hari untuk melihat progresmu.</div></div>';
+    out += '<div style="margin-top:14px;font-size:8.5pt;color:#78716C">Skor adalah alat refleksi pribadi berdasarkan jawabanmu, bukan penilaian peluang sukses bisnis. Buka lagi laporan ini setelah 90 hari untuk melihat progresmu.</div></div>';
     return out;
   }
 
