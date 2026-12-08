@@ -96,23 +96,8 @@ table.time input{padding:9px 10px}
 
 <main class="wrap">
 
-<!-- ============ GERBANG AKSES ============ -->
-<section id="gerbang" class="card" aria-labelledby="judul-gerbang">
-  <span class="eyebrow">Khusus pembeli ebook</span>
-  <h1 id="judul-gerbang">Lembar Kerja Interaktif</h1>
-  <p class="muted">Lembar kerja Bagian 1 dari ebook <b>Jangan Resign Dulu, Bisnis Itu Rumit?</b> Isi jawabanmu, dapatkan hasil dan umpan balik, lalu unduh sebagai PDF.</p>
-  <form id="form-kode" class="field" autocomplete="off">
-    <label for="kode">Kode akses</label>
-    <input id="kode" type="text" inputmode="text" placeholder="Contoh: XXX-XXXXX-XXXX" autocapitalize="characters" spellcheck="false">
-    <span class="hint">Kode akses ada di halaman lembar kerja ebook dan di email pembelian dari Lynk.id.</span>
-    <div class="error" id="kode-error" role="alert"></div>
-    <div class="row"><button class="btn btn-dark" type="submit">Buka lembar kerja</button></div>
-  </form>
-  <div class="note info">Belum punya ebooknya? <a href="katalog.html"><b>Lihat di katalog</b></a> dan dapatkan kode aksesnya setelah pembelian.</div>
-</section>
-
 <!-- ============ FORM BERTAHAP ============ -->
-<section id="lembar" class="hidden" aria-live="polite">
+<section id="lembar" aria-live="polite">
   <div class="card" style="gap:16px;margin-bottom:20px">
     <div class="row between">
       <div><span class="eyebrow">Lembar Kerja Bagian 1</span><h2 style="margin-top:4px">Siapkan Diri &amp; Mental</h2></div>
@@ -321,7 +306,7 @@ table.time input{padding:9px 10px}
 <p style="margin: 0; font-size: 15px; line-height: 1.6">Belajar bangun bisnis produk digital dari nol, dengan cara yang jujur dan beneran jalan.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 48px">
-<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Menu</span><a href="katalog.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Belajar</a><a href="asisten.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Asisten AI</a><a href="paket.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Paket</a><a href="tentang.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Tentang &amp; FAQ</a><a href="lembar-kerja.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Lembar Kerja Pembeli</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Menu</span><a href="katalog.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Belajar</a><a href="asisten.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Asisten AI</a><a href="paket.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Paket</a><a href="tentang.html" style="color: #CBD5E1; text-decoration: none; font-size: 15px">Tentang &amp; FAQ</a></div>
 <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><span style="font-size: 15px">Instagram: [@beneranbisnis]</span><span style="font-size: 15px">TikTok: [@beneranbisnis]</span><span style="font-size: 15px">WhatsApp: [08xx-xxxx-xxxx]</span></div>
 </div>
 </div>
@@ -339,16 +324,6 @@ table.time input{padding:9px 10px}
 (function () {
   'use strict';
 
-  /* ------------------------------------------------------------
-     PENGATURAN
-     Kode akses tidak disimpan di file ini, hanya sidik jarinya (hash SHA-256).
-     Untuk mengganti kode: hitung SHA-256 dari teks "beneranbisnis|KODEBARU"
-     (huruf besar) lalu tempel di daftar HASH_KODE. Bisa lebih dari satu kode.
-  ------------------------------------------------------------ */
-  var HASH_KODE = [
-    '3ab7e75b5431191536648a667c9a4b98d0bf9e0dab1c56d3fa3abda7ec25749c'
-  ];
-  var KUNCI_AKSES = 'bb_lk1_akses';
   var KUNCI_DATA = 'bb_lk1_jawaban';
   var HARI = ['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu', 'Minggu'];
   var TOTAL_LANGKAH = 5;
@@ -368,34 +343,10 @@ table.time input{padding:9px 10px}
   function rupiah(n) { return 'Rp' + Math.round(n).toLocaleString('id-ID'); }
   function angka(v) { var n = parseFloat(String(v).replace(',', '.')); return isFinite(n) && n > 0 ? n : 0; }
 
-  /* ---------- gerbang akses ---------- */
-  function normalisasi(k) { return k.toUpperCase().replace(/\s+/g, ''); }
-
-  function sha256(teks) {
-    if (!(window.crypto && crypto.subtle)) return Promise.reject(new Error('no-crypto'));
-    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(teks)).then(function (buf) {
-      return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
-    });
-  }
-
   function bukaLembar() {
-    $('gerbang').classList.add('hidden');
     var data = muatData();
     if (data && data.selesai) { tampilkanHasil(); } else { $('lembar').classList.remove('hidden'); tampilkanLangkah(langkah); }
   }
-
-  $('form-kode').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var kode = normalisasi($('kode').value);
-    $('kode-error').textContent = '';
-    if (!kode) { $('kode-error').textContent = 'Masukkan kode aksesmu dulu.'; return; }
-    sha256('beneranbisnis|' + kode).then(function (h) {
-      if (HASH_KODE.indexOf(h) !== -1) { simpan(KUNCI_AKSES, h); bukaLembar(); }
-      else { $('kode-error').textContent = 'Kode belum cocok. Periksa lagi huruf dan tanda strip, sesuai yang tertulis di ebook.'; }
-    }, function () {
-      $('kode-error').textContent = 'Browser ini tidak mendukung pemeriksaan kode. Coba buka dengan Chrome atau Safari versi terbaru.';
-    });
-  });
 
   /* ---------- tabel waktu ---------- */
   var tbody = $('tabel-waktu');
@@ -645,7 +596,7 @@ table.time input{padding:9px 10px}
   function tampilkanHasil() {
     var d = muatData() || bacaForm();
     var h = nilai(d); hasilTerakhir = h; dataTerakhir = d;
-    $('lembar').classList.add('hidden'); $('gerbang').classList.add('hidden'); $('hasil').classList.remove('hidden');
+    $('lembar').classList.add('hidden'); $('hasil').classList.remove('hidden');
     $('level-badge').textContent = h.level; $('level-badge').style.background = h.warna[0]; $('level-badge').style.color = h.warna[1];
     $('hasil-judul').textContent = h.judul; $('hasil-ringkas').innerHTML = h.ringkas;
     $('ring-text').textContent = h.total;
@@ -757,7 +708,7 @@ table.time input{padding:9px 10px}
   /* ---------- mulai ---------- */
   var awal = muatData();
   if (awal) { isiForm(awal); langkah = awal.langkah || 1; }
-  if (HASH_KODE.indexOf(ambil(KUNCI_AKSES)) !== -1) { bukaLembar(); } else { tampilkanLangkah(langkah); }
+  bukaLembar();
 })();
 </script>
 </body>
