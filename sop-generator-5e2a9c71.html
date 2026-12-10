@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOP Generator - SOP Beneran Bisnis | beneranbisnis.id</title>
+<meta name="description" content="SOP Generator khusus pembeli ebook SOP Beneran Bisnis">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#FAFAF7}
+a{color:#013FF4}a:hover{color:#0032C4}
+*{box-sizing:border-box}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+.card{background:#FFFFFF;border:1px solid #E7E5DF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.06em;color:#013FF4;text-transform:uppercase}
+h1{margin:0;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.1}
+h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-.3px;line-height:1.25}
+h3{margin:0;font-size:17px;font-weight:700}
+p{margin:0;line-height:1.6}
+.muted{color:#57534E}.small{font-size:14px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.legend{font-weight:700;font-size:15px;line-height:1.45}
+.hint{font-size:13px;color:#78716C;line-height:1.5;font-weight:500}
+input[type=text],input[type=date],textarea,select{font:inherit;font-size:16px;color:#0A1B52;background:#FFFFFF;border:1.5px solid #D6D3D1;border-radius:12px;padding:12px 14px;width:100%}
+textarea{min-height:76px;resize:vertical;line-height:1.5}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-shadow:0 0 0 3px #D9E3FF}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.choice{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #E7E5DF;border-radius:14px;padding:14px;cursor:pointer;font-size:15px;line-height:1.45;background:#FFFFFF;font-weight:600}
+.choice:has(input:checked){border-color:#013FF4;background:#EEF3FF}
+.choice input{margin-top:3px;accent-color:#013FF4;width:18px;height:18px;flex:none}
+.choice small{display:block;color:#78716C;font-size:13px;margin-top:2px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;border:0;cursor:pointer;text-decoration:none}
+.btn-sm{min-height:40px;padding:0 14px;font-size:14px;border-radius:10px}
+.btn-dark{background:#0A1B52;color:#FFFFFF}
+.btn-yellow{background:#FFD23F;color:#0A1B52;font-weight:800}
+.btn-blue{background:#013FF4;color:#FFFFFF}
+.btn-ghost{background:transparent;color:#44403C;border:1.5px solid #D6D3D1}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.55}
+.note.info{background:#EFF6FF;color:#1E3A8A}
+.note.ok{background:#F0FDF4;color:#166534}
+.note.warn{background:#FFF7ED;color:#9A3412}
+.hidden{display:none!important}
+.num{display:inline-flex;width:30px;height:30px;border-radius:9px;background:#013FF4;color:#FFD23F;align-items:center;justify-content:center;font-weight:800;font-size:15px;flex:none}
+.sec-head{display:flex;gap:12px;align-items:center}
+.tpl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.tpl button{font:inherit;text-align:left;background:#FFFFFF;border:1.5px solid #E7E5DF;border-radius:14px;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:4px;position:relative}
+.tpl button:hover{border-color:#013FF4}
+.tpl button.on{border-color:#013FF4;background:#EEF3FF}
+.tpl b{color:#0A1B52;font-size:15px;line-height:1.35}
+.tpl span{font-size:13px;color:#78716C;line-height:1.45}
+.tpl em{font-style:normal;align-self:flex-start;font-size:11px;font-weight:800;background:#FFD23F;color:#0A1B52;padding:3px 8px;border-radius:999px;margin-bottom:2px}
+.tpl i{font-style:normal;align-self:flex-start;font-size:11px;font-weight:800;background:#DCFCE7;color:#166534;padding:3px 8px;border-radius:999px;margin-bottom:2px}
+.editor{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:900px){.editor{grid-template-columns:1fr}}
+.box5{display:flex;flex-direction:column;gap:6px}
+.box5 .lbl{display:flex;gap:8px;align-items:center;font-weight:800;font-size:15px;color:#0A1B52}
+.box5 .lbl b{display:inline-flex;width:24px;height:24px;border-radius:7px;background:#FFD23F;color:#0A1B52;align-items:center;justify-content:center;font-size:13px}
+.steps{display:flex;flex-direction:column;gap:8px}
+.st{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:start}
+.st .n{width:28px;height:28px;border-radius:8px;background:#EEF3FF;color:#013FF4;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:9px}
+.st textarea{min-height:48px;padding:10px 12px;font-size:15px;overflow:hidden;resize:none}
+.st .tools{display:flex;flex-direction:column;gap:2px;margin-top:4px}
+.st .tools button{background:none;border:1px solid #E7E5DF;border-radius:7px;width:30px;height:24px;cursor:pointer;color:#57534E;font-size:12px;line-height:1}
+.st .tools button:hover{border-color:#013FF4;color:#013FF4}
+.st .w{grid-column:2/4;font-size:13px;line-height:1.45;color:#9A3412;background:#FFF7ED;border-radius:8px;padding:6px 10px}
+.st .w.ok{color:#166534;background:#F0FDF4}
+.cek{border:1.5px solid #B3C6FF;background:#F6F8FF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.cek-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.cek-badge{font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px}
+.cek-badge.ok{background:#DCFCE7;color:#166534}.cek-badge.mid{background:#FEF9C3;color:#854D0E}.cek-badge.low{background:#FFE4E6;color:#9F1239}
+.meter{height:10px;background:#E7E5DF;border-radius:999px;overflow:hidden}
+.meter>div{height:100%;border-radius:999px;transition:width .3s}
+.cek ul{margin:0;padding-left:20px;font-size:14px;line-height:1.55;color:#44403C}
+.cek li{margin-bottom:4px}
+.preview-wrap{position:sticky;top:16px;display:flex;flex-direction:column;gap:10px}
+.preview{border:1px solid #E7E5DF;border-radius:16px;background:#FFFFFF;padding:14px;overflow:hidden}
+.buku{display:flex;flex-direction:column;gap:10px}
+.bk{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1.5px solid #E7E5DF;border-radius:14px;padding:12px 14px;flex-wrap:wrap}
+.bk b{color:#0A1B52}
+.bk small{display:block;color:#78716C;font-size:13px;margin-top:2px}
+.prio{display:flex;flex-wrap:wrap;gap:8px}
+.prio span{font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:#F5F5F4;color:#78716C}
+.prio span.on{background:#013FF4;color:#FFFFFF}
+.pkg-card{background:#142A6E;border:1.5px solid #FFD23F;box-shadow:0 0 0 3px rgba(255,210,63,.3);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;color:#E2E8F0;position:relative;margin-top:8px}
+.pkg-card .price{font-size:26px;font-weight:800;color:#FFFFFF}
+.pkg-card ul{margin:0;padding-left:18px;font-size:14px;line-height:1.55;color:#CBD5E1}
+.pkg-card .badge{position:absolute;top:-11px;left:16px;background:#FFD23F;color:#0A1B52;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#0A1B52;color:#FFFFFF;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;z-index:9;box-shadow:0 8px 24px rgba(10,27,82,.25)}
+.error{color:#B91C1C;font-size:14px;font-weight:600;min-height:0}
+@media (max-width:640px){h1{font-size:30px!important;letter-spacing:-.5px!important}h2{font-size:21px}.card{padding:20px}.wrap{padding:20px 14px 48px}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FAFAF7">
+
+<header style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FFFFFF; border-bottom: 1px solid #E7E5DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="display: flex; align-items: center; text-decoration: none"><img src="logo-beneranbisnis.png" alt="beneranbisnis" style="height:44px;width:auto;display:block"></a>
+<span style="font-size:13px;font-weight:700;color:#013FF4;background:#EEF3FF;padding:8px 12px;border-radius:999px">SOP Generator Pembeli</span>
+</div>
+</header>
+
+<main class="wrap">
+
+<section class="card" style="gap:14px;margin-bottom:20px;background:#013FF4;border-color:#013FF4;color:#FFFFFF">
+  <span class="eyebrow" style="color:#FFD23F">Khusus pembeli ebook SOP Beneran Bisnis</span>
+  <h1 style="color:#FFFFFF">SOP Generator<br><span style="color:#FFD23F">bikin SOP 1 halaman, siap tempel.</span></h1>
+  <p style="color:#D9E3FF">Pilih jenis usahamu, ambil draf SOP dari contoh di ebook, lalu sesuaikan <b style="color:#FFFFFF">5 kotak</b>: judul, siapa yang ngerjain, yang perlu disiapin, langkah-langkahnya, dan tandanya udah beres. Generator langsung ngecek kalimat yang masih ngambang (aturan Bab 6), lalu SOP-mu bisa diunduh PDF, dicetak, atau disalin ke grup WA tim.</p>
+  <p style="color:#D9E3FF;font-size:14px">Semua SOP tersimpan otomatis di browser perangkat ini saja, tidak dikirim ke mana pun.</p>
+</section>
+
+<section class="card" style="margin-bottom:20px">
+  <div class="sec-head"><span class="num">1</span><h2>Usahamu</h2></div>
+  <div class="field">
+    <label for="nama-usaha">Nama usaha</label>
+    <input type="text" id="nama-usaha" placeholder="Contoh: Kedai Kopi Senja">
+  </div>
+  <div class="field">
+    <span class="legend">Jenis usaha</span>
+    <div class="choices" id="usaha-pilih">
+      <label class="choice"><input type="radio" name="usaha" value="kuliner"><span>Kuliner &amp; minuman<small>Kedai, warung, katering, camilan</small></span></label>
+      <label class="choice"><input type="radio" name="usaha" value="online"><span>Jualan online<small>Marketplace, WA, Instagram</small></span></label>
+      <label class="choice"><input type="radio" name="usaha" value="jasa"><span>Usaha jasa<small>Cuci sepatu, servis, desain, les</small></span></label>
+      <label class="choice"><input type="radio" name="usaha" value="toko"><span>Toko fisik<small>Kelontong, fashion, aksesori</small></span></label>
+      <label class="choice"><input type="radio" name="usaha" value="lain"><span>Lainnya<small>Semua draf ditampilkan</small></span></label>
+    </div>
+  </div>
+</section>
+
+<section class="card" style="margin-bottom:20px">
+  <div class="sec-head"><span class="num">2</span><h2>Pilih SOP yang mau dibikin</h2></div>
+  <p class="muted small">Mulai dari yang paling sering bikin pusing (Bab 5). Label <b>Disarankan</b> menyesuaikan jenis usahamu; label <b>Sudah dibuat</b> muncul kalau SOP itu sudah ada di Buku SOP.</p>
+  <div class="tpl" id="tpl"></div>
+  <div class="note warn hidden" id="tpl-konfirm">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span id="tpl-konfirm-teks">Draf yang sedang kamu edit akan diganti. Lanjut?</span>
+      <div class="row"><button class="btn btn-sm btn-dark" type="button" id="tpl-ya">Ya, ganti drafnya</button><button class="btn btn-sm btn-ghost" type="button" id="tpl-batal">Batal</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="card" style="margin-bottom:20px" id="sec-editor">
+  <div class="sec-head"><span class="num">3</span><h2>Isi 5 kotak SOP</h2></div>
+  <div class="editor">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="box5"><span class="lbl"><b>1</b>Judul SOP</span><input type="text" id="f-judul" placeholder="Contoh: Terima Pesanan &amp; Pembayaran Pembeli"></div>
+      <div class="box5"><span class="lbl"><b>2</b>Siapa yang ngerjain</span><input type="text" id="f-siapa" placeholder="Contoh: Petugas kasir / yang jaga depan"></div>
+      <div class="box5"><span class="lbl"><b>3</b>Yang perlu disiapin</span><textarea id="f-siapin" placeholder="Alat, bahan, catatan, atau dokumen yang harus ada sebelum mulai"></textarea></div>
+      <div class="box5"><span class="lbl"><b>4</b>Langkah-langkahnya</span>
+        <span class="hint">Satu langkah, satu maksud. Awali dengan kata kerja yang jelas (ambil, tuang, hitung, cek, tulis) dan kasih patokan yang bisa dilihat atau dihitung. Ganti semua teks dalam [kurung siku] dengan kondisi usahamu.</span>
+        <div class="steps" id="steps"></div>
+        <div class="row"><button class="btn btn-sm btn-ghost" type="button" id="add-step">+ Tambah langkah</button></div>
+      </div>
+      <div class="box5"><span class="lbl"><b>5</b>Tandanya udah beres</span><textarea id="f-beres" placeholder="Apa yang bisa dilihat atau dicek kalau SOP ini sudah dijalankan dengan benar?"></textarea></div>
+      <div class="field">
+        <label for="f-cek">Dicek ulang tiap (Bab 9)</label>
+        <select id="f-cek"><option value="14">2 minggu sekali</option><option value="30" selected>1 bulan sekali</option><option value="90">3 bulan sekali</option></select>
+      </div>
+    </div>
+    <div class="preview-wrap">
+      <div class="cek" id="cek"></div>
+      <div class="preview"><div id="preview"></div></div>
+      <div class="row">
+        <button class="btn btn-blue" type="button" id="btn-simpan">Simpan ke Buku SOP</button>
+        <button class="btn btn-sm btn-ghost" type="button" id="btn-pdf1">Unduh PDF</button>
+        <button class="btn btn-sm btn-ghost" type="button" id="btn-wa">Salin untuk WA</button>
+      </div>
+      <div class="error" id="err-simpan" role="alert"></div>
+    </div>
+  </div>
+</section>
+
+<section class="card" style="margin-bottom:20px" id="sec-buku">
+  <div class="sec-head"><span class="num">4</span><h2>Buku SOP usahamu</h2></div>
+  <div class="field">
+    <span class="legend">5 SOP prioritas (Bab 5)</span>
+    <div class="prio" id="prio"></div>
+  </div>
+  <div class="buku" id="buku"></div>
+  <div class="row" id="buku-aksi">
+    <button class="btn btn-yellow" type="button" id="btn-pdf-semua">Unduh Buku SOP (PDF)</button>
+    <button class="btn btn-sm btn-ghost" type="button" id="btn-baru">+ SOP baru dari kosong</button>
+    <button class="btn btn-sm btn-ghost" type="button" id="btn-reset">Hapus semua data</button>
+  </div>
+  <div class="error" id="pdf-error" role="alert"></div>
+</section>
+
+<section class="card hidden" style="background:#0A1B52;border-color:#0A1B52;color:#FFFFFF" id="upsell">
+  <span class="eyebrow" style="color:#FFD23F">SOP pertamamu sudah jadi · langkah selanjutnya</span>
+  <h2 style="color:#FFFFFF">Alurnya sudah rapi. Biar nyusun SOP berikutnya makin cepat?</h2>
+  <p style="color:#CBD5E1">SOP Beneran Bisnis sudah termasuk di Paket Pro. Kalau kamu sudah punya Pro, naik ke Paket Lengkap cukup dengan produk upgrade. Isinya Asisten AI Bisnis di Telegram yang bisa menyusun draf SOP otomatis dari ceritamu, ditambah pendampingan WhatsApp selama sebulan.</p>
+  <div class="pkg-card">
+    <span class="badge">Disarankan untukmu</span>
+    <h3 style="color:#FFFFFF">Upgrade Pro → Lengkap</h3>
+    <div class="price">Rp50rb</div>
+    <ul><li>Asisten AI Bisnis di Telegram (7 kemampuan, termasuk penyusunan SOP otomatis)</li><li>10 template konten Canva</li><li>Pendampingan WhatsApp 1 bulan</li></ul>
+  </div>
+  <div class="row">
+    <a class="btn btn-yellow" href="paket.html#upgrade">Lanjutkan bisnismu dari 0 sekarang</a>
+    <a href="paket.html" style="color:#B3C6FF;font-size:14px;font-weight:600">Belum punya paket? Lihat semua paket</a>
+  </div>
+  <span style="font-size:14px;color:#94A3B8">Bayar via Lynk.id · akses instan · tanpa langganan.</span>
+</section>
+
+</main>
+
+<footer style="font-family: 'Plus Jakarta Sans', sans-serif; background: #0A1B52; color: #CBD5E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; max-width: 420px">
+<img src="logo-beneranbisnis-putih.png" alt="beneranbisnis" style="height:44px;width:auto;display:block;align-self:flex-start">
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Belajar bangun bisnis dari nol, dengan cara yang jujur dan beneran jalan.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><span style="font-size: 15px">Instagram: [@beneranbisnis]</span><span style="font-size: 15px">TikTok: [@beneranbisnis]</span><span style="font-size: 15px">WhatsApp: [08xx-xxxx-xxxx]</span></div>
+</div>
+<div style="border-top: 1px solid #2A4391; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #94A3B8">
+<span>© 2026 beneranbisnis.id. Pembayaran diproses melalui Lynk.id.</span>
+<span>Kebijakan Privasi · Syarat &amp; Ketentuan</span>
+</div>
+</div>
+</footer>
+</div>
+<div class="toast hidden" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var KUNCI = 'bb_sop_gen_v1';
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---------- draf dari ebook ---------- */
+  var TPL = [
+    { id: 'buka', prio: 'buka', nama: 'Buka tempat &amp; siap-siap', ket: 'Babak Buka: semua siap sebelum jam buka', untuk: ['kuliner', 'toko'],
+      judul: 'Buka Tempat & Siap-siap Sebelum Mulai', siapa: 'Yang jaga pagi / yang buka tempat',
+      siapin: 'Kunci, lap bersih, daftar stok, uang kembalian receh, HP/alat QRIS',
+      langkah: ['Buka pintu, lalu nyalakan lampu, kipas, dan kulkas/mesin.', 'Siapkan [cup, plastik, sendok, sedotan / kemasan utama] di meja siapin.', 'Cek stok [barang utama]. Kalau sisa kurang dari [batas, misalnya 5 pcs atau 1 pak], tulis di Buku Belanja.', 'Taruh uang kembalian receh sebesar [jumlah tetap] di laci kasir dan cek HP/alat QRIS menyala.', 'Lap meja dan area depan pakai lap bersih.'],
+      beres: 'Semua alat menyala, stok utama cukup untuk hari ini, kembalian sudah di laci, dan area depan bersih sebelum jam buka.' },
+    { id: 'buka-online', prio: 'buka', nama: 'Cek pesanan masuk &amp; siapkan meja packing', ket: 'Babak Buka versi jualan online', untuk: ['online'],
+      judul: 'Cek Pesanan Masuk & Siapkan Meja Packing', siapa: 'Admin / yang pegang toko online',
+      siapin: 'HP/laptop berisi aplikasi toko dan WA, daftar pesanan hari ini, perlengkapan packing',
+      langkah: ['Buka aplikasi toko dan WA, lalu cek semua pesanan yang masuk sejak kemarin.', 'Tulis pesanan yang sudah dibayar di daftar pesanan hari ini.', 'Balas chat yang belum dibalas paling lambat [jam, misalnya 09.00].', 'Siapkan plastik, dus, bubble wrap, lakban, spidol, dan kertas alamat di meja packing.', 'Cek stok barang yang dipesan. Kalau ada yang habis, kabari pembeli dan tawarkan pilihan lain yang ready.'],
+      beres: 'Semua pesanan berbayar tercatat di daftar hari ini, chat sudah dibalas, dan meja packing siap dipakai.' },
+    { id: 'buka-jasa', prio: 'buka', nama: 'Siapkan jadwal &amp; alat kerja harian', ket: 'Babak Buka versi usaha jasa', untuk: ['jasa'],
+      judul: 'Siapkan Jadwal & Alat Kerja Harian', siapa: 'Admin / yang ngerjain order hari ini',
+      siapin: 'Jadwal Order, daftar alat dan bahan, kontak pembeli',
+      langkah: ['Cek Jadwal Order hari ini: nama, alamat, jam, dan jenis pekerjaan.', 'Kirim pesan konfirmasi ke pembeli paling lambat [waktu, misalnya 2 jam] sebelum jadwal.', 'Siapkan alat dan bahan sesuai jenis pekerjaan, lalu coba nyalakan alat yang pakai listrik.', 'Cek kendaraan dan bensin kalau ada kunjungan ke lokasi pembeli.', 'Tandai order yang sudah dikonfirmasi di Jadwal Order.'],
+      beres: 'Semua order hari ini sudah dikonfirmasi, alat lengkap dan berfungsi, dan jadwal sudah ditandai.' },
+    { id: 'kasir', prio: 'kasir', nama: 'Terima pesanan &amp; pembayaran', ket: 'Contoh 1 di Bab 6 (sudah direvisi Bab 7)', untuk: ['kuliner', 'toko'],
+      judul: 'Terima Pesanan & Pembayaran Pembeli', siapa: 'Petugas kasir / yang jaga depan',
+      siapin: 'Daftar menu, pulpen/catatan atau kasir, uang kembalian receh, QRIS (kalau ada)',
+      langkah: ['Sapa pembeli pas datang dan tanya mau pesan apa.', 'Tulis pesanan pembeli, lalu ulangi lagi biar pasti: “Jadi … ya Kak, jumlahnya …, bener?”', 'Sebutin total harganya dengan jelas.', 'Kalau bayar tunai: terima uangnya, hitung kembaliannya, kasih kembalian, lalu catat transaksinya.', 'Kalau bayar QRIS: arahkan scan, cek HP/alat QRIS yang ditaruh dekat kasir sampai notifikasi masuk dan terbaca jelas, baru catat transaksinya.', 'Tulis nomor atau nama pesanan di wadah/bungkusnya, lalu kasih ke bagian bikin/siapin.'],
+      beres: 'Pesanan tercatat bener, uang atau bukti bayar udah masuk sesuai total, dan wadah/bungkus udah ada nama atau nomornya.' },
+    { id: 'produk', prio: 'produk', nama: 'Bikin minuman sesuai pesanan', ket: 'Produk utama versi kuliner', untuk: ['kuliner'],
+      judul: 'Bikin Minuman Sesuai Pesanan', siapa: 'Bagian bikin / barista',
+      siapin: 'Kartu resep dan takaran, cup sesuai ukuran, es batu, bahan, sendok takar, label',
+      langkah: ['Ambil cup sesuai ukuran pesanan dan cek nama/nomor pesanan di cup.', 'Tuang es batu sampai batas garis cup.', 'Masukkan bahan sesuai takaran di kartu resep: [misalnya 2 sdm bubuk kopi, 120 ml susu].', 'Aduk rata, tutup rapat, lalu tempel label nama/nomor pesanan.', 'Cek ulang item dengan catatan pesanan, lalu serahkan ke kasir atau pembeli.'],
+      beres: 'Isi dan takaran sesuai kartu resep, cup tertutup rapat, label sesuai pesanan, dan pesanan sudah diserahkan.' },
+    { id: 'produk-umum', prio: 'produk', nama: 'Siapkan produk / layanan utama', ket: 'Produk utama versi umum, sesuaikan isinya', untuk: ['toko', 'jasa', 'online'],
+      judul: 'Siapkan Produk / Layanan Utama Sesuai Pesanan', siapa: 'Bagian produksi / yang ngerjain',
+      siapin: 'Catatan pesanan, [bahan/barang/alat utama], panduan atau contoh hasil yang benar',
+      langkah: ['Baca catatan pesanan: item, jumlah, dan varian (ukuran/warna/rasa).', 'Siapkan bahan atau barang sesuai [takaran/spesifikasi].', 'Kerjakan sesuai urutan di [kartu resep/panduan kerja].', 'Cek hasilnya dengan patokan: [misalnya ukuran pas, tidak ada noda, jumlah sesuai].', 'Tempel label nama/nomor pesanan, lalu taruh di tempat pesanan siap.'],
+      beres: 'Hasil sesuai patokan, jumlah dan varian sesuai pesanan, dan sudah ada di tempat pesanan siap.' },
+    { id: 'packing', prio: 'produk', nama: 'Cek barang &amp; bungkus paket', ket: 'Contoh 2 di Bab 6 (sudah direvisi Bab 7)', untuk: ['online'],
+      judul: 'Cek Barang & Bungkus Paket Jualan Online', siapa: 'Admin / yang bagian packing',
+      siapin: 'Daftar pesanan masuk, barang yang mau dikirim, plastik/dus/bubble wrap, lakban, spidol, stiker/kertas alamat, timbangan (kalau perlu)',
+      langkah: ['Ambil daftar pesanan satu per satu, jangan dicampur biar nggak ketuker.', 'Ambil barang sesuai nama, jumlah, dan varian (ukuran/warna/rasa) di daftar pesanan, lalu taruh di meja packing.', 'Cek barangnya nggak cacat, nggak kurang, dan sesuai pesanan. Kalau gampang penyok/pecah/bocor, bungkus dulu pakai bubble wrap 2 lapis baru masukkan ke dus/plastik.', 'Tutup pakai lakban sampai rapat, tempel kertas alamat di bagian atas yang rata dan nggak ketutup lakban.', 'Taruh paket di keranjang khusus bertuliskan “SIAP KIRIM”, lalu centang daftar pesanan.'],
+      beres: 'Barang sesuai pesanan, paket tertutup rapat, alamat terbaca jelas, dan paket sudah ada di keranjang SIAP KIRIM.' },
+    { id: 'order-jasa', prio: 'kasir', nama: 'Terima order jasa &amp; kasih kabar', ket: 'Contoh 3 di Bab 6 (sudah direvisi Bab 7)', untuk: ['jasa'],
+      judul: 'Terima Order Jasa & Kasih Kabar Progres', siapa: 'Admin / yang nerima order',
+      siapin: 'Jadwal Order, daftar layanan & harga, format pesan balasan singkat',
+      langkah: ['Balas chat atau telepon pembeli dengan ramah, lalu tanyakan kebutuhannya: mau dikerjain apa, kapan, dan lokasinya di mana kalau perlu datang.', 'Jelaskan pilihan layanan, kisaran harga, dan perkiraan waktu pengerjaan.', 'Kalau pembeli udah fix mau pesan, ulangi kesepakatannya, lalu catat di Jadwal Order: nama, kontak, detail kerjaan, jadwal, dan status pembayaran.', 'Kabari pembeli pas kerjaan mulai dikerjain dan pas selesai.', 'Kalau bakal molor, kasih tahu pembeli sebelum waktu janjinya lewat, lalu tawarin jam/hari pengganti.'],
+      beres: 'Detail order tercatat di Jadwal Order, pembeli tahu posisinya, dan hasil kerjaan udah diserahkan atau dicek bareng.' },
+    { id: 'tutup', prio: 'buka', nama: 'Tutup tempat &amp; beres-beres', ket: 'Babak Tutup (contoh revisi Bab 7)', untuk: ['kuliner', 'toko', 'online'],
+      judul: 'Tutup Tempat & Beres-beres Akhir Hari', siapa: 'Yang jaga terakhir / yang tutup tempat',
+      siapin: 'Lap bersih, sapu & serok, kantong sampah, Buku Kas Harian, Buku Belanja',
+      langkah: ['Lap meja dan alat pakai lap bersih.', 'Sapu lantai ke arah pintu, lalu serok kotorannya.', 'Ikat kantong sampah kalau penuh, lalu buang ke tempat sampah luar.', 'Hitung uang tunai di laci, pisahkan modal/kembalian besok sebesar [jumlah tetap], lalu catat hasil hitungan hari ini di Buku Kas Harian.', 'Cek barang utama yang tinggal sedikit (sisa kurang dari 5 pcs atau 1 pak), lalu tulis di Buku Belanja.', 'Matikan lampu dan semua alat, lalu kunci pintu.'],
+      beres: 'Tempat bersih, uang hari ini tercatat dan cocok, barang yang menipis sudah ditulis, alat mati, dan pintu terkunci.' },
+    { id: 'bersih', prio: 'bersih', nama: 'Kebersihan &amp; kerapian area kerja', ket: 'Prioritas 4 di Bab 5', untuk: ['kuliner', 'toko'],
+      judul: 'Kebersihan & Kerapian Area Kerja', siapa: 'Semua yang jaga di shift itu',
+      siapin: 'Sabun cuci tangan, lap bersih, kantong sampah bertutup, tempat barang yang sudah diberi tanda',
+      langkah: ['Cuci tangan pakai sabun sebelum mulai kerja dan setelah pegang uang atau sampah.', 'Lap meja kerja tiap [jumlah jam] sekali atau setiap ada tumpahan.', 'Taruh barang di tempat yang sudah ditandai, jangan ditaruh di lantai.', 'Buang sampah ke kantong sampah bertutup, lalu ikat kalau sudah ¾ penuh.', 'Cek area pembeli (meja, lantai, etalase) tiap [jumlah jam] sekali.'],
+      beres: 'Meja dan lantai tidak ada tumpahan atau sampah, barang ada di tempatnya, dan kantong sampah tidak meluber.' },
+    { id: 'komplain', prio: 'komplain', nama: 'Ngadepin komplain atau retur', ket: 'Contoh 4 di Bab 6, cocok semua usaha', untuk: ['kuliner', 'online', 'jasa', 'toko'],
+      judul: 'Ngadepin Pembeli Komplain atau Minta Retur', siapa: 'Yang jaga / admin yang nerima komplain',
+      siapin: 'Catatan order/struk, foto/video bukti (kalau online/jasa), daftar batas aman ganti/retur (misalnya boleh diganti kalau salah kirim, cacat dari awal, atau dikabari maksimal 1×24 jam), buku catatan komplain',
+      langkah: ['Tarik napas dulu, jangan langsung membela diri. Dengerin atau baca keluhan pembeli sampai tuntas, lalu bilang maaf: “Maaf ya Kak, jadi bikin nggak nyaman...”', 'Tanyakan detailnya: minta foto/video barangnya (kalau online) atau cek langsung barang/pesanannya (kalau di tempat).', 'Cocokkan dengan batas aman. Kalau memang salah dari kita, tawarkan solusi yang jelas: diganti baru, diperbaiki, atau dikembalikan dananya sesuai aturan.', 'Kalau di luar batas aman, jelaskan dengan bahasa yang sopan, lalu tawarkan jalan tengah yang paling mungkin.', 'Catat kejadiannya di buku komplain: tanggal, nama pembeli, masalahnya, dan solusinya.'],
+      beres: 'Pembeli udah tahu solusinya dengan jelas, masalahnya udah ditindaklanjuti atau disepakati, dan kejadiannya udah dicatat.' },
+    { id: 'kosong', prio: '', nama: 'Mulai dari kosong', ket: 'Tulis SOP lain dengan bahasamu sendiri', untuk: [],
+      judul: '', siapa: '', siapin: '', langkah: ['', '', ''], beres: '' }
+  ];
+  var PRIO = [['buka', 'Buka &amp; tutup'], ['kasir', 'Terima pesanan &amp; kasir'], ['produk', 'Bikin / siapin produk utama'], ['bersih', 'Kebersihan &amp; keamanan'], ['komplain', 'Pembeli komplain']];
+
+  /* ---------- aturan cek kalimat (Bab 6) ---------- */
+  var NGAMBANG = [
+    [/dengan baik|baik-baik|sebaik mungkin/i, '“baik” menurut siapa? Tulis patokannya (misalnya: meja dilap, sampah dibuang).'],
+    [/secukupnya|seperlunya|sewajarnya/i, 'kasih takaran yang bisa dihitung (sendok, ml, pcs, menit).'],
+    [/kira-kira|kurang lebih/i, 'ganti perkiraan dengan angka atau tanda yang jelas.'],
+    [/semaksimal mungkin|maksimal mungkin/i, 'tulis target yang bisa dicek, bukan semangatnya.'],
+    [/sesuai kebutuhan/i, 'kebutuhan berapa? Sebutkan jumlah atau kondisinya.'],
+    [/\brapi\b|\bdengan rapi\b/i, 'rapi itu seperti apa? Sebutkan tandanya (dilipat, dilabel, tertutup rapat).'],
+    [/\bberes\b/i, '“beres” bisa beda tafsir. Sebutkan apa yang harus terlihat.'],
+    [/pastikan semua|pastikan semuanya/i, '“pastikan semuanya” terlalu luas. Sebutkan apa saja yang dicek.'],
+    [/\bsegera\b|secepatnya|secepat mungkin/i, 'kalau bisa, kasih batas waktu (misalnya maksimal 15 menit).'],
+    [/yang benar|yang bener|dengan benar|dengan bener/i, 'benar menurut apa? Rujuk ke kartu resep, daftar, atau contoh.']
+  ];
+  var PEMBUKA_LEMAH = /^(harus|wajib|semua|selalu|usahakan|diharapkan|sebaiknya|hendaknya|perlu)\b/i;
+
+  function cekLangkah(t) {
+    var w = [], s = (t || '').trim();
+    if (!s) return ['langkah masih kosong, isi atau hapus.'];
+    if (/\[[^\]]*\]/.test(s)) w.push('ganti teks dalam [kurung siku] dengan kondisi usahamu.');
+    NGAMBANG.forEach(function (r) { if (r[0].test(s.replace(/\[[^\]]*\]/g, ''))) w.push(r[1]); });
+    if (PEMBUKA_LEMAH.test(s)) w.push('awali dengan kata kerja aksi (ambil, tuang, hitung, cek, tulis), bukan “' + s.split(/\s+/)[0].toLowerCase() + '”.');
+    var kata = s.split(/\s+/).length, sambung = (s.match(/\blalu\b|\bterus\b|\bkemudian\b|\bsetelah itu\b/gi) || []).length;
+    if (kata > 38 || sambung >= 3) w.push('langkah ini kepanjangan (' + kata + ' kata). Pecah jadi 2 langkah: satu langkah, satu maksud.');
+    else if (kata < 3) w.push('terlalu singkat, tambahkan aksi dan patokannya.');
+    return w;
+  }
+
+  /* ---------- state ---------- */
+  var st = muat() || { usaha: '', nama: '', aktif: null, draf: kosong(), buku: [] };
+  if (!st.draf) st.draf = kosong();
+  if (!st.buku) st.buku = [];
+  var tplTunda = null;
+
+  function kosong() { return { id: null, tpl: 'kosong', judul: '', siapa: '', siapin: '', langkah: ['', '', ''], beres: '', cek: 30 }; }
+  function muat() { try { return JSON.parse(localStorage.getItem(KUNCI) || 'null'); } catch (e) { return null; } }
+  function simpanLS() { try { localStorage.setItem(KUNCI, JSON.stringify(st)); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function tgl(d) { var b = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des']; return d.getDate() + ' ' + b[d.getMonth()] + ' ' + d.getFullYear(); }
+  function isoLokal(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function dariIso(s) { var p = (s || '').split('-'); return p.length === 3 ? new Date(+p[0], +p[1] - 1, +p[2]) : new Date(); }
+  function tambahHari(s, n) { var d = dariIso(s); d.setDate(d.getDate() + n); return d; }
+  function toast(t) { var x = $('toast'); x.textContent = t; x.classList.remove('hidden'); clearTimeout(toast.t); toast.t = setTimeout(function () { x.classList.add('hidden'); }, 2200); }
+
+  /* ---------- 1. usaha ---------- */
+  $('nama-usaha').value = st.nama || '';
+  $('nama-usaha').addEventListener('input', function () { st.nama = this.value; simpanLS(); renderPreview(); });
+  document.querySelectorAll('input[name=usaha]').forEach(function (r) {
+    if (r.value === st.usaha) r.checked = true;
+    r.addEventListener('change', function () { st.usaha = this.value; simpanLS(); renderTpl(); });
+  });
+
+  /* ---------- 2. draf ---------- */
+  function renderTpl() {
+    var u = st.usaha, dibuat = st.buku.map(function (b) { return b.tpl; });
+    var daftar = TPL.slice().sort(function (a, b) { return (b.untuk.indexOf(u) >= 0) - (a.untuk.indexOf(u) >= 0) || (a.id === 'kosong') - (b.id === 'kosong'); });
+    $('tpl').innerHTML = daftar.map(function (t) {
+      var tag = dibuat.indexOf(t.id) >= 0 ? '<i>Sudah dibuat</i>' : (u && u !== 'lain' && t.untuk.indexOf(u) >= 0 ? '<em>Disarankan</em>' : '');
+      return '<button type="button" data-tpl="' + t.id + '" class="' + (st.draf.tpl === t.id ? 'on' : '') + '">' + tag + '<b>' + t.nama + '</b><span>' + t.ket + '</span></button>';
+    }).join('');
+  }
+  $('tpl').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-tpl]'); if (!b) return;
+    var adaIsi = st.draf.judul || st.draf.langkah.some(function (x) { return x.trim(); });
+    if (adaIsi && !st.draf.id) { tplTunda = b.dataset.tpl; $('tpl-konfirm').classList.remove('hidden'); return; }
+    pakaiTpl(b.dataset.tpl);
+  });
+  $('tpl-ya').addEventListener('click', function () { $('tpl-konfirm').classList.add('hidden'); if (tplTunda) pakaiTpl(tplTunda); tplTunda = null; });
+  $('tpl-batal').addEventListener('click', function () { $('tpl-konfirm').classList.add('hidden'); tplTunda = null; });
+  function pakaiTpl(id) {
+    var t = TPL.filter(function (x) { return x.id === id; })[0];
+    st.draf = { id: null, tpl: t.id, judul: t.judul, siapa: t.siapa, siapin: t.siapin, langkah: t.langkah.slice(), beres: t.beres, cek: 30 };
+    simpanLS(); isiEditor(); renderTpl();
+    $('sec-editor').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* ---------- 3. editor ---------- */
+  function isiEditor() {
+    var d = st.draf;
+    $('f-judul').value = d.judul; $('f-siapa').value = d.siapa; $('f-siapin').value = d.siapin; $('f-beres').value = d.beres; $('f-cek').value = String(d.cek || 30);
+    $('btn-simpan').textContent = d.id ? 'Simpan perubahan' : 'Simpan ke Buku SOP';
+    renderSteps(); renderCek(); renderPreview();
+  }
+  [['f-judul', 'judul'], ['f-siapa', 'siapa'], ['f-siapin', 'siapin'], ['f-beres', 'beres']].forEach(function (p) {
+    $(p[0]).addEventListener('input', function () { st.draf[p[1]] = this.value; simpanLS(); renderCek(); renderPreview(); });
+  });
+  $('f-cek').addEventListener('change', function () { st.draf.cek = +this.value; simpanLS(); renderPreview(); });
+
+  function renderSteps() {
+    $('steps').innerHTML = st.draf.langkah.map(function (t, i) {
+      return '<div class="st" data-i="' + i + '"><span class="n">' + (i + 1) + '</span><textarea aria-label="Langkah ' + (i + 1) + '" data-i="' + i + '" placeholder="Contoh: Hitung uang tunai di laci per pecahan">' + esc(t) + '</textarea><div class="tools"><button type="button" data-act="up" title="Naikkan" aria-label="Naikkan langkah ' + (i + 1) + '">▲</button><button type="button" data-act="down" title="Turunkan" aria-label="Turunkan langkah ' + (i + 1) + '">▼</button><button type="button" data-act="del" title="Hapus" aria-label="Hapus langkah ' + (i + 1) + '">✕</button></div><div class="w hidden" id="w' + i + '"></div></div>';
+    }).join('');
+    $('steps').querySelectorAll('textarea').forEach(tinggi);
+    renderWarnLangkah();
+  }
+  function tinggi(t) { t.style.height = 'auto'; t.style.height = (t.scrollHeight + 3) + 'px'; }
+  function renderWarnLangkah() {
+    st.draf.langkah.forEach(function (t, i) {
+      var el = $('w' + i); if (!el) return;
+      var w = cekLangkah(t);
+      if (!t.trim()) { el.className = 'w hidden'; return; }
+      el.className = 'w' + (w.length ? '' : ' ok');
+      el.innerHTML = w.length ? w.map(function (x) { return '⚠ ' + x; }).join('<br>') : '✓ Jelas: ada aksi dan patokannya.';
+    });
+  }
+  $('steps').addEventListener('input', function (e) {
+    if (e.target.tagName !== 'TEXTAREA') return;
+    st.draf.langkah[+e.target.dataset.i] = e.target.value; tinggi(e.target); simpanLS(); renderWarnLangkah(); renderCek(); renderPreview();
+  });
+  $('steps').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-act]'); if (!b) return;
+    var i = +b.closest('.st').dataset.i, L = st.draf.langkah;
+    if (b.dataset.act === 'up' && i > 0) { var a = L[i - 1]; L[i - 1] = L[i]; L[i] = a; }
+    else if (b.dataset.act === 'down' && i < L.length - 1) { var c = L[i + 1]; L[i + 1] = L[i]; L[i] = c; }
+    else if (b.dataset.act === 'del') { L.splice(i, 1); if (!L.length) L.push(''); }
+    else return;
+    simpanLS(); renderSteps(); renderCek(); renderPreview();
+  });
+  $('add-step').addEventListener('click', function () {
+    st.draf.langkah.push(''); simpanLS(); renderSteps(); renderCek(); renderPreview();
+    var ta = $('steps').querySelectorAll('textarea'); ta[ta.length - 1].focus();
+  });
+
+  function nilaiDraf(d) {
+    var isi = d.langkah.filter(function (x) { return x.trim(); });
+    var kotak = [!!d.judul.trim(), !!d.siapa.trim(), !!d.siapin.trim(), isi.length >= 3, !!d.beres.trim()];
+    var lengkap = kotak.filter(Boolean).length;
+    var bermasalah = isi.filter(function (x) { return cekLangkah(x).length; }).length;
+    var catatan = [];
+    var namaKotak = ['Judul SOP', 'Siapa yang ngerjain', 'Yang perlu disiapin', 'Minimal 3 langkah', 'Tandanya udah beres'];
+    kotak.forEach(function (k, i) { if (!k) catatan.push('Kotak ' + (i + 1) + ' (' + namaKotak[i] + ') belum diisi.'); });
+    if (isi.length > 10) catatan.push(isi.length + ' langkah terlalu banyak untuk 1 halaman. Pecah jadi 2 SOP (misalnya SOP buka dan SOP tutup).');
+    if (bermasalah) catatan.push(bermasalah + ' langkah masih perlu dirapikan. Lihat catatan oranye di bawah tiap langkah.');
+    if (d.beres.trim() && /\[[^\]]*\]/.test(d.beres)) catatan.push('Tandanya udah beres masih berisi [kurung siku].');
+    [['siapin', 'Yang perlu disiapin'], ['siapa', 'Siapa yang ngerjain'], ['judul', 'Judul']].forEach(function (p) { if (/\[[^\]]*\]/.test(d[p[0]])) catatan.push(p[1] + ' masih berisi [kurung siku].'); });
+    if (d.beres.trim()) NGAMBANG.forEach(function (r) { if (r[0].test(d.beres)) catatan.push('Tandanya udah beres: ' + r[1]); });
+    var skor = Math.round(lengkap / 5 * 50 + (isi.length ? (1 - bermasalah / isi.length) * 50 : 0));
+    if (catatan.length && skor === 100) skor = 95;
+    return { skor: skor, lengkap: lengkap === 5, catatan: catatan, isi: isi };
+  }
+  function renderCek() {
+    var n = nilaiDraf(st.draf), lv = n.skor >= 90 && !n.catatan.length ? ['ok', 'Siap dicetak'] : n.skor >= 60 ? ['mid', 'Hampir jadi'] : ['low', 'Perlu dirapikan'];
+    var warna = lv[0] === 'ok' ? '#16A34A' : lv[0] === 'mid' ? '#CA8A04' : '#E11D48';
+    $('cek').innerHTML = '<div class="cek-top"><b style="font-size:15px">Cek kejelasan SOP</b><span class="cek-badge ' + lv[0] + '">' + lv[1] + ' · ' + n.skor + '/100</span></div>' +
+      '<div class="meter"><div style="width:' + n.skor + '%;background:' + warna + '"></div></div>' +
+      (n.catatan.length ? '<ul>' + n.catatan.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>' : '<p class="small" style="color:#166534">Lima kotak terisi dan semua langkah jelas. SOP ini siap dicoba di lapangan (Bab 7).</p>');
+  }
+
+  /* ---------- kartu SOP (preview & PDF) ---------- */
+  function kartuHTML(d, opt) {
+    opt = opt || {};
+    var dibuat = d.tanggal || isoLokal(new Date());
+    var isi = d.langkah.filter(function (x) { return x.trim(); });
+    var cekTgl = tgl(tambahHari(dibuat, d.cek || 30));
+    var f = "font-family:'Plus Jakarta Sans',Arial,sans-serif;";
+    var lbl = 'font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#013FF4;';
+    return '<div style="' + f + 'color:#1C1917;background:#FFFFFF;' + (opt.pdf ? 'padding:4mm 2mm;' : '') + '">' +
+      '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:3px solid #013FF4;padding-bottom:10px;margin-bottom:12px">' +
+        '<div><div style="' + lbl + '">SOP' + (st.nama ? ' · ' + esc(st.nama) : '') + '</div><div style="font-size:' + (opt.pdf ? '25pt' : '19px') + ';font-weight:800;color:#0A1B52;line-height:1.2;margin-top:4px">' + (esc(d.judul) || '<span style="color:#A8A29E">Judul SOP</span>') + '</div></div>' +
+        '<div style="text-align:right;font-size:' + (opt.pdf ? '10pt' : '11px') + ';color:#78716C;white-space:nowrap;line-height:1.5">Versi ' + (d.versi || 1) + '<br>Dibuat ' + tgl(dariIso(dibuat)) + '</div>' +
+      '</div>' +
+      '<table style="width:100%;border-collapse:collapse;font-size:' + (opt.pdf ? '12.5pt' : '13px') + ';margin-bottom:' + (opt.pdf ? '18px' : '12px') + '">' +
+        '<tr><td style="width:32%;padding:7px 9px;background:#EEF3FF;font-weight:700;color:#013FF4;vertical-align:top;border-bottom:1px solid #FFFFFF">Siapa yang ngerjain</td><td style="padding:7px 9px;border-bottom:1px solid #E7E5DF;vertical-align:top">' + (esc(d.siapa) || '-') + '</td></tr>' +
+        '<tr><td style="padding:7px 9px;background:#EEF3FF;font-weight:700;color:#013FF4;vertical-align:top">Yang perlu disiapin</td><td style="padding:7px 9px;border-bottom:1px solid #E7E5DF;vertical-align:top">' + (esc(d.siapin) || '-') + '</td></tr>' +
+      '</table>' +
+      '<div style="' + lbl + 'margin-bottom:6px">Langkah-langkahnya</div>' +
+      (isi.length ? '<table style="width:100%;border-collapse:collapse">' + isi.map(function (x, i) { var z = opt.pdf ? 32 : 22; return '<tr style="page-break-inside:avoid"><td style="width:' + (z + 10) + 'px;vertical-align:top;padding:0 0 ' + (opt.pdf ? '14px' : '8px') + ' 0"><div style="width:' + z + 'px;height:' + z + 'px;line-height:' + z + 'px;text-align:center;border-radius:6px;background:#FFD23F;color:#0A1B52;font-weight:800;font-size:' + (opt.pdf ? '14pt' : '12px') + '">' + (i + 1) + '</div></td><td style="vertical-align:top;font-size:' + (opt.pdf ? '14.5pt' : '14px') + ';line-height:1.5;padding:' + (opt.pdf ? '3px' : '1px') + ' 0 ' + (opt.pdf ? '14px' : '8px') + ' 0">' + esc(x.replace(/\.\.\./g, '…')) + '</td></tr>'; }).join('') + '</table>' : '<div style="color:#A8A29E;font-size:13px">Belum ada langkah.</div>') +
+      '<div style="background:#F0FDF4;border-radius:8px;padding:9px 12px;margin-top:' + (opt.pdf ? '18px' : '10px') + ';font-size:' + (opt.pdf ? '12.5pt' : '13px') + ';color:#14532D;line-height:1.5"><b style="color:#15803D">✓ Tandanya udah beres:</b> ' + (esc(d.beres) || '-') + '</div>' +
+      '<div style="display:flex;justify-content:space-between;gap:10px;margin-top:' + (opt.pdf ? '20px' : '12px') + ';font-size:' + (opt.pdf ? '10pt' : '11px') + ';color:#78716C;flex-wrap:wrap"><span>Dicek ulang paling lambat: <b style="color:#0A1B52">' + cekTgl + '</b></span><span>Dibuat dengan SOP Generator · beneranbisnis.id</span></div>' +
+    '</div>';
+  }
+  function renderPreview() { $('preview').innerHTML = kartuHTML(st.draf); }
+
+  /* ---------- simpan & buku ---------- */
+  $('btn-simpan').addEventListener('click', function () {
+    var n = nilaiDraf(st.draf); $('err-simpan').textContent = '';
+    if (!st.draf.judul.trim() || n.isi.length < 1) { $('err-simpan').textContent = 'Isi minimal judul SOP dan satu langkah dulu.'; return; }
+    var d = JSON.parse(JSON.stringify(st.draf)); d.langkah = n.isi;
+    if (d.id) {
+      var lama = st.buku.filter(function (b) { return b.id === d.id; })[0];
+      if (lama) { d.versi = (lama.versi || 1) + (JSON.stringify([lama.judul, lama.siapa, lama.siapin, lama.langkah, lama.beres]) === JSON.stringify([d.judul, d.siapa, d.siapin, d.langkah, d.beres]) ? 0 : 1); d.tanggal = isoLokal(new Date()); st.buku = st.buku.map(function (b) { return b.id === d.id ? d : b; }); }
+    } else {
+      d.id = 's' + Date.now().toString(36); d.versi = 1; d.tanggal = isoLokal(new Date()); st.buku.push(d);
+    }
+    st.draf = JSON.parse(JSON.stringify(d)); st.draf.langkah = d.langkah.slice();
+    simpanLS(); isiEditor(); renderBuku(); renderTpl();
+    toast(n.lengkap && !n.catatan.length ? 'Tersimpan di Buku SOP. Siap dicetak!' : 'Tersimpan. Masih ada catatan kecil, boleh dirapikan nanti.');
+    if (st.buku.length === 1) setTimeout(function () { $('sec-buku').scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 300);
+  });
+  $('btn-baru').addEventListener('click', function () { st.draf = kosong(); simpanLS(); isiEditor(); renderTpl(); $('sec-editor').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+
+  function renderBuku() {
+    var dibuat = st.buku.map(function (b) { var t = TPL.filter(function (x) { return x.id === b.tpl; })[0]; return t ? t.prio : ''; });
+    $('prio').innerHTML = PRIO.map(function (p) { return '<span class="' + (dibuat.indexOf(p[0]) >= 0 ? 'on' : '') + '">' + (dibuat.indexOf(p[0]) >= 0 ? '✓ ' : '') + p[1] + '</span>'; }).join('');
+    if (!st.buku.length) {
+      $('buku').innerHTML = '<div class="note info">Belum ada SOP tersimpan. Pilih satu draf di langkah 2, sesuaikan 5 kotaknya, lalu klik <b>Simpan ke Buku SOP</b>.</div>';
+      $('buku-aksi').querySelector('#btn-pdf-semua').disabled = true;
+    } else {
+      var hari = isoLokal(new Date());
+      $('buku').innerHTML = st.buku.map(function (b) {
+        var batas = tambahHari(b.tanggal, b.cek || 30), lewat = isoLokal(batas) <= hari;
+        return '<div class="bk"><div><b>' + esc(b.judul) + '</b><small>Versi ' + (b.versi || 1) + ' · ' + b.langkah.length + ' langkah · ' + (lewat ? '<span style="color:#E11D48;font-weight:700">waktunya dicek ulang (Bab 9)</span>' : 'cek ulang ' + tgl(batas)) + '</small></div>' +
+          '<div class="row"><button class="btn btn-sm btn-ghost" type="button" data-ed="' + b.id + '">Ubah</button><button class="btn btn-sm btn-ghost" type="button" data-pdf="' + b.id + '">PDF</button><button class="btn btn-sm btn-ghost" type="button" data-hapus="' + b.id + '" aria-label="Hapus ' + esc(b.judul) + '">Hapus</button></div></div>';
+      }).join('');
+      $('btn-pdf-semua').disabled = false;
+    }
+    $('upsell').classList.toggle('hidden', !st.buku.length);
+  }
+  $('buku').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var cari = function (id) { return st.buku.filter(function (x) { return x.id === id; })[0]; };
+    if (b.dataset.ed) { st.draf = JSON.parse(JSON.stringify(cari(b.dataset.ed))); simpanLS(); isiEditor(); renderTpl(); $('sec-editor').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    else if (b.dataset.pdf) unduhPDF([cari(b.dataset.pdf)], 'SOP-' + slug(cari(b.dataset.pdf).judul));
+    else if (b.dataset.hapus) {
+      if (b.dataset.yakin !== '1') { b.dataset.yakin = '1'; b.textContent = 'Yakin hapus?'; b.style.borderColor = '#E11D48'; b.style.color = '#E11D48'; return; }
+      st.buku = st.buku.filter(function (x) { return x.id !== b.dataset.hapus; });
+      if (st.draf.id === b.dataset.hapus) st.draf.id = null;
+      simpanLS(); renderBuku(); renderTpl(); isiEditor();
+    }
+  });
+  $('btn-reset').addEventListener('click', function () {
+    var b = this;
+    if (b.dataset.yakin !== '1') { b.dataset.yakin = '1'; b.textContent = 'Klik sekali lagi untuk menghapus semua SOP'; b.style.borderColor = '#E11D48'; b.style.color = '#E11D48'; return; }
+    try { localStorage.removeItem(KUNCI); } catch (e) {}
+    st = { usaha: '', nama: '', aktif: null, draf: kosong(), buku: [] };
+    b.dataset.yakin = ''; b.textContent = 'Hapus semua data'; b.style.borderColor = ''; b.style.color = '';
+    $('nama-usaha').value = ''; document.querySelectorAll('input[name=usaha]').forEach(function (r) { r.checked = false; });
+    isiEditor(); renderTpl(); renderBuku();
+  });
+
+  /* ---------- WA ---------- */
+  function teksWA(d) {
+    var isi = d.langkah.filter(function (x) { return x.trim(); });
+    return '*SOP: ' + (d.judul || '-') + '*' + (st.nama ? '\n' + st.nama : '') + '\n\n👤 Siapa: ' + (d.siapa || '-') + '\n🧰 Siapin: ' + (d.siapin || '-') + '\n\n*Langkah:*\n' + isi.map(function (x, i) { return (i + 1) + '. ' + x; }).join('\n') + '\n\n✅ Beres kalau: ' + (d.beres || '-');
+  }
+  $('btn-wa').addEventListener('click', function () {
+    var t = teksWA(st.draf);
+    var ok = function () { toast('Teks SOP disalin. Tinggal tempel di grup WA tim.'); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, function () { salinCadangan(t); ok(); });
+    else { salinCadangan(t); ok(); }
+  });
+  function salinCadangan(t) { var a = document.createElement('textarea'); a.value = t; a.style.position = 'fixed'; a.style.opacity = '0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); }
+
+  /* ---------- PDF ---------- */
+  function slug(s) { return (s || 'SOP').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '').slice(0, 60) || 'SOP'; }
+  function sampulHTML(list) {
+    var f = "font-family:'Plus Jakarta Sans',Arial,sans-serif;";
+    return '<div style="' + f + 'padding:8mm 2mm 0;color:#0A1B52">' +
+      '<div style="font-size:9pt;font-weight:800;letter-spacing:.12em;color:#013FF4;text-transform:uppercase">Buku SOP</div>' +
+      '<div style="font-size:30pt;font-weight:800;line-height:1.1;margin:6px 0 4px">' + (esc(st.nama) || 'Usahaku') + '</div>' +
+      '<div style="font-size:11pt;color:#57534E;margin-bottom:22px">Dicetak ' + tgl(new Date()) + ' · ' + list.length + ' SOP</div>' +
+      '<div style="font-size:9pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#013FF4;margin-bottom:8px">Daftar SOP</div>' +
+      list.map(function (b, i) { return '<div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed #D6D3D1;font-size:12pt"><span><b>' + (i + 1) + '.</b> ' + esc(b.judul) + '</span><span style="color:#78716C;font-size:10pt;white-space:nowrap">v' + (b.versi || 1) + ' · cek ' + tgl(tambahHari(b.tanggal, b.cek || 30)) + '</span></div>'; }).join('') +
+      '<div style="margin-top:22px;background:#FEFCE8;border-left:4px solid #FFD23F;padding:10px 14px;font-size:10.5pt;line-height:1.55;color:#44403C">SOP yang paling bagus bukan yang paling panjang tulisannya, tapi yang paling gampang diikuti pas lagi buru-buru. Tempel tiap SOP di area kerjanya, lalu cek ulang sesuai tanggalnya.</div>' +
+    '</div>';
+  }
+  function unduhPDF(list, nama) {
+    $('pdf-error').textContent = '';
+    if (!list.length) return;
+    var parts = [];
+    if (list.length > 1) parts.push(sampulHTML(list));
+    list.forEach(function (d) { parts.push(kartuHTML(d, { pdf: true })); });
+    var html = '<div style="width:190mm">' + parts.map(function (p, i) { return '<div class="hal"' + (i ? ' style="page-break-before:always"' : '') + '>' + p + '</div>'; }).join('') + '</div>';
+    if (window.html2pdf) {
+      var posisi = window.scrollY; window.scrollTo(0, 0);
+      toast('Menyiapkan PDF...');
+      window.html2pdf().set({ margin: [12, 10, 14, 10], filename: nama + '.pdf', image: { type: 'jpeg', quality: 0.95 }, html2canvas: { scale: 2, useCORS: true, scrollX: 0, scrollY: 0 }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }, pagebreak: { mode: ['css'], avoid: ['tr'] } })
+        .from(html).toPdf()
+        .get('pdf').then(function (pdf) { nomorHalaman(pdf); })
+        .save()
+        .then(function () { window.scrollTo(0, posisi); }, function () { window.scrollTo(0, posisi); cetakCadangan(html, nama); });
+    } else cetakCadangan(html, nama);
+  }
+  function nomorHalaman(pdf) {
+    try { var n = pdf.internal.getNumberOfPages(); if (n < 2) return; for (var i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(150); pdf.text('beneranbisnis.id · Buku SOP · Halaman ' + i + ' dari ' + n, 105, 290, { align: 'center' }); } } catch (e) {}
+  }
+  function cetakCadangan(html, nama) {
+    var w = window.open('', '_blank');
+    if (!w) { $('pdf-error').textContent = 'PDF belum bisa dibuat. Izinkan pop-up untuk situs ini lalu coba lagi.'; return; }
+    w.document.write('<!doctype html><html lang="id"><head><meta charset="utf-8"><title>' + esc(nama) + '</title><style>@page{size:A4;margin:12mm}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head><body>' + html + '<script>window.onload=function(){window.print();}<\/script></body></html>');
+    w.document.close();
+  }
+  $('btn-pdf1').addEventListener('click', function () {
+    var d = JSON.parse(JSON.stringify(st.draf));
+    if (!d.judul.trim()) { $('err-simpan').textContent = 'Isi judul SOP dulu sebelum mengunduh.'; return; }
+    unduhPDF([d], 'SOP-' + slug(d.judul));
+  });
+  $('btn-pdf-semua').addEventListener('click', function () { unduhPDF(st.buku, 'Buku-SOP-' + slug(st.nama || 'Usahaku')); });
+
+  /* ---------- mulai ---------- */
+  isiEditor(); renderTpl(); renderBuku();
+})();
+</script>
+</body>
+</html>
