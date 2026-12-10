@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Interaktif - Strategi Penetapan Harga untuk Pemula | beneranbisnis.id</title>
+<meta name="description" content="Lembar kerja interaktif khusus pembeli ebook Strategi Penetapan Harga untuk Pemula">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#FAFAF7}
+a{color:#013FF4}a:hover{color:#0032C4}
+*{box-sizing:border-box}
+.wrap{max-width:860px;margin:0 auto;padding:32px 24px 64px}
+.card{background:#FFFFFF;border:1px solid #E7E5DF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.06em;color:#013FF4;text-transform:uppercase}
+h1{margin:0;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.1}
+h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-.3px;line-height:1.25}
+h3{margin:0;font-size:17px;font-weight:700}
+p{margin:0;line-height:1.6}
+.muted{color:#57534E}
+.small{font-size:14px}
+.step{display:flex;flex-direction:column;gap:22px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.legend{font-weight:700;font-size:15px;line-height:1.45}
+.hint{font-size:13px;color:#78716C;line-height:1.5;font-weight:500}
+input[type=text],input[type=number],input[type=date],input[type=time],textarea,select{font:inherit;font-size:16px;color:#0A1B52;background:#FFFFFF;border:1.5px solid #D6D3D1;border-radius:12px;padding:12px 14px;width:100%}
+textarea{min-height:96px;resize:vertical;line-height:1.5}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-shadow:0 0 0 3px #D9E3FF}
+input[type=range]{width:100%;accent-color:#013FF4}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.choice{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #E7E5DF;border-radius:14px;padding:14px;cursor:pointer;font-size:15px;line-height:1.45;background:#FFFFFF;font-weight:500}
+.choice:has(input:checked){border-color:#013FF4;background:#EEF3FF}
+.choice input{margin-top:3px;accent-color:#013FF4;width:18px;height:18px;flex:none}
+.choice small{display:block;color:#78716C;font-size:13px;margin-top:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;border:0;cursor:pointer;text-decoration:none}
+.btn-sm{min-height:40px;padding:0 14px;font-size:14px;border-radius:10px}
+.btn-dark{background:#0A1B52;color:#FFFFFF}
+.btn-yellow{background:#FFD23F;color:#0A1B52;font-weight:800}
+.btn-ghost{background:transparent;color:#44403C;border:1.5px solid #D6D3D1}
+.btn-teal{background:#013FF4;color:#FFFFFF}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.between{justify-content:space-between}
+.progress{height:10px;background:#E7E5DF;border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:#013FF4;border-radius:999px;transition:width .3s}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps button{font:inherit;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px;background:#F5F5F4;color:#78716C;border:0;cursor:pointer}
+.steps button.on{background:#013FF4;color:#FFFFFF}
+.steps button.done{background:#D9E3FF;color:#013FF4}
+.quote{border-left:4px solid #FFD23F;background:#FEFCE8;padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;line-height:1.55;color:#44403C;font-style:italic}
+.calc{background:#EEF3FF;border:1.5px solid #B3C6FF;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.calc .line{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px dashed #B3C6FF;padding-bottom:8px}
+.calc .line:last-child{border-bottom:0;padding-bottom:0}
+.calc .line b{color:#013FF4;text-align:right}
+.calc .big b{font-size:22px}
+.note{border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.55}
+.note.info{background:#EFF6FF;color:#1E3A8A}
+.note.warn{background:#FFF7ED;color:#9A3412}
+.note.ok{background:#F0FDF4;color:#166534}
+.note.bad{background:#FFF1F2;color:#9F1239}
+.error{color:#B91C1C;font-size:14px;font-weight:600;min-height:20px}
+.hidden{display:none!important}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.ring{width:132px;height:132px;flex:none}
+.level{font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;display:inline-block;align-self:flex-start}
+.fb{display:flex;flex-direction:column;gap:12px}
+.fb-item{border:1px solid #E7E5DF;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;background:#FFFFFF}
+.fb-head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}
+.tag.ok{background:#DCFCE7;color:#166534}
+.tag.mid{background:#FEF9C3;color:#854D0E}
+.tag.low{background:#FFE4E6;color:#9F1239}
+.bar{height:6px;background:#F0EEE9;border-radius:999px;overflow:hidden}
+.bar>div{height:100%;border-radius:999px;transition:width .4s}
+.clean{margin:0;padding-left:22px;line-height:1.6}
+.clean li{margin:0 0 10px}
+.saved{font-size:13px;color:#78716C}
+.quiz{border:1.5px solid #E7E5DF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.quiz .q{font-weight:700;font-size:15px}
+.quiz .fbq{font-size:14px;line-height:1.5}
+table.kas{width:100%;border-collapse:collapse;font-size:14px}
+table.kas th,table.kas td{padding:6px 4px;border-bottom:1px solid #F0EEE9;text-align:left;vertical-align:middle}
+table.kas th{font-size:12px;color:#78716C;font-weight:700}
+table.kas input{padding:8px 8px;font-size:14px;border-radius:8px}
+table.kas td.saldo{font-weight:700;white-space:nowrap;color:#013FF4}
+table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:pointer;padding:4px 8px}
+.kas-wrap{overflow-x:auto}
+.week{border:1.5px solid #E7E5DF;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.week:has(.done-box:checked){border-color:#013FF4;background:#EEF3FF}
+.week .wk-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.week .wk-date{font-size:13px;color:#013FF4;font-weight:700}
+.meter{display:flex;align-items:center;gap:12px}
+.meter .bar{flex:1;height:12px}
+.meter b{min-width:54px;text-align:right}
+.chk{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border-bottom:1px solid #F0EEE9;padding:10px 0;font-size:15px;line-height:1.45}
+.seg{display:inline-flex;border:1.5px solid #D6D3D1;border-radius:10px;overflow:hidden}
+.seg label{padding:8px 12px;font-size:13px;font-weight:700;cursor:pointer;color:#57534E}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:#013FF4;color:#FFFFFF}
+.seg label.no:has(input:checked){background:#E11D48}
+.pkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.pkg-card{background:#142A6E;border:1.5px solid #2A4391;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;color:#E2E8F0;position:relative}
+.pkg-card.rec{border-color:#FFD23F;box-shadow:0 0 0 3px rgba(255,210,63,.3)}
+.pkg-card .price{font-size:26px;font-weight:800;color:#FFFFFF}
+.pkg-card ul{margin:0;padding-left:18px;font-size:14px;line-height:1.55;color:#CBD5E1}
+.pkg-card .badge{position:absolute;top:-11px;left:16px;background:#FFD23F;color:#0A1B52;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.toc button{font:inherit;text-align:left;background:#FFFFFF;border:1.5px solid #E7E5DF;border-radius:12px;padding:12px 14px;cursor:pointer;font-size:14px;font-weight:600;color:#0A1B52;display:flex;gap:10px;align-items:center}
+.toc button span{width:28px;height:28px;border-radius:8px;background:#EEF3FF;color:#013FF4;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex:none}
+.toc button.done span{background:#013FF4;color:#FFFFFF}
+@media (max-width:640px){h1{font-size:30px!important;letter-spacing:-.5px!important}h2{font-size:21px}.card{padding:20px}.wrap{padding:20px 14px 48px}}
+table.kas td.saldo{font-size:13px}
+#tabel-opsi td,#tabel-opsi th{white-space:nowrap}
+</style>
+</head>
+<body>
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FAFAF7">
+
+<header style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FFFFFF; border-bottom: 1px solid #E7E5DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="display: flex; align-items: center; text-decoration: none"><img src="logo-beneranbisnis.png" alt="beneranbisnis" style="height:44px;width:auto;display:block"></a>
+<span style="font-size:13px;font-weight:700;color:#013FF4;background:#EEF3FF;padding:8px 12px;border-radius:999px">Lembar Kerja Pembeli</span>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="pembuka">
+  <div class="card" style="gap:16px;margin-bottom:20px;background:#013FF4;border-color:#013FF4;color:#FFFFFF">
+    <span class="eyebrow" style="color:#FFD23F">Khusus pembeli ebook</span>
+    <h1 style="color:#FFFFFF">Lembar Kerja Interaktif<br><span style="color:#FFD23F">Strategi Penetapan Harga untuk Pemula</span></h1>
+    <p style="color:#D9E3FF">Enam lembar yang mengikuti Bab 1 sampai Bab 5 ebook, ditutup checklist audit dan keputusan harga. Kalkulator HPP, peta pesaing, simulasi tiga opsi harga, harga kanal, titik impas, dan perancang paket berjalan otomatis. Setelah keenam lembar terisi, kesimpulan dan <b style="color:#FFFFFF">Kartu Keputusan Harga</b> langsung tampil dan bisa diunduh sebagai PDF.</p>
+    <p style="color:#D9E3FF;font-size:14px">Siapkan satu produk andalan yang ingin kamu hitung. Jawaban tersimpan otomatis di browser perangkat ini saja, tidak dikirim ke mana pun. Boleh diisi bertahap dan langsung lompat ke lembar mana pun.</p>
+  </div>
+</section>
+
+<section id="lembar" aria-live="polite">
+  <div class="card" style="gap:14px;margin-bottom:20px">
+    <div class="row between">
+      <div><span class="eyebrow" id="lbl-langkah">Lembar 1 dari 6</span><h2 style="margin-top:4px" id="lbl-judul">Harga untuk siapa?</h2></div>
+      <span class="saved" id="status-simpan">Tersimpan otomatis</span>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="progress-bar" style="width:0%"></div></div>
+    <div class="steps" id="step-labels" role="tablist" aria-label="Pilih lembar kerja"></div>
+    <div class="row between small muted"><span id="lbl-isi">0 dari 6 lembar sudah terisi</span><span>Isi semua lembar untuk membuka kesimpulanmu</span></div>
+  </div>
+
+  <form id="form-lembar" class="card" novalidate autocomplete="off">
+
+    <!-- ===== LEMBAR 1 ===== -->
+    <div class="step" data-step="1" data-id="bab-1" data-tab="Bab 1" data-judul="Bab 1 · Harga untuk siapa?">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 1 · Bab 1</span><h2>Harga itu dibuat untuk siapa?</h2></div>
+      <div class="quote">Harga dibuat untuk target pembeli tertentu, bukan untuk semua orang.</div>
+      <div class="grid2">
+        <div class="field"><label for="nama">Nama panggilan <span class="hint">(untuk laporan)</span></label><input id="nama" name="nama" type="text" maxlength="40" placeholder="Contoh: Rina"></div>
+        <div class="field"><label for="jenis">Jenis usahamu</label>
+          <select id="jenis" name="jenis"><option value="">Pilih salah satu</option><option value="kuliner">Kuliner (makanan/minuman)</option><option value="fisik">Produk fisik non-kuliner</option><option value="jasa">Jasa</option><option value="reseller">Reseller / kurator produk</option></select></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="produk">Produk andalan yang dihitung</label><input id="produk" name="produk" type="text" maxlength="80" placeholder="Contoh: Es Kopi Susu Gula Aren"></div>
+        <div class="field"><label for="satuan">Satuan jual</label><input id="satuan" name="satuan" type="text" maxlength="20" placeholder="gelas / pcs / pasang"></div>
+      </div>
+      <div class="note info hidden" id="tip-jenis"></div>
+      <div class="field">
+        <span class="legend">1. Segmen pembeli utama</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="segmen" value="hemat"><span><b>Hemat</b><small>Mahasiswa, pekerja anggaran ketat. Peka selisih Rp1.000–Rp2.000.</small></span></label>
+          <label class="choice"><input type="radio" name="segmen" value="standar"><span><b>Standar</b><small>Pekerja kantoran, keluarga muda. Mau bayar sedikit lebih untuk konsistensi.</small></span></label>
+          <label class="choice"><input type="radio" name="segmen" value="premium"><span><b>Premium</b><small>Pencari pengalaman, keunikan, bahan pilihan.</small></span></label>
+        </div>
+      </div>
+      <div class="field"><label for="b1_pembeli">2. Gambarkan pembelimu dalam satu kalimat</label><textarea id="b1_pembeli" name="b1_pembeli" maxlength="300" placeholder="Contoh: pekerja kantor 22–35 tahun di sekitar Jl. Sudirman yang butuh kopi praktis sebelum jam masuk."></textarea></div>
+      <div class="field">
+        <span class="legend">3. Kisaran uang yang biasa mereka keluarkan untuk kebutuhan yang sama</span>
+        <div class="grid2"><input id="b1_ang_min" name="b1_ang_min" type="number" min="0" step="500" placeholder="Paling rendah, contoh 15000"><input id="b1_ang_max" name="b1_ang_max" type="number" min="0" step="500" placeholder="Paling tinggi, contoh 25000"></div>
+      </div>
+      <div class="field">
+        <span class="legend">4. Nilai paling kuat produkmu (boleh lebih dari satu)</span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="nilai" value="praktis">Praktis &amp; cepat</label>
+          <label class="choice"><input type="checkbox" name="nilai" value="rasa">Rasa / hasil konsisten</label>
+          <label class="choice"><input type="checkbox" name="nilai" value="bahan">Kualitas bahan</label>
+          <label class="choice"><input type="checkbox" name="nilai" value="layanan">Pelayanan ramah</label>
+          <label class="choice"><input type="checkbox" name="nilai" value="unik">Unik / bisa custom</label>
+          <label class="choice"><input type="checkbox" name="nilai" value="dekat">Dekat dengan pembeli</label>
+        </div>
+      </div>
+      <div class="field">
+        <span class="legend">5. Kuis: mengekor pasar, memaksakan laba, atau seimbang?</span>
+        <div id="kuis" style="display:flex;flex-direction:column;gap:12px"></div>
+      </div>
+      <div class="field">
+        <span class="legend">6. Jujur saja, selama ini kamu condong ke mana?</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="kutub" value="ekor"><span><b>Mengekor pasar</b><small>Ikut harga tetangga, kadang dibanting lebih murah.</small></span></label>
+          <label class="choice"><input type="radio" name="kutub" value="laba"><span><b>Memaksakan laba</b><small>Pasang untung besar tanpa cek daya beli.</small></span></label>
+          <label class="choice"><input type="radio" name="kutub" value="belum"><span><b>Belum pernah menetapkan harga</b><small>Ini produk pertamaku.</small></span></label>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 2 ===== -->
+    <div class="step hidden" data-step="2" data-id="bab-2" data-tab="Bab 2" data-judul="Bab 2 · Hitung HPP">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 2 · Bab 2</span><h2>Hitung HPP per <span class="lbl-satuan">unit</span></h2></div>
+      <div class="quote">HPP = (bahan + kemasan) + buffer + tenaga kerja langsung + overhead. Hitung per satu unit, bukan per batch.</div>
+      <div class="row">
+        <span class="small muted" style="font-weight:700">Isi contoh dari ebook:</span>
+        <button class="btn btn-ghost btn-sm" type="button" data-contoh="kopi">Es kopi susu</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-contoh="totebag">Totebag kanvas</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-contoh="sepatu">Cuci sepatu</button>
+      </div>
+      <div class="field">
+        <span class="legend">1. Bahan &amp; kemasan per unit</span>
+        <span class="hint">Tulis harga beli satu kemasan, isi kemasannya, dan berapa yang terpakai untuk satu unit (satuan isi dan pakai harus sama, misalnya gram dan gram). Biaya per unit dihitung otomatis. Di HP, geser tabel ke kanan.</span>
+        <div class="kas-wrap"><table class="kas" style="min-width:600px"><thead><tr><th style="width:30%">Komponen</th><th>Harga beli (Rp)</th><th>Isi kemasan</th><th>Pakai / unit</th><th>Biaya / unit</th><th></th></tr></thead><tbody id="bahan-body"></tbody></table></div>
+        <div class="row"><button class="btn btn-ghost btn-sm" type="button" id="btn-tambah-bahan">+ Tambah komponen</button></div>
+      </div>
+      <div class="grid3">
+        <div class="field"><label for="buffer">2. Buffer (%)</label><input id="buffer" name="buffer" type="number" min="0" max="20" step="0.5" placeholder="3 sampai 5"></div>
+        <div class="field"><label for="upah">3. Standar upah per jam (Rp)</label><input id="upah" name="upah" type="number" min="0" step="500" placeholder="Contoh 30000"></div>
+        <div class="field"><label for="menit">Menit kerja per <span class="lbl-satuan">unit</span></label><input id="menit" name="menit" type="number" min="0" step="0.5" placeholder="Contoh 3"></div>
+      </div>
+      <div class="field"><label for="overhead">4. Overhead per <span class="lbl-satuan">unit</span> (Rp) <span class="hint">gas, listrik, air, perlengkapan habis pakai</span></label><input id="overhead" name="overhead" type="number" min="0" step="50" placeholder="Contoh 600"></div>
+      <div class="calc" id="calc-hpp"></div>
+      <div id="fb-hpp" style="display:flex;flex-direction:column;gap:8px"></div>
+      <div class="field">
+        <span class="legend">5. Komponen yang selama ini belum kamu hitung (centang yang baru kamu sadari)</span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="lupa" value="kemasan">Kemasan, label, sedotan</label>
+          <label class="choice"><input type="checkbox" name="lupa" value="susut">Susut / sisa potong</label>
+          <label class="choice"><input type="checkbox" name="lupa" value="tenaga">Tenagaku sendiri</label>
+          <label class="choice"><input type="checkbox" name="lupa" value="overhead">Gas, listrik, air</label>
+          <label class="choice"><input type="checkbox" name="lupa" value="buffer">Buffer kenaikan harga</label>
+          <label class="choice"><input type="checkbox" name="lupa" value="tidak">Semua sudah kuhitung</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 3 ===== -->
+    <div class="step hidden" data-step="3" data-id="bab-3" data-tab="Bab 3" data-judul="Bab 3 · Peta pesaing">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 3 · Bab 3</span><h2>Petakan tiga lapis pesaingmu</h2></div>
+      <div class="quote">Jadikan harga pesaing sebagai informasi, bukan perintah. Yang wajib kamu ikuti hanyalah lantai HPP-mu sendiri.</div>
+      <div class="field">
+        <span class="legend">1. Tiga pesaing langsung terdekat</span>
+        <span class="hint">Produk sama persis, pembeli dan kanal yang sama.</span>
+        <div class="grid3" id="pesaing-langsung"></div>
+      </div>
+      <div class="field">
+        <span class="legend">2. Pesaing substitusi (fungsi sama, bentuk beda)</span>
+        <div class="grid2" id="pesaing-sub"></div>
+      </div>
+      <div class="field"><label for="b3_tl">3. Pesaing tidak langsung: kebutuhan lain yang berebut uang pembelimu</label><input id="b3_tl" name="b3_tl" type="text" maxlength="160" placeholder="Contoh: kuota internet, ongkos ojek, camilan minimarket"></div>
+      <div class="calc" id="calc-pesaing"></div>
+      <div class="field"><label for="b3_beda">4. Satu pembeda nyata produkmu yang terlihat pembeli</label><input id="b3_beda" name="b3_beda" type="text" maxlength="160" placeholder="Contoh: takaran espresso lebih tebal dan gula aren asli"></div>
+      <div class="field">
+        <span class="legend">5. Posisi harga yang kamu pilih</span>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="posisi" value="ekonomis"><span><b>Ekonomis</b><small>Sedikit di bawah rata-rata, mengejar volume.</small></span></label>
+          <label class="choice"><input type="radio" name="posisi" value="standar"><span><b>Standar pasar</b><small>Sejajar rata-rata, bersaing di nilai.</small></span></label>
+          <label class="choice"><input type="radio" name="posisi" value="atas"><span><b>Diferensiasi atas</b><small>Di batas atas, dengan alasan yang terlihat jelas.</small></span></label>
+        </div>
+        <div class="note hidden" id="fb-posisi"></div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 4 ===== -->
+    <div class="step hidden" data-step="4" data-id="bab-4" data-tab="Bab 4" data-judul="Bab 4 · Simulasi harga jual">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 4 · Bab 4</span><h2>Simulasi harga jual ideal</h2></div>
+      <div class="quote">Harga awal adalah hipotesis kerja. Uji di lapangan, lalu sesuaikan berdasarkan data.</div>
+      <div class="calc" id="calc-hpp-ringkas"></div>
+      <div class="grid3">
+        <div class="field"><label for="tetap">Biaya tetap bulanan (Rp)</label><input id="tetap" name="tetap" type="number" min="0" step="10000" placeholder="Contoh 4500000"><span class="hint">Sewa, gaji tetap, internet, perawatan.</span></div>
+        <div class="field"><label for="hari">Hari jualan per bulan</label><input id="hari" name="hari" type="number" min="1" max="31" step="1" placeholder="30"></div>
+        <div class="field"><label for="potong">Potongan kanal (%)</label><input id="potong" name="potong" type="number" min="0" max="60" step="0.5" placeholder="0 jika jual langsung"><span class="hint">Aplikasi, marketplace, reseller. Cek di dasbor mitra.</span></div>
+      </div>
+      <div class="field">
+        <span class="legend">Tiga opsi harga yang mau diuji (Rp)</span>
+        <div class="row"><button class="btn btn-ghost btn-sm" type="button" id="btn-isi-opsi">Isi dari harga pesaing (terendah · rata-rata · tertinggi)</button></div>
+        <div class="grid3">
+          <div class="field"><label for="opsi_a">Opsi A · ekonomis</label><input id="opsi_a" name="opsi_a" type="number" min="0" step="500"></div>
+          <div class="field"><label for="opsi_b">Opsi B · standar</label><input id="opsi_b" name="opsi_b" type="number" min="0" step="500"></div>
+          <div class="field"><label for="opsi_c">Opsi C · diferensiasi</label><input id="opsi_c" name="opsi_c" type="number" min="0" step="500"></div>
+        </div>
+      </div>
+      <div class="kas-wrap"><table class="kas" id="tabel-opsi" style="min-width:560px"></table></div>
+      <div class="grid2">
+        <div class="field"><label for="target_margin">Target margin (%) untuk harga saran</label><input id="target_margin" name="target_margin" type="number" min="5" max="80" step="1" placeholder="Contoh 40"></div>
+        <div class="calc" id="calc-saran" style="justify-content:center"></div>
+      </div>
+      <div class="field">
+        <span class="legend">Opsi yang kamu pilih untuk diuji lebih dulu</span>
+        <div class="seg" style="align-self:flex-start">
+          <label><input type="radio" name="pilih" value="a">Opsi A</label>
+          <label><input type="radio" name="pilih" value="b">Opsi B</label>
+          <label><input type="radio" name="pilih" value="c">Opsi C</label>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="kapasitas">Kapasitas realistis per hari (<span class="lbl-satuan">unit</span>)</label><input id="kapasitas" name="kapasitas" type="number" min="0" step="1" placeholder="Sanggup dibuat/dilayani"></div>
+        <div class="field"><label for="perkiraan">Perkiraan terjual per hari (<span class="lbl-satuan">unit</span>)</label><input id="perkiraan" name="perkiraan" type="number" min="0" step="1" placeholder="Tebakan jujur di awal"></div>
+      </div>
+      <div class="calc" id="calc-pilih"></div>
+      <div id="fb-pilih" style="display:flex;flex-direction:column;gap:8px"></div>
+    </div>
+
+    <!-- ===== LEMBAR 5 ===== -->
+    <div class="step hidden" data-step="5" data-id="bab-5" data-tab="Bab 5" data-judul="Bab 5 · Eksekusi &amp; paket">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 5 · Bab 5</span><h2>Sajikan, kemas, dan rawat hargamu</h2></div>
+      <div class="quote">Psikologi harga adalah cara membantu pembeli memutuskan dengan mudah, bukan trik untuk mengelabui.</div>
+      <div class="field">
+        <label for="harga_tampil">1. Harga yang akan ditampilkan di menu/katalog (Rp)</label>
+        <input id="harga_tampil" name="harga_tampil" type="number" min="0" step="500" placeholder="Contoh 18000 atau 19000">
+        <div class="note info hidden" id="fb-tampil"></div>
+      </div>
+      <div class="field">
+        <span class="legend">2. Bundling: produk utama + satu pelengkap</span>
+        <div class="grid3">
+          <input id="bd_nama" name="bd_nama" type="text" maxlength="60" placeholder="Pelengkap, contoh roti">
+          <input id="bd_hpp" name="bd_hpp" type="number" min="0" step="100" placeholder="HPP pelengkap (Rp)">
+          <input id="bd_jual" name="bd_jual" type="number" min="0" step="500" placeholder="Harga satuan pelengkap">
+        </div>
+        <input id="bd_paket" name="bd_paket" type="number" min="0" step="500" placeholder="Harga paket (Rp), contoh 27000">
+        <div class="calc" id="calc-bundling"></div>
+      </div>
+      <div class="field">
+        <span class="legend">3. Tiering: tiga tingkat (dasar · standar · lengkap)</span>
+        <span class="hint">Opsional jika belum relevan, tapi coba isi minimal satu tingkat di atas produk utamamu sebagai jangkar.</span>
+        <div class="kas-wrap"><table class="kas" style="min-width:520px"><thead><tr><th>Tingkat</th><th>Nama paket</th><th>HPP (Rp)</th><th>Harga (Rp)</th><th>Margin</th></tr></thead><tbody id="tier-body"></tbody></table></div>
+        <div id="fb-tier"></div>
+      </div>
+      <div class="field">
+        <span class="legend">4. Pemicu yang membuatmu mengevaluasi harga</span>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" name="pemicu" value="bahan">Harga bahan naik melampaui buffer</label>
+          <label class="choice"><input type="checkbox" name="pemicu" value="kanal">Potongan kanal naik</label>
+          <label class="choice"><input type="checkbox" name="pemicu" value="laris">Laris tapi kas tidak tumbuh</label>
+          <label class="choice"><input type="checkbox" name="pemicu" value="rutin">Evaluasi rutin tiap 3 bulan</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="b5_pesan">5. Draf pesan kenaikan harga untuk pelanggan setia</label>
+        <textarea id="b5_pesan" name="b5_pesan" maxlength="600" placeholder="Tulis alasannya dengan jujur, kapan berlaku, dan apa yang tetap sama."></textarea>
+        <div class="row"><button class="btn btn-ghost btn-sm" type="button" id="btn-contoh-pesan">Isi contoh pesan</button><span class="small muted" id="cek-pesan"></span></div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 6 ===== -->
+    <div class="step hidden" data-step="6" data-id="audit" data-tab="Audit" data-judul="Audit &amp; keputusan harga">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 6 · Lampiran A</span><h2>Checklist audit &amp; keputusan harga</h2></div>
+      <div class="quote">Sepuluh pertanyaan sebelum harga dirilis. Tanda “data” berarti angkamu di lembar sebelumnya sudah mendukung jawaban itu.</div>
+      <div id="audit-list"></div>
+      <div class="grid2">
+        <div class="field"><label for="harga_final">Harga final yang akan diuji (Rp)</label><input id="harga_final" name="harga_final" type="number" min="0" step="500" placeholder="Terisi otomatis dari opsi pilihan"></div>
+        <div class="field"><label for="mulai">Tanggal mulai uji harga</label><input id="mulai" name="mulai" type="date"></div>
+      </div>
+      <div class="calc" id="calc-jadwal"></div>
+      <div class="field"><label for="b6_ukur">Apa yang akan kamu ukur selama uji coba?</label><textarea id="b6_ukur" name="b6_ukur" maxlength="300" placeholder="Contoh: jumlah terjual per hari, pembeli yang kembali, komentar soal harga"></textarea></div>
+      <div class="note" style="background:#FEFCE8;color:#44403C;border:1.5px dashed #CA8A04">
+        <i>"Saya akan menjual di atas lantai HPP, menghitung ulang setiap biaya berubah, dan menyesuaikan harga dengan jujur tanpa mengurangi kualitas yang saya janjikan."</i>
+        <label class="choice" style="background:transparent;margin-top:10px"><input type="checkbox" name="komitmen" value="ya">Saya setuju dan berkomitmen</label>
+      </div>
+    </div>
+
+    <div class="error" id="form-error" role="alert"></div>
+    <div class="row between">
+      <button class="btn btn-ghost" type="button" id="btn-kembali">Kembali</button>
+      <div class="row">
+        <button class="btn btn-dark" type="button" id="btn-lanjut">Lanjut</button>
+        <button class="btn btn-yellow hidden" type="button" id="btn-hasil">Lihat hasil &amp; Kartu Keputusan Harga</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<section id="hasil" class="hidden" aria-live="polite">
+  <div class="card">
+    <span class="eyebrow">Hasil Lembar Kerja</span>
+    <div class="score">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#F0EEE9" stroke-width="12"/>
+        <circle id="ring-val" cx="60" cy="60" r="50" fill="none" stroke="#013FF4" stroke-width="12" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" transform="rotate(-90 60 60)" style="transition:stroke-dashoffset .8s"/>
+        <text id="ring-text" x="60" y="58" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="30" font-weight="800" fill="#0A1B52">0</text>
+        <text x="60" y="80" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#78716C">dari 100</text>
+      </svg>
+      <div style="flex:1 1 280px;display:flex;flex-direction:column;gap:8px">
+        <span class="level" id="level-badge"></span>
+        <h1 id="hasil-judul" style="font-size:30px"></h1>
+        <p class="muted" id="hasil-ringkas"></p>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px;border:2px solid #013FF4">
+    <span class="eyebrow">Kesimpulan</span>
+    <h2>Gambaran harga produkmu saat ini</h2>
+    <div id="kesimpulan" style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.65"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Kartu Keputusan Harga</h2>
+    <div class="calc" id="angka-kunci"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Umpan balik per bab</h2>
+    <div class="fb" id="umpan-balik"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Tiga langkah prioritas minggu ini</h2>
+    <ol class="clean" id="langkah"></ol>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Unduh kesimpulanmu</h2>
+    <p class="muted small">Laporan PDF berisi skor, kesimpulan, Kartu Keputusan Harga, rincian HPP, peta pesaing, simulasi opsi harga, paket, dan checklist audit. Buka lagi saat tanggal evaluasi tiba.</p>
+    <div class="row">
+      <button class="btn btn-yellow" type="button" id="btn-pdf">Unduh laporan PDF</button>
+      <button class="btn btn-ghost" type="button" id="btn-edit">Ubah jawaban</button>
+      <button class="btn btn-ghost" type="button" id="btn-reset">Mulai dari awal</button>
+    </div>
+    <div class="error" id="pdf-error" role="alert"></div>
+  </div>
+  <div class="card" style="margin-top:20px;background:#0A1B52;border-color:#0A1B52;color:#FFFFFF" id="upsell">
+    <span class="eyebrow" style="color:#FFD23F">Lembar kerjamu sudah lengkap · langkah selanjutnya</span>
+    <h2 id="upsell-judul" style="color:#FFFFFF">Hargamu sudah terhitung. Saatnya bangun bisnisnya.</h2>
+    <p style="color:#CBD5E1" id="upsell-teks"></p>
+    <div class="pkg" id="paket-list"></div>
+    <div class="row">
+      <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0 sekarang</a>
+      <span style="font-size:14px;color:#94A3B8">Bayar via Lynk.id · akses instan · tanpa langganan.</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="font-family: 'Plus Jakarta Sans', sans-serif; background: #0A1B52; color: #CBD5E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; max-width: 420px">
+<img src="logo-beneranbisnis-putih.png" alt="beneranbisnis" style="height:44px;width:auto;display:block;align-self:flex-start">
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Belajar bangun bisnis dari nol, dengan cara yang jujur dan beneran jalan.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><span style="font-size: 15px">Instagram: [@beneranbisnis]</span><span style="font-size: 15px">TikTok: [@beneranbisnis]</span><span style="font-size: 15px">WhatsApp: [08xx-xxxx-xxxx]</span></div>
+</div>
+<div style="border-top: 1px solid #2A4391; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #94A3B8">
+<span>© 2026 beneranbisnis.id. Pembayaran diproses melalui Lynk.id.</span>
+<span>Kebijakan Privasi · Syarat &amp; Ketentuan</span>
+</div>
+</div>
+</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var KUNCI = 'bb_lk_harga_v1';
+  var TOTAL = 6;
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('form-lembar');
+  var steps = [].slice.call(document.querySelectorAll('.step'));
+  var langkah = 1, bahan = [], dataTerakhir = null, hasilTerakhir = null;
+
+  /* ---------- util ---------- */
+  function num(v) { var n = parseFloat(String(v == null ? '' : v).replace(',', '.')); return isFinite(n) ? n : 0; }
+  function rupiah(n) { return (n < 0 ? '−' : '') + 'Rp' + Math.round(Math.abs(n || 0)).toLocaleString('id-ID'); }
+  function persen(x) { return (Math.round(x * 1000) / 10).toLocaleString('id-ID') + '%'; }
+  function angka(x) { return Math.round(x).toLocaleString('id-ID'); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function len(s) { return String(s || '').trim().length; }
+  function simpanLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  function muatLS(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+  function hapusLS(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function isoLokal(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function tambahHari(s, n) { var d = new Date(s + 'T00:00:00'); d.setDate(d.getDate() + n); return isoLokal(d); }
+  function tglID(s) { if (!s) return ''; var d = new Date(s + 'T00:00:00'); return isNaN(d) ? s : d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  function line(a, b, cls) { return '<div class="line' + (cls ? ' ' + cls : '') + '"><span>' + a + '</span><b>' + b + '</b></div>'; }
+  function note(k, t) { return '<div class="note ' + k + '">' + t + '</div>'; }
+
+  /* ---------- data tetap ---------- */
+  var JENIS = { kuliner: 'kuliner', fisik: 'produk fisik', jasa: 'jasa', reseller: 'reseller' };
+  var SATUAN = { kuliner: 'porsi', fisik: 'pcs', jasa: 'layanan', reseller: 'pcs' };
+  var TIP = {
+    kuliner: 'Kuliner: hitung bahan per takaran resep (gram/ml), termasuk susut olah. Tenaga = peracik/juru masak; overhead = gas, listrik, air, sabun cuci alat.',
+    fisik: 'Produk fisik: hitung kebutuhan bahan per pcs termasuk sisa potong. Tenaga = ongkos jahit/rakit per pcs; overhead = listrik mesin, jarum, alat potong.',
+    jasa: 'Jasa: komponen terbesar biasanya tenaga kerja. Isi menit pengerjaan dengan jujur. Bahan = sabun/cairan/perlengkapan habis pakai.',
+    reseller: 'Reseller: “bahan” = harga kulakan + ongkir kulakan dibagi jumlah barang. Tenaga = waktu memilih, memotret, mengemas; overhead = lakban, label, kuota.'
+  };
+  var SEGMEN = { hemat: 'segmen hemat', standar: 'segmen standar', premium: 'segmen premium' };
+  var POSISI = { ekonomis: 'ekonomis', standar: 'standar pasar', atas: 'diferensiasi atas' };
+  var KUIS = [
+    { q: 'Pesaing menjual Rp15.000. HPP-mu Rp12.000. Kamu memasang Rp13.000 supaya terlihat lebih murah.', a: [['ekor', 'Mengekor pasar'], ['laba', 'Memaksakan laba'], ['ok', 'Seimbang']], benar: 'ekor', fb: 'Tepat, ini mengekor pasar membabi buta. Selisih Rp1.000 per unit tidak akan sanggup menutup biaya tetap; perang harga mempercepat kelelahan modal.' },
+    { q: 'Produk baru, belum dikenal. Kamu memasang Rp35.000 padahal pesaing Rp15.000–Rp22.000, karena ingin cepat balik modal.', a: [['ekor', 'Mengekor pasar'], ['laba', 'Memaksakan laba'], ['ok', 'Seimbang']], benar: 'laba', fb: 'Tepat, ini memaksakan laba tanpa melihat daya beli dan alternatif pembeli. Produk bagus pun terasa kemahalan.' },
+    { q: 'HPP Rp11.200, rata-rata pesaing Rp18.000, anggaran pembeli Rp15.000–Rp25.000. Kamu memasang Rp18.000 sambil menonjolkan takaran yang konsisten.', a: [['ekor', 'Mengekor pasar'], ['laba', 'Memaksakan laba'], ['ok', 'Seimbang']], benar: 'ok', fb: 'Tepat, harga berada di atas lantai HPP, sejajar pasar, dan masuk kantong pembeli. Inilah keseimbangan pasar dan laba.' }
+  ];
+  var AUDIT = [
+    'Target pembeli jelas: harga dirancang untuk segmen sasaran utama.',
+    'Semua komponen HPP masuk: bahan (termasuk susut), kemasan, tenaga kerja, overhead.',
+    'Buffer keamanan 3%–5% sudah tersedia.',
+    'Harga berada di atas lantai biaya dengan selisih yang aman.',
+    'Harga pesaing langsung sudah dicek.',
+    'Pesaing substitusi sudah dipertimbangkan.',
+    'Pesaing tidak langsung sudah diantisipasi.',
+    'Biaya kanal (aplikasi/marketplace/reseller) sudah dihitung.',
+    'Target keterjualan & BEP masuk akal dengan kapasitasku.',
+    'Penyajian harga mudah dibaca dan ada opsi paket/tiering.'
+  ];
+  var TINGKAT = ['Dasar', 'Standar', 'Lengkap'];
+  var CONTOH = {
+    kopi: { jenis: 'kuliner', produk: 'Es Kopi Susu Gula Aren', satuan: 'gelas', buffer: 5, upah: 30000, menit: 3, overhead: 600,
+      rows: [['Biji kopi (gram)', 180000, 1000, 18], ['Susu segar (ml)', 20000, 1000, 150], ['Gula aren cair (ml)', 35000, 1000, 30], ['Es batu (porsi)', 15000, 30, 1], ['Gelas + tutup + sedotan', 60000, 100, 1], ['Stiker label & kantong', 25000, 100, 1]] },
+    totebag: { jenis: 'fisik', produk: 'Totebag Kanvas Custom', satuan: 'pcs', buffer: 4, upah: 34000, menit: 15, overhead: 1200,
+      rows: [['Kain kanvas (meter)', 35000, 1, 0.55], ['Tali webbing (meter)', 4000, 1, 0.7], ['Benang + label woven (paket 100)', 270000, 100, 1], ['Sablon 1 warna', 6000, 1, 1], ['Plastik OPP + stiker (100 set)', 90000, 100, 1]] },
+    sepatu: { jenis: 'jasa', produk: 'Cuci Sepatu Deep Cleaning', satuan: 'pasang', buffer: 5, upah: 30000, menit: 30, overhead: 2500,
+      rows: [['Sabun sepatu (ml)', 120000, 500, 15], ['Pembersih midsole (ml)', 80000, 250, 5], ['Parfum antibakteri (ml)', 60000, 250, 4], ['Kertas pengganjal & plastik wrap', 50000, 50, 1]] }
+  };
+  var PAKET = [
+    { id: 'superlite', nama: 'Superlite', harga: 'Rp19rb', isi: ['Ebook Jangan Resign Dulu, Bisnis Itu Rumit?', 'Lembar kerja interaktif: dana darurat, validasi, buku kas, kesiapan resign'] },
+    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Semua isi Superlite', 'Ebook Mulai Bisnis Beneran dari Nol + lembar kerjanya (pembeli utama, biaya bulanan & titik impas, saluran jualan)', '20 template prompt bisnis'] },
+    { id: 'pro', nama: 'Pro', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Ebook 30 Hari Jualan Pertama', 'SOP Beneran Bisnis', 'Total 35 template prompt + hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol'] },
+    { id: 'lengkap', nama: 'Lengkap', harga: 'Rp149rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram, termasuk kalkulator harga & keuntungan', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
+  ];
+
+  /* ---------- render bagian dinamis (sebelum isi data) ---------- */
+  $('kuis').innerHTML = KUIS.map(function (k, i) {
+    return '<div class="quiz"><div class="q">' + (i + 1) + '. ' + esc(k.q) + '</div><div class="seg" style="align-self:flex-start">' +
+      k.a.map(function (o) { return '<label><input type="radio" name="kuis' + i + '" value="' + o[0] + '">' + o[1] + '</label>'; }).join('') +
+      '</div><div class="fbq hidden" id="fbq' + i + '"></div></div>';
+  }).join('');
+  $('pesaing-langsung').innerHTML = [0, 1, 2].map(function (i) {
+    return '<div class="field" style="gap:6px;border:1.5px solid #E7E5DF;border-radius:14px;padding:12px"><b class="small">Pesaing ' + (i + 1) + '</b><input name="pl' + i + '_nama" id="pl' + i + '_nama" type="text" maxlength="60" placeholder="Nama / lokasi"><input name="pl' + i + '_harga" id="pl' + i + '_harga" type="number" min="0" step="500" placeholder="Harga (Rp)"><input name="pl' + i + '_beda" id="pl' + i + '_beda" type="text" maxlength="80" placeholder="Kelebihan / porsi / kemasan"></div>';
+  }).join('');
+  $('pesaing-sub').innerHTML = [0, 1].map(function (i) {
+    return '<div class="field" style="gap:6px;border:1.5px solid #E7E5DF;border-radius:14px;padding:12px"><b class="small">Substitusi ' + (i + 1) + '</b><input name="ps' + i + '_nama" id="ps' + i + '_nama" type="text" maxlength="60" placeholder="Contoh: es teh jumbo"><input name="ps' + i + '_harga" id="ps' + i + '_harga" type="number" min="0" step="500" placeholder="Harga (Rp)"></div>';
+  }).join('');
+  $('tier-body').innerHTML = TINGKAT.map(function (t, i) {
+    return '<tr><td><b>' + t + '</b></td><td><input name="t' + i + '_nama" type="text" maxlength="50" placeholder="' + ['Cuci cepat', 'Deep cleaning', 'Deep + unyellowing'][i] + '"></td><td><input name="t' + i + '_hpp" type="number" min="0" step="100"></td><td><input name="t' + i + '_jual" type="number" min="0" step="500"></td><td class="saldo" id="tm' + i + '">-</td></tr>';
+  }).join('');
+  $('audit-list').innerHTML = AUDIT.map(function (t, i) {
+    return '<div class="chk"><span>' + (i + 1) + '. ' + esc(t) + ' <span class="tag ok hidden" id="ad' + i + '">data ✓</span></span><div class="seg"><label><input type="radio" name="a' + i + '" value="ya">Sudah</label><label class="no"><input type="radio" name="a' + i + '" value="belum">Belum</label></div></div>';
+  }).join('');
+  $('step-labels').innerHTML = steps.map(function (s, i) { return '<button type="button" role="tab" data-go="' + (i + 1) + '">' + s.getAttribute('data-tab') + '</button>'; }).join('');
+  [].forEach.call($('step-labels').querySelectorAll('button'), function (b) { b.addEventListener('click', function () { bukaLangkah(+b.getAttribute('data-go')); }); });
+
+  /* ---------- tabel bahan ---------- */
+  function renderBahan() {
+    $('bahan-body').innerHTML = bahan.map(function (r, i) {
+      return '<tr><td><input data-k="n" data-i="' + i + '" type="text" maxlength="60" value="' + esc(r.n) + '" placeholder="Nama bahan/kemasan"></td>' +
+        '<td><input data-k="h" data-i="' + i + '" type="number" min="0" step="100" value="' + esc(r.h) + '"></td>' +
+        '<td><input data-k="i" data-i="' + i + '" type="number" min="0" step="any" value="' + esc(r.i) + '"></td>' +
+        '<td><input data-k="p" data-i="' + i + '" type="number" min="0" step="any" value="' + esc(r.p) + '"></td>' +
+        '<td class="saldo" data-b="' + i + '">-</td><td><button class="del" type="button" data-del="' + i + '" aria-label="Hapus baris">×</button></td></tr>';
+    }).join('');
+    perbaruiLangsung();
+  }
+  function biayaBaris(r) { var i = num(r.i); return i > 0 ? num(r.h) * num(r.p) / i : 0; }
+  $('bahan-body').addEventListener('input', function (e) { var t = e.target, i = t.getAttribute('data-i'); if (i == null) return; bahan[+i][t.getAttribute('data-k')] = t.value; perbaruiLangsung(); simpan(); });
+  $('bahan-body').addEventListener('click', function (e) { var i = e.target.getAttribute('data-del'); if (i == null) return; bahan.splice(+i, 1); if (!bahan.length) bahan.push({ n: '', h: '', i: '', p: '' }); renderBahan(); simpan(); });
+  $('btn-tambah-bahan').addEventListener('click', function () { bahan.push({ n: '', h: '', i: '', p: '' }); renderBahan(); simpan(); var ins = $('bahan-body').querySelectorAll('input[data-k="n"]'); ins[ins.length - 1].focus(); });
+
+  /* ---------- simpan & muat ---------- */
+  function ambilData() {
+    var d = {};
+    [].forEach.call(form.elements, function (el) {
+      if (!el.name || el.hasAttribute('data-k')) return;
+      if (el.type === 'checkbox') { if (!d[el.name]) d[el.name] = []; if (el.checked) d[el.name].push(el.value); }
+      else if (el.type === 'radio') { if (el.checked) d[el.name] = el.value; else if (!(el.name in d)) d[el.name] = ''; }
+      else d[el.name] = el.value.trim();
+    });
+    d.bahan = bahan.map(function (r) { return { n: r.n, h: r.h, i: r.i, p: r.p }; }); d.langkah = langkah;
+    return d;
+  }
+  function isiForm(d) {
+    [].forEach.call(form.elements, function (el) {
+      if (!el.name || !(el.name in d) || el.hasAttribute('data-k')) return;
+      var v = d[el.name];
+      if (el.type === 'checkbox') el.checked = Array.isArray(v) && v.indexOf(el.value) > -1;
+      else if (el.type === 'radio') el.checked = v === el.value;
+      else el.value = v == null ? '' : v;
+    });
+    bahan = Array.isArray(d.bahan) ? d.bahan.filter(function (r) { return r && typeof r === 'object'; }) : [];
+  }
+  var timer = null;
+  function simpan() {
+    clearTimeout(timer);
+    timer = setTimeout(function () { var ok = simpanLS(KUNCI, ambilData()); $('status-simpan').textContent = ok ? 'Tersimpan otomatis ✓' : 'Browser tidak mengizinkan penyimpanan'; tandaiTerisi(); }, 250);
+  }
+
+  /* ---------- hitungan ---------- */
+  function hitungHPP(d) {
+    var rows = (d.bahan || []).map(function (r) { return { n: r.n, b: biayaBaris(r) }; }).filter(function (r) { return r.b > 0; });
+    var sub = rows.reduce(function (s, r) { return s + r.b; }, 0);
+    var buf = sub * num(d.buffer) / 100, tk = num(d.upah) * num(d.menit) / 60, oh = num(d.overhead);
+    return { rows: rows, sub: sub, buf: buf, tk: tk, oh: oh, hpp: sub + buf + tk + oh };
+  }
+  function hitungPesaing(d) {
+    var l = [0, 1, 2].map(function (i) { return num(d['pl' + i + '_harga']); }).filter(function (x) { return x > 0; });
+    var s = [0, 1].map(function (i) { return num(d['ps' + i + '_harga']); }).filter(function (x) { return x > 0; });
+    var avg = l.length ? l.reduce(function (a, b) { return a + b; }, 0) / l.length : 0;
+    return { l: l, s: s, min: l.length ? Math.min.apply(null, l) : 0, max: l.length ? Math.max.apply(null, l) : 0, avg: avg,
+      smin: s.length ? Math.min.apply(null, s) : 0, smax: s.length ? Math.max.apply(null, s) : 0 };
+  }
+  function hitungOpsi(d, harga, hpp) {
+    var pot = harga * num(d.potong) / 100, sel = harga - pot - hpp, tetap = num(d.tetap), hari = num(d.hari) || 30;
+    var bep = tetap > 0 && sel > 0 ? Math.ceil(tetap / sel) : 0;
+    return { harga: harga, pot: pot, sel: sel, margin: harga > 0 ? sel / harga : 0, markup: hpp > 0 ? (harga - hpp) / hpp : 0, bep: bep, bepHari: bep ? bep / hari : 0, rugi: harga > 0 && sel <= 0 };
+  }
+  function hargaPilih(d) { return num(d.harga_final) || num(d['opsi_' + (d.pilih || '')]) || 0; }
+  function hargaSaran(hpp, tm, pot) { var r = 1 - tm / 100 - pot / 100; return r > 0.05 && hpp > 0 ? hpp / r : 0; }
+  function bulat500(x) { return Math.ceil(x / 500) * 500; }
+  function satuan(d) { return d.satuan || SATUAN[d.jenis] || 'unit'; }
+
+  function auditData(d, h, p, o) {
+    var tierOk = [0, 1, 2].some(function (i) { return num(d['t' + i + '_jual']) > num(d['t' + i + '_hpp']) && num(d['t' + i + '_hpp']) > 0; });
+    var bdOk = num(d.bd_paket) > 0;
+    return [
+      !!d.segmen && len(d.b1_pembeli) > 10,
+      h.rows.length >= 2 && h.tk > 0 && h.oh > 0,
+      num(d.buffer) >= 3,
+      o.harga > 0 && o.margin >= 0.2,
+      p.l.length >= 2,
+      p.s.length >= 1,
+      len(d.b3_tl) > 2,
+      d.potong !== '' && d.potong != null,
+      o.bepHari > 0 && num(d.kapasitas) >= o.bepHari,
+      num(d.harga_tampil) > 0 && (tierOk || bdOk)
+    ];
+  }
+
+  /* ---------- tampilan langsung ---------- */
+  function perbaruiLangsung() {
+    var d = ambilData(), h = hitungHPP(d), p = hitungPesaing(d), st = satuan(d);
+    [].forEach.call(document.querySelectorAll('.lbl-satuan'), function (s) { s.textContent = st; });
+    // lembar 1
+    $('tip-jenis').classList.toggle('hidden', !TIP[d.jenis]); $('tip-jenis').textContent = TIP[d.jenis] || '';
+    KUIS.forEach(function (k, i) { var v = d['kuis' + i], el = $('fbq' + i); el.classList.toggle('hidden', !v); if (v) el.innerHTML = v === k.benar ? '✅ ' + esc(k.fb) : '🤔 Coba lagi. Bandingkan harga dengan HPP, harga pesaing, dan anggaran pembeli.'; });
+    // lembar 2
+    (d.bahan || []).forEach(function (r, i) { var c = document.querySelector('[data-b="' + i + '"]'); if (c) c.textContent = biayaBaris(r) ? rupiah(biayaBaris(r)) : '-'; });
+    var c = line('Subtotal bahan &amp; kemasan', rupiah(h.sub)) + line('Buffer ' + (num(d.buffer) || 0) + '%', rupiah(h.buf)) + line('Tenaga kerja langsung', rupiah(h.tk)) + line('Overhead', rupiah(h.oh)) + line('<b>HPP per ' + esc(st) + '</b>', rupiah(h.hpp), 'big');
+    $('calc-hpp').innerHTML = c;
+    var fb = [];
+    if (h.hpp > 0) {
+      if (!num(d.buffer)) fb.push(note('warn', 'Belum ada buffer. Tambahkan 3%–5% supaya margin tidak langsung jebol saat harga bahan naik.'));
+      if (!h.tk) fb.push(note('warn', 'Tenaga kerja masih nol. Walau dikerjakan sendiri, hitung waktumu supaya usaha tetap untung saat kelak dibantu orang lain.'));
+      if (!h.oh) fb.push(note('warn', 'Overhead masih nol. Gas, listrik, air, dan perlengkapan habis pakai ikut terserap di setiap unit.'));
+      if (h.rows.length < 2) fb.push(note('info', 'Baru ' + h.rows.length + ' komponen bahan/kemasan. Jangan lupa wadah, label, dan pelengkap.'));
+      if (h.sub > 0) fb.push(note('info', 'Bahan &amp; kemasan = ' + persen(h.sub / h.hpp) + ' dari HPP, tenaga kerja = ' + persen(h.tk / h.hpp) + '.'));
+    }
+    $('fb-hpp').innerHTML = fb.join('');
+    // lembar 3
+    $('calc-pesaing').innerHTML = p.l.length ? line('Kisaran pesaing langsung', rupiah(p.min) + ' – ' + rupiah(p.max)) + line('Rata-rata pesaing langsung', rupiah(p.avg)) + (p.s.length ? line('Kisaran substitusi', rupiah(p.smin) + ' – ' + rupiah(p.smax)) : '') + (h.hpp ? line('HPP-mu (lantai)', rupiah(h.hpp)) : '') : '<div class="hint">Isi harga pesaing, kisaran dan rata-ratanya muncul di sini.</div>';
+    var fp = $('fb-posisi');
+    if (d.posisi && p.l.length) {
+      fp.classList.remove('hidden');
+      var target = d.posisi === 'ekonomis' ? p.min : d.posisi === 'standar' ? p.avg : p.max;
+      fp.className = 'note ' + (h.hpp && target <= h.hpp * 1.15 ? 'bad' : 'info');
+      fp.innerHTML = 'Posisi ' + POSISI[d.posisi] + ' berarti harga di sekitar <b>' + rupiah(target) + '</b>.' + (h.hpp ? (target <= h.hpp * 1.15 ? ' Hati-hati: angka ini terlalu dekat dengan HPP-mu (' + rupiah(h.hpp) + '). Pilih posisi lain atau perkuat pembeda.' : ' Selisih kotor sekitar ' + rupiah(target - h.hpp) + ' sebelum potongan kanal.') : '') + (d.posisi === 'atas' && !len(d.b3_beda) ? ' Posisi atas butuh pembeda yang terlihat; isi pertanyaan 4.' : '');
+    } else fp.classList.add('hidden');
+    // lembar 4
+    $('calc-hpp-ringkas').innerHTML = line('HPP per ' + esc(st) + ' (dari Lembar 2)', h.hpp ? rupiah(h.hpp) : 'belum diisi') + (p.l.length ? line('Pesaing langsung', rupiah(p.min) + ' – ' + rupiah(p.max) + ' (rata-rata ' + rupiah(p.avg) + ')') : '');
+    var hari = num(d.hari) || 30, rows = '';
+    var head = '<thead><tr><th></th><th>Harga</th><th>Potongan</th><th>Selisih/unit</th><th>Margin</th><th>Markup</th><th>BEP/bulan</th><th>BEP/hari</th></tr></thead><tbody>';
+    ['a', 'b', 'c'].forEach(function (k) {
+      var hg = num(d['opsi_' + k]); if (!hg) { rows += '<tr><td><b>' + k.toUpperCase() + '</b></td><td colspan="7" class="hint">isi harga opsi ' + k.toUpperCase() + '</td></tr>'; return; }
+      var o = hitungOpsi(d, hg, h.hpp), warna = o.rugi ? '#E11D48' : o.margin < 0.2 ? '#CA8A04' : '#013FF4';
+      rows += '<tr' + (d.pilih === k ? ' style="background:#EEF3FF"' : '') + '><td><b>' + k.toUpperCase() + '</b></td><td>' + rupiah(hg) + '</td><td>' + (o.pot ? rupiah(o.pot) : '-') + '</td><td style="color:' + warna + ';font-weight:700">' + rupiah(o.sel) + '</td><td style="color:' + warna + ';font-weight:700">' + (h.hpp ? persen(o.margin) : '-') + '</td><td>' + (h.hpp ? persen(o.markup) : '-') + '</td><td>' + (o.rugi ? 'rugi' : o.bep ? angka(o.bep) : '-') + '</td><td>' + (o.bepHari ? '±' + (Math.round(o.bepHari * 10) / 10).toLocaleString('id-ID') : '-') + '</td></tr>';
+    });
+    $('tabel-opsi').innerHTML = head + rows + '</tbody>';
+    var tm = num(d.target_margin), sr = hargaSaran(h.hpp, tm, num(d.potong)), s0 = hargaSaran(h.hpp, tm, 0);
+    $('calc-saran').innerHTML = tm && h.hpp ? line('Harga saran (margin ' + tm + '%)', rupiah(bulat500(s0))) + (num(d.potong) ? line('Harga di kanal (potongan ' + num(d.potong) + '%)', sr ? rupiah(bulat500(sr)) : 'tidak mungkin') : '') : '<div class="hint">Isi target margin untuk melihat harga saran dengan rumus HPP ÷ (1 − margin).</div>';
+    var hp = num(d['opsi_' + (d.pilih || '')]), op = hitungOpsi(d, hp, h.hpp), kap = num(d.kapasitas), pk = num(d.perkiraan), fbp = [];
+    $('calc-pilih').innerHTML = hp ? line('Harga pilihan', rupiah(hp)) + line('Selisih per ' + esc(st) + ' setelah potongan', rupiah(op.sel)) + line('Titik impas', op.bep ? angka(op.bep) + ' ' + esc(st) + '/bulan · ±' + (Math.round(op.bepHari * 10) / 10).toLocaleString('id-ID') + '/hari' : (op.rugi ? 'tidak tercapai (rugi per unit)' : 'isi biaya tetap')) + (pk && op.sel > 0 ? line('Perkiraan laba kotor bulanan', rupiah(pk * hari * op.sel - num(d.tetap))) : '') : '<div class="hint">Pilih satu opsi untuk melihat titik impas dan perbandingannya dengan kapasitasmu.</div>';
+    if (hp && op.rugi) fbp.push(note('bad', 'Harga ini di bawah HPP + potongan kanal. Setiap ' + esc(st) + ' terjual justru menggerus modal.'));
+    else if (hp && op.margin < 0.2 && h.hpp) fbp.push(note('warn', 'Margin di bawah 20%. Sedikit kenaikan biaya atau satu promo saja bisa menghabiskan selisihmu.'));
+    if (op.bepHari && kap) fbp.push(op.bepHari <= kap ? note('ok', 'BEP harian (±' + Math.ceil(op.bepHari) + ') masih di bawah kapasitasmu (' + kap + '/hari). Secara hitungan, harga ini masuk akal.') : note('bad', 'BEP harian (±' + Math.ceil(op.bepHari) + ') melebihi kapasitasmu (' + kap + '/hari). Harga ini tidak mungkin menutup biaya tetap; naikkan harga, tekan biaya tetap, atau tambah kapasitas.'));
+    if (op.bepHari && pk) fbp.push(pk >= op.bepHari ? note('ok', 'Perkiraan penjualanmu (' + pk + '/hari) melewati BEP. Saatnya membuktikan di lapangan.') : note('warn', 'Perkiraan penjualan (' + pk + '/hari) masih di bawah BEP (±' + Math.ceil(op.bepHari) + '/hari). Fokus berikutnya: cara mendapatkan pembeli, bukan sekadar menurunkan harga.'));
+    $('fb-pilih').innerHTML = fbp.join('');
+    if (hp) $('harga_final').placeholder = 'Dari opsi ' + d.pilih.toUpperCase() + ': ' + rupiah(hp);
+    // lembar 5
+    var ht = num(d.harga_tampil), ft = $('fb-tampil');
+    if (ht) {
+      ft.classList.remove('hidden');
+      if (h.hpp && ht <= h.hpp) { ft.className = 'note bad'; ft.innerHTML = 'Harga tampil di bawah HPP. Periksa lagi angkanya.'; }
+      else if (d.segmen === 'premium') { ft.className = 'note info'; ft.innerHTML = 'Untuk segmen premium, angka bulat sering terlihat lebih meyakinkan. Pastikan nilai yang ditawarkan terasa sebanding.'; }
+      else if (ht % 1000 === 0 && ht >= 5000) { var ch = ht - 500, mc = h.hpp ? hitungOpsi(d, ch, h.hpp).margin : 0; ft.className = 'note info'; ft.innerHTML = 'Charm pricing: ' + rupiah(ch) + ' sering terasa lebih ringan dari ' + rupiah(ht) + '.' + (h.hpp ? ' Margin di ' + rupiah(ch) + ' menjadi ' + persen(mc) + (mc < 0.2 ? ', terlalu tipis, jadi tetap pakai ' + rupiah(ht) + '.' : '.') : ''); }
+      else { ft.className = 'note ok'; ft.innerHTML = 'Angka ini sudah praktis. Pastikan mudah untuk kembalian dan pencatatan.'; }
+    } else ft.classList.add('hidden');
+    var bdP = num(d.bd_paket), bdH = num(d.bd_hpp), utama = ht || hargaPilih(d);
+    if (bdP && h.hpp) {
+      var totH = h.hpp + bdH, sat = utama + num(d.bd_jual), selB = bdP - totH;
+      $('calc-bundling').innerHTML = line('Harga beli satuan', rupiah(sat)) + line('Total HPP paket', rupiah(totH)) + line('Hemat untuk pembeli', rupiah(sat - bdP)) + line('Selisih kotor paket', '<span style="color:' + (selB / bdP < 0.2 ? '#E11D48' : '#013FF4') + '">' + rupiah(selB) + ' (' + persen(selB / bdP) + ')</span>');
+    } else $('calc-bundling').innerHTML = '<div class="hint">Isi HPP dan harga pelengkap serta harga paket. Selisih kotor paket dihitung dari HPP di Lembar 2.</div>';
+    var tierFb = [];
+    [0, 1, 2].forEach(function (i) {
+      var th = num(d['t' + i + '_hpp']), tj = num(d['t' + i + '_jual']), el = $('tm' + i);
+      if (th && tj) { var m = (tj - th) / tj; el.textContent = persen(m); el.style.color = m < 0.2 ? '#E11D48' : '#013FF4'; if (m < 0.2) tierFb.push(TINGKAT[i]); } else { el.textContent = '-'; el.style.color = ''; }
+    });
+    $('fb-tier').innerHTML = tierFb.length ? note('warn', 'Margin tingkat ' + tierFb.join(', ') + ' di bawah 20%. Tingkat yang lebih murah boleh lebih tipis, tapi jangan sampai di bawah HPP.') : '';
+    var ps = d.b5_pesan || '', cek = [/karena|sebab|naik/i.test(ps), /mulai|tanggal|bulan|minggu|per\s/i.test(ps), /tetap|sama/i.test(ps)];
+    $('cek-pesan').textContent = len(ps) ? 'Cek pesan: ' + (cek[0] ? '✅' : '⬜') + ' alasan · ' + (cek[1] ? '✅' : '⬜') + ' kapan berlaku · ' + (cek[2] ? '✅' : '⬜') + ' yang tetap sama' : '';
+    // lembar 6
+    var oF = hitungOpsi(d, hargaPilih(d), h.hpp), ad = auditData(d, h, p, oF);
+    ad.forEach(function (ok, i) { $('ad' + i).classList.toggle('hidden', !ok); });
+    $('calc-jadwal').innerHTML = d.mulai ? line('Mulai uji harga', tglID(d.mulai)) + line('Evaluasi pertama (hari ke-14)', tglID(tambahHari(d.mulai, 14))) + line('Keputusan lanjut/sesuaikan (hari ke-30)', tglID(tambahHari(d.mulai, 30))) : '<div class="hint">Pilih tanggal mulai, jadwal evaluasi hari ke-14 dan ke-30 muncul otomatis.</div>';
+  }
+
+  /* ---------- penilaian ---------- */
+  function nilai(d) {
+    var h = hitungHPP(d), p = hitungPesaing(d), hg = hargaPilih(d), o = hitungOpsi(d, hg, h.hpp), kap = num(d.kapasitas), pk = num(d.perkiraan), A = [];
+    function area(id, judul, skor, maks, pesan) { A.push({ id: id, judul: judul, skor: Math.max(0, Math.min(maks, Math.round(skor))), maks: maks, pesan: pesan }); }
+    var kuisOk = KUIS.filter(function (k, i) { return d['kuis' + i] === k.benar; }).length;
+    var s1 = (d.segmen ? 3 : 0) + (len(d.b1_pembeli) > 20 ? 3 : len(d.b1_pembeli) ? 1 : 0) + (num(d.b1_ang_max) ? 3 : 0) + ((d.nilai || []).length ? 2 : 0) + kuisOk * 4 / 3;
+    area('bab-1', 'Bab 1 · Harga untuk siapa', s1, 15, s1 >= 12 ? 'Pembeli sasaranmu jelas, lengkap dengan kisaran anggarannya. Ini kompas untuk semua keputusan harga berikutnya.' : 'Profil pembeli belum tajam. Tanpa segmen dan kisaran anggaran, harga mudah meleset ke terlalu murah atau terlalu mahal.');
+    var s2 = (h.rows.length >= 3 ? 6 : h.rows.length * 2) + (num(d.buffer) >= 3 ? 4 : num(d.buffer) ? 2 : 0) + (h.tk ? 5 : 0) + (h.oh ? 4 : 0) + (h.hpp ? 4 : 0) + ((d.lupa || []).length ? 2 : 0);
+    area('bab-2', 'Bab 2 · HPP', s2, 25, s2 >= 20 ? 'HPP-mu lengkap dengan empat komponen dan buffer. Lantai biayamu bisa dipercaya.' : 'HPP belum lengkap' + (!h.tk ? ', tenaga kerja belum dihitung' : '') + (!h.oh ? ', overhead belum ada' : '') + (!num(d.buffer) ? ', tanpa buffer' : '') + '. Lantai biaya yang terlalu rendah membuat untung hanya di atas kertas.');
+    var s3 = Math.min(3, p.l.length) * 5 / 3 + (p.s.length ? 3 : 0) + (len(d.b3_tl) ? 2 : 0) + (len(d.b3_beda) > 5 ? 3 : 0) + (d.posisi ? 2 : 0);
+    area('bab-3', 'Bab 3 · Peta pesaing', s3, 15, s3 >= 12 ? 'Ketiga lapis pesaing sudah terpetakan, dan pembedamu tertulis jelas.' : 'Peta pesaing belum lengkap. Catat minimal tiga harga pesaing langsung dan satu substitusi supaya tahu batas kewajaran harga.');
+    var ad = auditData(d, h, p, o), opsiN = ['a', 'b', 'c'].filter(function (k) { return num(d['opsi_' + k]); }).length;
+    var s4 = (num(d.tetap) ? 4 : 0) + opsiN * 4 / 3 + (d.pilih ? 2 : 0) + (o.margin >= 0.3 ? 6 : o.margin >= 0.2 ? 3 : 0) + (o.bepHari && kap >= o.bepHari ? 5 : 0) + (o.bepHari && pk >= o.bepHari ? 4 : pk ? 1 : 0);
+    area('bab-4', 'Bab 4 · Harga jual ideal', s4, 25, o.rugi ? 'Harga pilihanmu masih di bawah HPP + potongan kanal. Ini prioritas nomor satu untuk diperbaiki.' : s4 >= 20 ? 'Harga pilihanmu sehat: margin aman, BEP harian di bawah kapasitas, dan perkiraan penjualan melewatinya.' : (o.bepHari && kap && kap < o.bepHari ? 'BEP harian melebihi kapasitasmu. Harga atau biaya tetap perlu ditinjau ulang.' : 'Simulasi belum lengkap. Isi biaya tetap, tiga opsi harga, kapasitas, dan perkiraan penjualan supaya titik impas terlihat.'));
+    var tierOk = [0, 1, 2].some(function (i) { var th = num(d['t' + i + '_hpp']), tj = num(d['t' + i + '_jual']); return th && tj > th; });
+    var bdOk = num(d.bd_paket) && h.hpp && (num(d.bd_paket) - h.hpp - num(d.bd_hpp)) / num(d.bd_paket) >= 0.2;
+    var s5 = (num(d.harga_tampil) ? 2 : 0) + (bdOk ? 3 : num(d.bd_paket) ? 1 : 0) + (tierOk ? 2 : 0) + ((d.pemicu || []).length ? 1 : 0) + (len(d.b5_pesan) > 40 ? 2 : len(d.b5_pesan) ? 1 : 0);
+    area('bab-5', 'Bab 5 · Eksekusi &amp; paket', s5, 10, s5 >= 8 ? 'Penyajian, paket, dan rencana kenaikan harga sudah siap. Pembeli akan lebih mudah memutuskan.' : 'Siapkan cara menyajikan harga dan minimal satu paket (bundling atau tingkat) yang tetap di atas HPP.');
+    var ya = AUDIT.filter(function (t, i) { return d['a' + i] === 'ya'; }).length;
+    var s6 = ya * 0.8 + (d.mulai ? 1 : 0) + ((d.komitmen || []).length ? 1 : 0);
+    area('audit', 'Audit &amp; keputusan', s6, 10, ya >= 8 ? 'Checklist audit hampir semua terpenuhi dan jadwal uji sudah ditetapkan.' : 'Masih ada ' + (10 - ya) + ' poin audit yang belum terpenuhi. Selesaikan sebelum harga dirilis.');
+    var total = A.reduce(function (s, a) { return s + a.skor; }, 0);
+    var level, judul, ringkas, warna;
+    if (total >= 80) { level = 'Harga siap diuji'; judul = 'Hargamu berdiri di atas hitungan yang kokoh.'; ringkas = 'Lantai biaya, posisi pesaing, dan titik impas sudah saling cocok. Saatnya membuktikan di lapangan.'; warna = ['#DCFCE7', '#166534']; }
+    else if (total >= 60) { level = 'Hampir siap'; judul = 'Tinggal beberapa celah sebelum harga dirilis.'; ringkas = 'Sebagian besar hitungan sudah ada. Lengkapi bagian yang masih kuning agar keputusanmu tidak bergantung pada tebakan.'; warna = ['#D9E3FF', '#013FF4']; }
+    else if (total >= 40) { level = 'Perlu dipertajam'; judul = 'Fondasinya ada, hitungannya belum utuh.'; ringkas = 'Beberapa angka penting masih kosong atau belum aman. Ikuti tiga langkah prioritas di bawah.'; warna = ['#FEF9C3', '#854D0E']; }
+    else { level = 'Masih menebak'; judul = 'Hargamu masih lebih banyak tebakan daripada hitungan.'; ringkas = 'Tidak apa-apa, semua mulai dari sini. Lengkapi HPP dan peta pesaing dulu.'; warna = ['#FFE4E6', '#9F1239']; }
+    var LANGKAH = {
+      'bab-1': 'Tanya 5 calon pembeli berapa biasanya mereka keluarkan untuk kebutuhan ini, lalu perbarui profil pembeli (Lembar 1).',
+      'bab-2': 'Lengkapi HPP: tambahkan kemasan, tenaga kerja, overhead, dan buffer 3%–5% (Lembar 2).',
+      'bab-3': 'Akhir pekan ini, catat harga 3 pesaing langsung dan 2 substitusi beserta kelebihannya (Lembar 3).',
+      'bab-4': 'Isi biaya tetap, kapasitas, dan perkiraan penjualan, lalu pilih opsi yang BEP hariannya di bawah kapasitas (Lembar 4).',
+      'bab-5': 'Rancang satu paket bundling atau tingkat jangkar yang marginnya tetap di atas 20% (Lembar 5).',
+      'audit': 'Jawab semua poin checklist audit dan tetapkan tanggal mulai uji harga (Lembar 6).'
+    };
+    var urut = A.slice().sort(function (a, b) { return a.skor / a.maks - b.skor / b.maks; });
+    var langkahList = urut.filter(function (a) { return a.skor / a.maks < 0.85; }).slice(0, 3).map(function (a) { return LANGKAH[a.id]; });
+    var cad = ['Mulai jual di harga ' + (hg ? rupiah(hg) : 'pilihanmu') + (d.mulai ? ' pada ' + tglID(d.mulai) : ' minggu ini') + ' dan catat jumlah terjual setiap hari.', 'Setiap akhir pekan, bandingkan rata-rata penjualan harian dengan BEP harian' + (o.bepHari ? ' (±' + Math.ceil(o.bepHari) + ')' : '') + '.', 'Hitung ulang HPP setiap kali belanja bahan dengan harga baru.'];
+    while (langkahList.length < 3) langkahList.push(cad.shift());
+    var rek = total < 45 ? 'superlite' : (o.bepHari && pk && pk < o.bepHari) ? 'pro' : total >= 80 ? 'lengkap' : 'starter';
+    return { areas: A, total: total, level: level, judul: judul, ringkas: ringkas, warna: warna, langkah: langkahList, rek: rek, hpp: h, pes: p, op: o, harga: hg, audit: ad, ya: ya };
+  }
+  function kelas(r) { return r >= .75 ? 'ok' : r >= .45 ? 'mid' : 'low'; }
+  function labelTag(r) { return r >= .75 ? 'Kuat' : r >= .45 ? 'Cukup' : 'Perlu dilengkapi'; }
+  function warnaBar(r) { return r >= .75 ? '#013FF4' : r >= .45 ? '#CA8A04' : '#E11D48'; }
+
+  /* ---------- navigasi ---------- */
+  function terisi(n) {
+    var st = steps[n - 1], ada = false;
+    [].forEach.call(st.querySelectorAll('input,textarea,select'), function (el) {
+      if (!el.name) return;
+      if (el.type === 'checkbox' || el.type === 'radio') { if (el.checked) ada = true; } else if (el.value.trim()) ada = true;
+    });
+    if (n === 2 && bahan.some(function (r) { return biayaBaris(r) > 0; })) ada = true;
+    return ada;
+  }
+  function tandaiTerisi() {
+    var c = 0;
+    [].forEach.call($('step-labels').querySelectorAll('button'), function (b, i) { var t = terisi(i + 1); if (t) c++; b.classList.toggle('done', t && i + 1 !== langkah); });
+    $('lbl-isi').textContent = c + ' dari ' + TOTAL + ' lembar sudah terisi';
+  }
+  function bukaLangkah(n, tanpaScroll) {
+    langkah = Math.max(1, Math.min(TOTAL, n));
+    steps.forEach(function (s, i) { s.classList.toggle('hidden', i + 1 !== langkah); });
+    [].forEach.call($('step-labels').querySelectorAll('button'), function (b, i) { b.classList.toggle('on', i + 1 === langkah); b.setAttribute('aria-selected', i + 1 === langkah); });
+    $('progress-bar').style.width = (langkah / TOTAL * 100) + '%';
+    $('lbl-langkah').textContent = 'Lembar ' + langkah + ' dari ' + TOTAL;
+    $('lbl-judul').innerHTML = steps[langkah - 1].getAttribute('data-judul');
+    $('btn-kembali').style.visibility = langkah === 1 ? 'hidden' : 'visible';
+    $('btn-lanjut').classList.toggle('hidden', langkah === TOTAL);
+    $('btn-hasil').classList.toggle('hidden', langkah !== TOTAL);
+    $('hasil').classList.add('hidden'); $('lembar').classList.remove('hidden'); $('pembuka').classList.remove('hidden');
+    try { history.replaceState(null, '', '#' + steps[langkah - 1].getAttribute('data-id')); } catch (e) {}
+    tandaiTerisi(); simpan();
+    if (!tanpaScroll) $('lembar').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function idKeLangkah(h) { h = (h || '').replace('#', ''); for (var i = 0; i < steps.length; i++) if (steps[i].getAttribute('data-id') === h) return i + 1; return 0; }
+  $('btn-lanjut').addEventListener('click', function () { $('form-error').textContent = ''; bukaLangkah(langkah + 1); });
+  $('btn-kembali').addEventListener('click', function () { $('form-error').textContent = ''; bukaLangkah(langkah - 1); });
+  $('btn-hasil').addEventListener('click', function () { tampilHasil(); });
+  form.addEventListener('input', function () { perbaruiLangsung(); simpan(); });
+  form.addEventListener('change', function (e) {
+    if (e.target.id === 'jenis' && !$('satuan').value.trim() && SATUAN[e.target.value]) $('satuan').value = SATUAN[e.target.value];
+    perbaruiLangsung(); simpan();
+  });
+  window.addEventListener('hashchange', function () { var n = idKeLangkah(location.hash); if (n) bukaLangkah(n); else if (location.hash === '#hasil') tampilHasil(); });
+
+  [].forEach.call(document.querySelectorAll('[data-contoh]'), function (b) {
+    b.addEventListener('click', function () {
+      var c = CONTOH[b.getAttribute('data-contoh')];
+      if (!$('produk').value.trim()) { $('jenis').value = c.jenis; $('produk').value = c.produk; $('satuan').value = c.satuan; }
+      ['buffer', 'upah', 'menit', 'overhead'].forEach(function (k) { $(k).value = c[k]; });
+      bahan = c.rows.map(function (r) { return { n: r[0], h: String(r[1]), i: String(r[2]), p: String(r[3]) }; });
+      renderBahan(); simpan();
+    });
+  });
+  $('btn-isi-opsi').addEventListener('click', function () {
+    var p = hitungPesaing(ambilData());
+    if (!p.l.length) { $('form-error').textContent = 'Isi harga pesaing langsung di Lembar 3 dulu.'; return; }
+    $('form-error').textContent = '';
+    $('opsi_a').value = p.min; $('opsi_b').value = Math.round(p.avg / 500) * 500; $('opsi_c').value = p.max;
+    perbaruiLangsung(); simpan();
+  });
+  $('btn-contoh-pesan').addEventListener('click', function () {
+    var d = ambilData(), hg = num(d.harga_tampil) || hargaPilih(d);
+    $('b5_pesan').value = 'Halo Kak, terima kasih sudah langganan ' + (d.produk || 'produk kami') + '. Mulai bulan depan harganya menjadi ' + (hg ? rupiah(hg + 1000) : 'Rp....') + ' karena harga bahan baku naik. Takaran dan kualitas tetap sama, dan pelanggan rutin tetap dapat harga lama sampai akhir bulan ini.';
+    perbaruiLangsung(); simpan();
+  });
+
+  /* ---------- hasil ---------- */
+  function lembarKosong() { var k = []; for (var i = 1; i <= TOTAL; i++) if (!terisi(i)) k.push(i); return k; }
+  function tampilHasil() {
+    var kosong = lembarKosong();
+    if (kosong.length) {
+      var nm = kosong.map(function (n) { return steps[n - 1].getAttribute('data-tab'); });
+      bukaLangkah(kosong[0]);
+      $('form-error').textContent = 'Kesimpulan terbuka setelah semua lembar terisi. Masih kosong: ' + nm.join(', ') + '.';
+      return;
+    }
+    $('form-error').textContent = '';
+    var d = ambilData(), h = nilai(d); dataTerakhir = d; hasilTerakhir = h; simpanLS(KUNCI, d);
+    $('lembar').classList.add('hidden'); $('pembuka').classList.add('hidden'); $('hasil').classList.remove('hidden');
+    try { history.replaceState(null, '', '#hasil'); } catch (e) {}
+    $('ring-val').style.strokeDashoffset = 314.16 * (1 - h.total / 100);
+    $('ring-val').style.stroke = warnaBar(h.total / 100);
+    $('ring-text').textContent = h.total;
+    $('level-badge').textContent = h.level; $('level-badge').style.background = h.warna[0]; $('level-badge').style.color = h.warna[1];
+    $('hasil-judul').textContent = h.judul; $('hasil-ringkas').textContent = h.ringkas;
+    $('kesimpulan').innerHTML = kesimpulan(d, h).map(function (k) { return '<p>' + k + '</p>'; }).join('');
+    $('angka-kunci').innerHTML = angkaKunci(d, h).map(function (a) { return line(esc(a[0]), esc(a[1])); }).join('');
+    $('umpan-balik').innerHTML = h.areas.map(function (a) {
+      var r = a.skor / a.maks;
+      return '<div class="fb-item"><div class="fb-head"><h3>' + a.judul + '</h3><span class="tag ' + kelas(r) + '">' + labelTag(r) + ' · ' + a.skor + '/' + a.maks + '</span></div>' +
+        '<div class="bar"><div style="width:' + Math.round(r * 100) + '%;background:' + warnaBar(r) + '"></div></div><p class="muted small">' + esc(a.pesan) + '</p>' +
+        (r < .75 ? '<a href="#' + a.id + '" class="small" style="font-weight:700">Lengkapi lembar ini →</a>' : '') + '</div>';
+    }).join('');
+    $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
+    var alasan = {
+      superlite: 'Disarankan Superlite: hitungan harga akan lebih mudah setelah fondasinya beres, mulai dari dana darurat, validasi pasar, sampai buku kas sederhana.',
+      starter: 'Disarankan Starter: ebook Mulai Bisnis Beneran dari Nol melanjutkan hitunganmu ke pembeli utama, biaya bulanan, titik impas, dan saluran jualan.',
+      pro: 'Disarankan Pro: perkiraan penjualanmu masih di bawah titik impas. Ebook 30 Hari Jualan Pertama menemanimu mencari 10 pembeli pertama, dan SOP Beneran Bisnis merapikan alur kerja.',
+      lengkap: 'Disarankan Lengkap: hitunganmu sudah kokoh. Asisten AI (termasuk kalkulator harga & keuntungan) dan pendampingan 1 bulan membantumu bergerak lebih cepat.'
+    };
+    $('upsell-judul').textContent = h.total >= 55 ? 'Hargamu sudah terhitung. Saatnya bangun bisnisnya.' : 'Biar langkah berikutnya tidak kamu jalani sendirian.';
+    $('upsell-teks').textContent = 'Ebook ini membereskan urusan harga. ' + alasan[h.rek];
+    $('paket-list').innerHTML = PAKET.map(function (p) {
+      return '<div class="pkg-card' + (p.id === h.rek ? ' rec' : '') + '">' + (p.id === h.rek ? '<span class="badge">Disarankan untukmu</span>' : '') + '<b style="font-size:17px">' + p.nama + '</b><span class="price">' + p.harga + '</span><ul>' + p.isi.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function kesimpulan(d, h) {
+    var hp = h.hpp, p = h.pes, o = h.op, st = esc(satuan(d)), nm = d.nama ? '<b>' + esc(d.nama) + '</b>, ' : '', out = [];
+    out.push(nm + 'kamu menghitung harga <b>' + esc(d.produk || 'produk andalanmu') + '</b>' + (JENIS[d.jenis] ? ' (usaha ' + JENIS[d.jenis] + ')' : '') + (SEGMEN[d.segmen] ? ' untuk <b>' + SEGMEN[d.segmen] + '</b>' : '') + (num(d.b1_ang_max) ? ' yang biasa mengeluarkan ' + rupiah(num(d.b1_ang_min)) + '–' + rupiah(num(d.b1_ang_max)) : '') + '. HPP-mu <b>' + rupiah(hp.hpp) + ' per ' + st + '</b>' + (hp.hpp ? ': bahan &amp; kemasan ' + persen(hp.sub / hp.hpp) + ', tenaga kerja ' + persen(hp.tk / hp.hpp) + ', sisanya buffer dan overhead.' : '.'));
+    if (p.l.length) {
+      var pos = !h.harga ? '' : h.harga < p.avg * 0.95 ? 'di bawah' : h.harga > p.avg * 1.05 ? 'di atas' : 'sejajar dengan';
+      out.push('Pesaing langsung menjual di kisaran <b>' + rupiah(p.min) + '–' + rupiah(p.max) + '</b> (rata-rata ' + rupiah(p.avg) + ')' + (p.s.length ? ', substitusi ' + rupiah(p.smin) + '–' + rupiah(p.smax) : '') + '. ' + (h.harga ? 'Harga pilihanmu <b>' + rupiah(h.harga) + '</b> berada ' + pos + ' rata-rata pesaing' + (POSISI[d.posisi] ? ', sesuai posisi ' + POSISI[d.posisi] : '') + (len(d.b3_beda) ? ', dengan pembeda: ' + esc(d.b3_beda) + '.' : '.') : ''));
+    }
+    if (h.harga) {
+      if (o.rugi) out.push('Di harga itu kamu justru <b>rugi ' + rupiah(-o.sel) + ' per ' + st + '</b> setelah HPP' + (o.pot ? ' dan potongan kanal' : '') + '. Harga ini wajib dinaikkan sebelum dirilis.');
+      else out.push('Setiap ' + st + ' menyisakan <b>' + rupiah(o.sel) + '</b> (margin ' + persen(o.margin) + ', markup ' + persen(o.markup) + ')' + (o.pot ? ' setelah potongan kanal ' + num(d.potong) + '%' : '') + '. ' + (o.bep ? 'Titik impasmu <b>' + angka(o.bep) + ' ' + st + '/bulan (±' + Math.ceil(o.bepHari) + '/hari)</b>' + (num(d.kapasitas) ? (num(d.kapasitas) >= o.bepHari ? ', masih di bawah kapasitasmu ' + num(d.kapasitas) + '/hari.' : ', <b>melebihi kapasitasmu</b> ' + num(d.kapasitas) + '/hari, jadi harga atau biaya tetap perlu ditinjau.') : '.') : 'Isi biaya tetap untuk melihat titik impasmu.'));
+    }
+    var tm = num(d.target_margin);
+    if (tm && hp.hpp) { var s0 = hargaSaran(hp.hpp, tm, 0), sk = hargaSaran(hp.hpp, tm, num(d.potong)); out.push('Untuk margin ' + tm + '%, harga sarannya ' + rupiah(bulat500(s0)) + (num(d.potong) ? ', dan di kanal dengan potongan ' + num(d.potong) + '% sebaiknya ' + (sk ? rupiah(bulat500(sk)) : 'ditinjau ulang') : '') + '.'); }
+    out.push('Skor kesehatan hargamu <b>' + h.total + '/100 (' + h.level.toLowerCase() + ')</b>. Fokus terdekat: ' + esc(h.langkah[0].replace(/ \(Lembar \d+\)\.?$/, '').replace(/\.$/, '')).replace(/^./, function (c) { return c.toLowerCase(); }) + (d.mulai ? '. Evaluasi pertama ' + tglID(tambahHari(d.mulai, 14)) + '.' : '.'));
+    return out;
+  }
+  function angkaKunci(d, h) {
+    var o = h.op, st = satuan(d), a = [];
+    a.push(['Produk', d.produk || '-']);
+    a.push(['HPP per ' + st, h.hpp.hpp ? rupiah(h.hpp.hpp) : '-']);
+    a.push(['Harga yang diuji', h.harga ? rupiah(h.harga) : '-']);
+    a.push(['Harga tampil di menu/katalog', num(d.harga_tampil) ? rupiah(num(d.harga_tampil)) : '-']);
+    a.push(['Selisih per ' + st + ' (setelah potongan kanal)', h.harga ? rupiah(o.sel) : '-']);
+    a.push(['Margin kotor · markup', h.harga && h.hpp.hpp ? persen(o.margin) + ' · ' + persen(o.markup) : '-']);
+    a.push(['Potongan kanal', d.potong !== '' ? num(d.potong) + '%' : '-']);
+    a.push(['Biaya tetap bulanan', num(d.tetap) ? rupiah(num(d.tetap)) : '-']);
+    a.push(['Titik impas', o.bep ? angka(o.bep) + ' ' + st + '/bulan (±' + Math.ceil(o.bepHari) + '/hari)' : '-']);
+    a.push(['Kapasitas · perkiraan terjual per hari', (num(d.kapasitas) || '-') + ' · ' + (num(d.perkiraan) || '-')]);
+    a.push(['Kisaran pesaing langsung', h.pes.l.length ? rupiah(h.pes.min) + ' – ' + rupiah(h.pes.max) : '-']);
+    a.push(['Checklist audit', h.ya + ' dari 10 sudah']);
+    a.push(['Evaluasi hari ke-14 · ke-30', d.mulai ? tglID(tambahHari(d.mulai, 14)) + ' · ' + tglID(tambahHari(d.mulai, 30)) : '-']);
+    return a;
+  }
+  $('umpan-balik').addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); bukaLangkah(idKeLangkah(a.getAttribute('href'))); });
+  $('btn-edit').addEventListener('click', function () { bukaLangkah(1); });
+  $('btn-reset').addEventListener('click', function () {
+    if (!window.confirm('Hapus semua jawaban di perangkat ini dan mulai dari awal?')) return;
+    hapusLS(KUNCI); form.reset(); bahan = [{ n: '', h: '', i: '', p: '' }, { n: '', h: '', i: '', p: '' }]; renderBahan(); bukaLangkah(1);
+  });
+
+  /* ---------- laporan PDF ---------- */
+  function laporanHTML(d, h) {
+    var tgl = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+    var S = 'font-family:Helvetica,Arial,sans-serif;color:#0A1B52;font-size:10.5pt;line-height:1.5;';
+    var th = 'text-align:left;padding:5px 7px;border-bottom:1px solid #D6D3D1;background:#EEF3FF;font-size:9pt;color:#013FF4;';
+    var td = 'padding:4px 7px;border-bottom:1px solid #E7E5DF;vertical-align:top;font-size:9.5pt;';
+    var H2 = 'font-size:13pt;font-weight:bold;margin:16px 0 6px;color:#013FF4;border-bottom:1.5px solid #D9E3FF;padding-bottom:3px;';
+    function v(x) { return x ? esc(x) : '<span style="color:#A8A29E">-</span>'; }
+    function tabel(rows) { return '<table style="width:100%;border-collapse:collapse">' + rows.map(function (r) { return '<tr data-pb="1"><td style="' + td + 'width:42%;color:#57534E">' + r[0] + '</td><td style="' + td + '">' + r[1] + '</td></tr>'; }).join('') + '</table>'; }
+    function tabelH(head, rows) { return '<table style="width:100%;border-collapse:collapse"><tr>' + head.map(function (x) { return '<th style="' + th + '">' + x + '</th>'; }).join('') + '</tr>' + rows.map(function (r) { return '<tr data-pb="1">' + r.map(function (c) { return '<td style="' + td + '">' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>'; }
+    function blok(judul, isi) { return '<div data-pb="1" style="page-break-inside:avoid"><div style="' + H2 + '">' + judul + '</div>' + isi + '</div>'; }
+    var hp = h.hpp, p = h.pes, st = esc(satuan(d));
+
+    var o = '<div style="' + S + 'padding:4px;width:690px;background:#FFFFFF">';
+    o += '<div style="background:#013FF4;color:#FFFFFF;border-radius:10px;padding:16px 18px;margin-bottom:12px"><div style="font-size:9pt;color:#FFD23F;font-weight:bold;letter-spacing:1px">KARTU KEPUTUSAN HARGA · BENERANBISNIS.ID</div><div style="font-size:19pt;font-weight:bold;margin-top:4px">' + v(d.produk || 'Produk andalan') + '</div><div style="font-size:10pt;color:#D9E3FF">Strategi Penetapan Harga untuk Pemula · ' + (d.nama ? 'Milik ' + esc(d.nama) + ' · ' : '') + tgl + '</div></div>';
+    o += '<table style="width:100%;border-collapse:collapse"><tr><td style="width:110px;vertical-align:middle"><div style="width:92px;height:92px;border-radius:50%;border:8px solid ' + warnaBar(h.total / 100) + ';text-align:center;box-sizing:border-box;padding-top:18px"><div style="font-size:22pt;font-weight:bold;line-height:1">' + h.total + '</div><div style="font-size:8pt;color:#78716C">dari 100</div></div></td>' +
+      '<td style="vertical-align:middle"><span style="display:inline-block;font-size:8.5pt;font-weight:bold;padding:3px 8px;border-radius:10px;background:' + h.warna[0] + ';color:' + h.warna[1] + '">' + h.level + '</span><div style="font-size:14pt;font-weight:bold;margin:4px 0">' + esc(h.judul) + '</div><div style="font-size:10pt;color:#44403C">' + esc(h.ringkas) + '</div></td></tr></table>';
+    o += blok('Kesimpulan', kesimpulan(d, h).map(function (k) { return '<p style="margin:0 0 5px;font-size:10pt">' + k + '</p>'; }).join(''));
+    o += blok('Kartu keputusan harga', tabel(angkaKunci(d, h).map(function (a) { return [esc(a[0]), '<b>' + esc(a[1]) + '</b>']; })));
+    o += blok('Skor &amp; umpan balik per bab', h.areas.map(function (a) { var q = a.skor / a.maks; return '<div style="border:1px solid #E7E5DF;border-left:4px solid ' + warnaBar(q) + ';border-radius:6px;padding:6px 10px;margin-bottom:5px"><div style="font-weight:bold;font-size:10pt">' + a.judul + ' <span style="font-weight:normal;color:' + warnaBar(q) + '">· ' + labelTag(q) + ' (' + a.skor + '/' + a.maks + ')</span></div><div style="font-size:9.5pt;color:#44403C">' + esc(a.pesan) + '</div></div>'; }).join(''));
+    o += blok('Tiga langkah prioritas', '<ol style="margin:0;padding-left:18px;font-size:10pt">' + h.langkah.map(function (l) { return '<li style="margin:2px 0">' + esc(l) + '</li>'; }).join('') + '</ol>');
+    o += blok('Lembar 1 · Pembeli sasaran', tabel([['Jenis usaha · satuan', v(JENIS[d.jenis]) + ' · ' + st], ['Segmen', v(SEGMEN[d.segmen])], ['Profil pembeli', v(d.b1_pembeli)], ['Anggaran pembeli', num(d.b1_ang_max) ? rupiah(num(d.b1_ang_min)) + ' – ' + rupiah(num(d.b1_ang_max)) : v('')], ['Nilai utama produk', v((d.nilai || []).join(', '))], ['Kuis keseimbangan', KUIS.filter(function (k, i) { return d['kuis' + i] === k.benar; }).length + ' dari 3 tepat']]));
+    o += blok('Lembar 2 · Rincian HPP per ' + st, tabelH(['Komponen', 'Harga beli', 'Isi', 'Pakai', 'Biaya/unit'], (d.bahan || []).filter(function (r) { return biayaBaris(r) > 0; }).map(function (r) { return [v(r.n), rupiah(num(r.h)), esc(r.i), esc(r.p), '<b>' + rupiah(biayaBaris(r)) + '</b>']; })) +
+      tabel([['Subtotal bahan &amp; kemasan', rupiah(hp.sub)], ['Buffer ' + num(d.buffer) + '%', rupiah(hp.buf)], ['Tenaga kerja (' + rupiah(num(d.upah)) + '/jam × ' + num(d.menit) + ' menit)', rupiah(hp.tk)], ['Overhead', rupiah(hp.oh)], ['<b>HPP per ' + st + '</b>', '<b>' + rupiah(hp.hpp) + '</b>']]));
+    o += blok('Lembar 3 · Peta pesaing', tabelH(['Lapis', 'Nama', 'Harga', 'Catatan'], [0, 1, 2].map(function (i) { return ['Langsung', v(d['pl' + i + '_nama']), num(d['pl' + i + '_harga']) ? rupiah(num(d['pl' + i + '_harga'])) : '-', v(d['pl' + i + '_beda'])]; }).concat([0, 1].map(function (i) { return ['Substitusi', v(d['ps' + i + '_nama']), num(d['ps' + i + '_harga']) ? rupiah(num(d['ps' + i + '_harga'])) : '-', '']; })).concat([['Tidak langsung', v(d.b3_tl), '', '']])) + tabel([['Pembeda nyata', v(d.b3_beda)], ['Posisi harga', v(POSISI[d.posisi])]]));
+    o += blok('Lembar 4 · Simulasi tiga opsi harga', tabelH(['Opsi', 'Harga', 'Selisih', 'Margin', 'Markup', 'BEP/bulan', 'BEP/hari'], ['a', 'b', 'c'].filter(function (k) { return num(d['opsi_' + k]); }).map(function (k) { var x = hitungOpsi(d, num(d['opsi_' + k]), hp.hpp); return [(d.pilih === k ? '<b>' + k.toUpperCase() + ' ✔</b>' : k.toUpperCase()), rupiah(x.harga), rupiah(x.sel), persen(x.margin), persen(x.markup), x.rugi ? 'rugi' : x.bep ? angka(x.bep) : '-', x.bepHari ? '±' + Math.ceil(x.bepHari) : '-']; })) +
+      tabel([['Biaya tetap · hari jualan', (num(d.tetap) ? rupiah(num(d.tetap)) : '-') + ' · ' + (num(d.hari) || 30) + ' hari'], ['Potongan kanal', (num(d.potong) || 0) + '%'], ['Target margin · harga saran', num(d.target_margin) && hp.hpp ? num(d.target_margin) + '% · ' + rupiah(bulat500(hargaSaran(hp.hpp, num(d.target_margin), 0))) + (num(d.potong) ? ' (kanal ' + rupiah(bulat500(hargaSaran(hp.hpp, num(d.target_margin), num(d.potong)))) + ')' : '') : '-']]));
+    var tiers = [0, 1, 2].filter(function (i) { return num(d['t' + i + '_jual']); }).map(function (i) { var a = num(d['t' + i + '_hpp']), b = num(d['t' + i + '_jual']); return [TINGKAT[i], v(d['t' + i + '_nama']), rupiah(a), rupiah(b), a ? persen((b - a) / b) : '-']; });
+    o += blok('Lembar 5 · Eksekusi &amp; paket', tabel([['Harga tampil', num(d.harga_tampil) ? rupiah(num(d.harga_tampil)) : '-'], ['Bundling', num(d.bd_paket) ? esc(d.produk || 'Produk') + ' + ' + v(d.bd_nama) + ' = ' + rupiah(num(d.bd_paket)) + ' (selisih ' + rupiah(num(d.bd_paket) - hp.hpp - num(d.bd_hpp)) + ')' : '-'], ['Pemicu evaluasi', v((d.pemicu || []).join(', '))], ['Pesan kenaikan harga', v(d.b5_pesan)]]) + (tiers.length ? tabelH(['Tingkat', 'Nama', 'HPP', 'Harga', 'Margin'], tiers) : ''));
+    o += blok('Lembar 6 · Checklist audit harga (' + h.ya + '/10)', '<table style="width:100%;border-collapse:collapse">' + AUDIT.map(function (t, i) { var s = d['a' + i]; return '<tr data-pb="1"><td style="' + td + '">' + (i + 1) + '. ' + esc(t) + '</td><td style="' + td + 'width:16%;font-weight:bold;color:' + (s === 'ya' ? '#013FF4' : '#E11D48') + '">' + (s === 'ya' ? 'Sudah' : s === 'belum' ? 'Belum' : '-') + '</td></tr>'; }).join('') + '</table>' +
+      tabel([['Mulai uji', d.mulai ? tglID(d.mulai) : '-'], ['Yang diukur', v(d.b6_ukur)], ['Komitmen', (d.komitmen || []).length ? '✔ Disetujui' : '☐ Belum']]));
+    var pk = PAKET.filter(function (x) { return x.id === h.rek; })[0];
+    o += '<div data-pb="1" style="margin-top:14px;background:#0A1B52;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FFD23F;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0 SEKARANG</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Disarankan untukmu: Paket ' + pk.nama + ' (' + pk.harga + ')</div><div style="font-size:9.5pt;color:#CBD5E1">' + pk.isi.join(' · ') + '. Lihat semua paket di bintangningwang.github.io/beneranbisnis-website/paket.html</div></div>';
+    o += '<div style="margin-top:10px;font-size:8pt;color:#78716C">Skor adalah alat refleksi berdasarkan jawabanmu, bukan jaminan keberhasilan usaha. Angka contoh dan potongan kanal perlu dicek dengan data nyatamu.</div></div>';
+    return o;
+  }
+  $('btn-pdf').addEventListener('click', function () {
+    var d = dataTerakhir || ambilData(), h = hasilTerakhir || nilai(d);
+    var html = laporanHTML(d, h);
+    var namaFile = 'Kartu-Keputusan-Harga' + (d.produk ? '-' + d.produk.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') : '') + '.pdf';
+    var btn = $('btn-pdf'); $('pdf-error').textContent = '';
+    if (window.html2pdf) {
+      btn.disabled = true; btn.textContent = 'Menyiapkan PDF...';
+      var posisi = window.scrollY, kanvas = null; window.scrollTo(0, 0);
+      var selesai = function () { btn.disabled = false; btn.textContent = 'Unduh laporan PDF'; window.scrollTo(0, posisi); };
+      window.html2pdf().set({ margin: [12, 10, 14, 10], filename: namaFile, image: { type: 'jpeg', quality: 0.95 }, html2canvas: { scale: 2, useCORS: true, scrollX: 0, scrollY: 0 }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }, pagebreak: { mode: ['css'], avoid: ['li', 'tr', 'div[data-pb]'] } })
+        .from(html).toPdf()
+        .get('canvas').then(function (c) { kanvas = c; })
+        .get('pdf').then(function (pdf) { buangHalamanKosong(pdf, kanvas, (297 - 12 - 14) / (210 - 10 - 10)); nomorHalaman(pdf); })
+        .save()
+        .then(selesai, function () { selesai(); cetakCadangan(html); });
+    } else cetakCadangan(html);
+  });
+  function nomorHalaman(pdf) {
+    try { var n = pdf.internal.getNumberOfPages(); for (var i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(150); pdf.text('beneranbisnis.id · Kartu Keputusan Harga · Halaman ' + i + ' dari ' + n, 105, 290, { align: 'center' }); } } catch (e) {}
+  }
+  function buangHalamanKosong(pdf, canvas, rasio) {
+    try {
+      var n = pdf.internal.getNumberOfPages(); if (n < 2 || !canvas) return;
+      var tinggi = Math.floor(canvas.width * rasio), awalY = tinggi * (n - 1), sisa = canvas.height - awalY;
+      if (sisa <= 0) { pdf.deletePage(n); return; }
+      var data = canvas.getContext('2d').getImageData(0, awalY, canvas.width, sisa).data;
+      for (var i = 0; i < data.length; i += 16) { if (data[i] < 245 || data[i + 1] < 245 || data[i + 2] < 245) return; }
+      pdf.deletePage(n);
+    } catch (e) {}
+  }
+  function cetakCadangan(html) {
+    var w = window.open('', '_blank');
+    if (!w) { $('pdf-error').textContent = 'PDF belum bisa dibuat. Izinkan pop-up untuk situs ini lalu coba lagi.'; return; }
+    w.document.write('<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Kartu Keputusan Harga</title><style>@page{size:A4;margin:12mm}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head><body>' + html + '<script>window.onload=function(){window.print();}<\/script></body></html>');
+    w.document.close();
+  }
+
+  /* ---------- mulai ---------- */
+  var awal = muatLS(KUNCI);
+  if (awal) { isiForm(awal); langkah = awal.langkah || 1; }
+  if (!bahan.length) bahan = [{ n: '', h: '', i: '', p: '' }, { n: '', h: '', i: '', p: '' }];
+  renderBahan();
+  var dariHash = idKeLangkah(location.hash);
+  if (location.hash === '#hasil' && awal) { bukaLangkah(langkah, true); tampilHasil(); }
+  else bukaLangkah(dariHash || langkah, !dariHash);
+})();
+</script>
+</body>
+</html>
