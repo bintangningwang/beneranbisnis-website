@@ -613,8 +613,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   var MEDIA = { buku: 'Buku kas khusus', sheet: 'Spreadsheet', web: 'Buku kas di halaman ini' };
   var GENGSI = { kantor: 'Takut teman kantor tahu', gaji: 'Takut dikira kurang gaji', ahli: 'Merasa belum cukup ahli', tolak: 'Takut ditolak' };
   var PAKET = [
-    { id: 'starter', nama: 'Starter', harga: 'Upgrade Rp30rb', isi: ['Ebook Mulai Bisnis Beneran dari Nol', 'Lembar kerja interaktif ebook tersebut', '20 template prompt bisnis'] },
-    { id: 'pro', nama: 'Pro (PLR)', harga: 'Upgrade Rp80rb', isi: ['Semua isi Starter', 'Hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol', 'SOP Beneran Bisnis', 'Ebook 30 Hari Jualan Pertama', '35 template prompt bisnis'] },
+    { id: 'starter', nama: 'Starter', harga: 'Upgrade Rp30rb', isi: ['Ebook Mulai dari Nol + lembar kerjanya', 'Ebook Strategi Penetapan Harga + lembar kerjanya', '20 template prompt bisnis'] },
+    { id: 'pro', nama: 'Pro (PLR)', harga: 'Upgrade Rp80rb', isi: ['Semua isi Starter', 'Ebook 30 Hari Jualan Pertama + lembar kerjanya', 'SOP Beneran Bisnis + SOP Generator', '35 template prompt bisnis', 'Hak jual ulang (PLR) ebook Mulai dari Nol'] },
     { id: 'lengkap', nama: 'Lengkap', harga: 'Upgrade Rp130rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
   ];
 
@@ -974,7 +974,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     }).join('');
     $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
     $('upsell-judul').textContent = h.total >= 55 ? 'Fondasimu sudah ada. Saatnya bangun bisnisnya.' : 'Biar langkah berikutnya tidak kamu jalani sendirian.';
-    var alasan = { starter: 'Cocok untukmu: ebook Mulai Bisnis Beneran dari Nol beserta lembar kerjanya, plus 20 prompt siap pakai untuk langkah berikutnya.', pro: (MODEL[d.model] ? 'Cocok untuk model ' + MODEL[d.model].toLowerCase() + ': ' : 'Cocok untukmu: ') + 'SOP Beneran Bisnis merapikan alur kerjamu, dan ebook 30 Hari Jualan Pertama menemanimu sampai 10 pembeli pertama.', lengkap: 'Skormu tinggi. Asisten AI dan pendampingan 1 bulan membantumu bergerak lebih cepat dari ide ke penjualan rutin.' };
+    var alasan = { starter: 'Cocok untukmu: ebook Mulai dari Nol membantumu memilih usaha dan mengatur modal tanpa bakar uang, lalu Strategi Penetapan Harga memastikan hargamu tetap untung. Plus 20 prompt siap pakai.', pro: (MODEL[d.model] ? 'Cocok untuk model ' + MODEL[d.model].toLowerCase() + ': ' : 'Cocok untukmu: ') + 'SOP Beneran Bisnis merapikan alur kerjamu, dan ebook 30 Hari Jualan Pertama menemanimu hari demi hari di 30 hari pertama jualan.', lengkap: 'Skormu tinggi. Asisten AI dan pendampingan 1 bulan membantumu bergerak lebih cepat dari ide ke penjualan rutin.' };
     $('upsell-teks').textContent = 'Ebook ini membereskan pola pikir dan hitungan dasar. ' + alasan[h.rek];
     $('paket-list').innerHTML = PAKET.map(function (p) {
       return '<div class="pkg-card' + (p.id === h.rek ? ' rec' : '') + '">' + (p.id === h.rek ? '<span class="badge">Disarankan untukmu</span>' : '') + '<b style="font-size:17px">' + p.nama + '</b><span class="price">' + p.harga + '</span><ul>' + p.isi.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';

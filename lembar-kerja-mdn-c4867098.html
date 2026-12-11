@@ -421,7 +421,7 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
     <div class="pkg" id="paket-list"></div>
     <div class="row">
       <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0 sekarang</a>
-      <span style="font-size:14px;color:#94A3B8">Pembayaran lewat Lynk.id · akses instan · tanpa langganan.</span>
+      <span style="font-size:14px;color:#94A3B8">Sudah punya Paket Starter? Cukup upgrade ke Pro Rp50rb di halaman paket.</span>
     </div>
   </div>
 </section>
@@ -500,8 +500,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   ];
   var PAKET = [
     { id: 'superlite', nama: 'Superlite', harga: 'Rp19rb', isi: ['Ebook Jangan Resign Dulu, Bisnis Itu Rumit?', 'Lembar kerja interaktif (dana darurat, HPP, buku kas, kesiapan resign)'] },
-    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Semua isi Superlite', 'Ebook Mulai Bisnis Beneran dari Nol + lembar kerjanya', '20 template prompt bisnis'] },
-    { id: 'pro', nama: 'Pro (PLR)', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol', 'SOP Beneran Bisnis', 'Ebook 30 Hari Jualan Pertama', '35 template prompt bisnis'] },
+    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Semua isi Superlite', 'Ebook Mulai dari Nol + lembar kerjanya', 'Ebook Strategi Penetapan Harga + lembar kerjanya', '20 template prompt bisnis'] },
+    { id: 'pro', nama: 'Pro (PLR)', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Ebook 30 Hari Jualan Pertama + lembar kerjanya', 'SOP Beneran Bisnis + SOP Generator', '35 template prompt bisnis', 'Hak jual ulang (PLR) ebook Mulai dari Nol'] },
     { id: 'lengkap', nama: 'Lengkap', harga: 'Rp149rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
   ];
   var LANGKAH = {
@@ -788,8 +788,8 @@ table.kas .del{background:none;border:0;color:#A8A29E;font-size:18px;cursor:poin
   function alasanPaket(d, h) {
     return {
       superlite: 'Cocok untuk Anda: Superlite membahas cara merintis usaha sambil tetap menjaga pemasukan utama, lengkap dengan kalkulator dana darurat dan buku kas.',
-      starter: 'Cocok untuk Anda: Starter melanjutkan dengan merancang bisnis lebih rinci (pembeli utama, pemasok, brand, biaya bulanan & titik impas, harga, tempat jualan), plus 20 prompt siap pakai.',
-      pro: 'Cocok untuk Anda: skor Anda tinggi, jadi SOP Beneran Bisnis merapikan alur kerja dan ebook 30 Hari Jualan Pertama menemani sampai 10 pembeli pertama.',
+      starter: 'Cocok untuk Anda: Starter menambah ebook Strategi Penetapan Harga supaya harga jual Anda tetap untung, ditambah ebook Superlite dan 20 prompt siap pakai.',
+      pro: 'Cocok untuk Anda: skor Anda tinggi, jadi SOP Beneran Bisnis merapikan alur kerja dan ebook 30 Hari Jualan Pertama menemani hari demi hari di 30 hari pertama jualan.',
       lengkap: 'Cocok untuk Anda: skor Anda sangat tinggi. Asisten AI dan pendampingan WhatsApp 1 bulan membantu bergerak lebih cepat dari uji pasar ke penjualan rutin.'
     }[h.rek];
   }

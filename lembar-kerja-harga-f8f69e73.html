@@ -427,7 +427,7 @@ table.kas td.saldo{font-size:13px}
     <div class="pkg" id="paket-list"></div>
     <div class="row">
       <a class="btn btn-yellow" id="btn-upsell" href="paket.html">Lanjutkan bisnismu dari 0 sekarang</a>
-      <span style="font-size:14px;color:#94A3B8">Bayar via Lynk.id · akses instan · tanpa langganan.</span>
+      <span style="font-size:14px;color:#94A3B8">Sudah punya Paket Starter? Cukup upgrade ke Pro Rp50rb di halaman paket.</span>
     </div>
   </div>
 </section>
@@ -517,8 +517,8 @@ table.kas td.saldo{font-size:13px}
   };
   var PAKET = [
     { id: 'superlite', nama: 'Superlite', harga: 'Rp19rb', isi: ['Ebook Jangan Resign Dulu, Bisnis Itu Rumit?', 'Lembar kerja interaktif: dana darurat, validasi, buku kas, kesiapan resign'] },
-    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Semua isi Superlite', 'Ebook Mulai Bisnis Beneran dari Nol + lembar kerjanya (pembeli utama, biaya bulanan & titik impas, saluran jualan)', '20 template prompt bisnis'] },
-    { id: 'pro', nama: 'Pro', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Ebook 30 Hari Jualan Pertama', 'SOP Beneran Bisnis', 'Total 35 template prompt + hak jual ulang (PLR) ebook Mulai Bisnis Beneran dari Nol'] },
+    { id: 'starter', nama: 'Starter', harga: 'Rp49rb', isi: ['Semua isi Superlite', 'Ebook Mulai dari Nol + lembar kerjanya', 'Ebook Strategi Penetapan Harga + lembar kerjanya', '20 template prompt bisnis'] },
+    { id: 'pro', nama: 'Pro', harga: 'Rp99rb', isi: ['Semua isi Starter', 'Ebook 30 Hari Jualan Pertama + lembar kerjanya', 'SOP Beneran Bisnis + SOP Generator', '35 template prompt bisnis', 'Hak jual ulang (PLR) ebook Mulai dari Nol'] },
     { id: 'lengkap', nama: 'Lengkap', harga: 'Rp149rb', isi: ['Semua isi Pro', 'Asisten AI Bisnis di Telegram, termasuk kalkulator harga & keuntungan', '10 template konten Canva', 'Pendampingan WhatsApp 1 bulan'] }
   ];
 
@@ -844,8 +844,8 @@ table.kas td.saldo{font-size:13px}
     $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
     var alasan = {
       superlite: 'Disarankan Superlite: hitungan harga akan lebih mudah setelah fondasinya beres, mulai dari dana darurat, validasi pasar, sampai buku kas sederhana.',
-      starter: 'Disarankan Starter: ebook Mulai Bisnis Beneran dari Nol melanjutkan hitunganmu ke pembeli utama, biaya bulanan, titik impas, dan saluran jualan.',
-      pro: 'Disarankan Pro: perkiraan penjualanmu masih di bawah titik impas. Ebook 30 Hari Jualan Pertama menemanimu mencari 10 pembeli pertama, dan SOP Beneran Bisnis merapikan alur kerja.',
+      starter: 'Disarankan Starter: ebook Mulai dari Nol membantumu memilih usaha yang tepat dan mengatur modal tanpa bakar uang, ditambah ebook Superlite dan 20 prompt siap pakai.',
+      pro: 'Disarankan Pro: perkiraan penjualanmu masih di bawah titik impas. Ebook 30 Hari Jualan Pertama menemanimu hari demi hari di 30 hari pertama jualan, dan SOP Beneran Bisnis merapikan alur kerja.',
       lengkap: 'Disarankan Lengkap: hitunganmu sudah kokoh. Asisten AI (termasuk kalkulator harga & keuntungan) dan pendampingan 1 bulan membantumu bergerak lebih cepat.'
     };
     $('upsell-judul').textContent = h.total >= 55 ? 'Hargamu sudah terhitung. Saatnya bangun bisnisnya.' : 'Biar langkah berikutnya tidak kamu jalani sendirian.';
