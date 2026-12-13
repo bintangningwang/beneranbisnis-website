@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benerin Bisnis | Benahi bisnis FnB-mu yang sudah jalan | beneranbenerin</title>
+<meta name="description" content="Bisnis FnB-mu tetap jalan, tanpa harus kamu pegang semuanya. Cek kesehatan bisnis gratis, audit, lalu kami bantu benahi uang, menu, dapur, dan tim. Jawa Tengah & DIY.">
+<meta property="og:title" content="Benerin Bisnis: kalau kamu libur seminggu, bisnismu masih jalan?">
+<meta property="og:description" content="Cek kesehatan bisnis FnB-mu gratis dalam ±4 menit. Lalu kami bantu benahi uang, menu, dapur, dan tim secara jujur dan terukur.">
+<meta property="og:image" content="https://beneranbenerin.id/assets/pratinjau-benerinbisnis.png">
+<link rel="icon" type="image/png" href="../assets/favicon-benerinbisnis.png">
+<link rel="apple-touch-icon" href="../assets/apple-favicon-benerinbisnis.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="../assets/bb.css">
+<style>
+.hero{padding:64px 0 72px}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.hero .kiri{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero .kanan{flex:1 1 380px;min-width:0;position:relative}
+.hero h1 .biru{display:block;color:var(--biru)}
+.hero h1 .sorot{color:var(--navy)}
+.hero .lead{font-size:19px;color:var(--teks2);max-width:580px}
+.hero .catatan{font-size:14px;color:var(--teks3);display:flex;flex-wrap:wrap;gap:6px 16px}
+.hero .catatan span::before{content:'✓ ';color:var(--hijau);font-weight:800}
+.aksi{display:flex;flex-wrap:wrap;gap:12px}
+
+.gejala{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.gejala .kartu{flex-direction:row;align-items:flex-start;gap:14px}
+.gejala .ikon{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:22px}
+.gejala h3{font-size:17px;margin-bottom:4px}
+
+.langkah{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.langkah .kartu{background:transparent;border-color:var(--garis-navy)}
+.langkah .no{font-family:'Fredoka',sans-serif;font-size:40px;font-weight:700;color:var(--kuning);line-height:1}
+.langkah h3{color:#fff}
+.langkah .kartu p{color:var(--tint2)}
+.langkah .tag{align-self:flex-start;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--kuning);color:var(--navy)}
+.langkah .tag.biru{background:var(--tint2);color:var(--biru)}
+
+.area{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.area .kartu{padding:22px;gap:8px}
+.area svg{width:48px;height:48px}
+.area h3{font-size:17px}
+.area .kartu p{font-size:14px}
+
+.jalur{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.jalur .kartu{padding:32px;gap:14px}
+.jalur .kartu.gelap{background:var(--navy);border-color:var(--navy);color:#fff}
+.jalur .kartu.gelap p,.jalur .kartu.gelap li{color:var(--tint2)}
+.jalur .label{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--biru)}
+.jalur .gelap .label{color:var(--kuning)}
+.jalur h3{font-size:26px}
+.jalur ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.jalur li{padding-left:28px;position:relative;color:var(--teks2);font-size:15px}
+.jalur li::before{content:'';position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:6px;background:var(--tint2)}
+.jalur li::after{content:'';position:absolute;left:6px;top:7px;width:5px;height:9px;border:solid var(--biru);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.jalur .gelap li::before{background:var(--navy-panel)}
+.jalur .gelap li::after{border-color:var(--kuning)}
+.jalur .cocok{margin-top:auto;font-size:14px;font-weight:700;padding:12px 14px;border-radius:12px;background:var(--tint)}
+.jalur .gelap .cocok{background:var(--navy-panel);color:#fff}
+
+.bundel{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.bundel .kartu{gap:12px}
+.bundel .modul{display:flex;flex-wrap:wrap;gap:6px}
+.bundel .modul span{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--biru)}
+.bundel .keluhan{font-size:14px;color:var(--teks2);font-style:italic}
+.bundel .kartu.unggul{border:3px solid var(--kuning);background:var(--navy);color:#fff}
+.bundel .kartu.unggul p,.bundel .kartu.unggul .keluhan{color:var(--tint2)}
+.bundel .kartu.unggul .modul span{background:var(--navy-panel);color:var(--kuning)}
+
+.harga{display:flex;flex-wrap:wrap;gap:32px;align-items:stretch}
+.harga .besar{flex:1 1 360px;background:var(--biru);color:#fff;border-radius:24px;padding:40px 32px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.harga .besar .angka{font-family:'Fredoka',sans-serif;font-size:56px;font-weight:700;line-height:1.05}
+.harga .besar .angka small{display:block;font-size:20px;font-weight:600;color:var(--tint2)}
+.harga .besar p{color:var(--tint2)}
+.harga .rinci{flex:1 1 420px;display:flex;flex-direction:column;gap:12px}
+.harga .rinci .baris{background:#fff;border:1px solid var(--garis);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.harga .rinci .baris b{display:block;font-size:16px}
+.harga .rinci .baris span{font-size:14px;color:var(--teks3)}
+.harga .rinci .titik{flex:none;width:12px;height:12px;border-radius:999px;margin-top:6px}
+
+.buku{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.buku .kiri{flex:1 1 300px;display:flex;justify-content:center}
+.buku .kanan{flex:999 1 460px;display:flex;flex-direction:column;gap:16px}
+.buku .kanan ul{margin:0;padding-left:20px;color:var(--teks2);display:flex;flex-direction:column;gap:6px}
+.sampul-buku{width:220px;height:300px;border-radius:12px 18px 18px 12px;background:var(--navy);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:14px 14px 0 var(--kuning),0 22px 40px rgba(10,27,82,.25);transform:rotate(-4deg);border-left:10px solid var(--biru)}
+.sampul-buku .kecil{font-size:11px;letter-spacing:.1em;color:var(--tint3);font-weight:700}
+.sampul-buku .besar{font-family:'Fredoka',sans-serif;font-size:30px;line-height:1.05;font-weight:700}
+.sampul-buku .besar span{color:var(--kuning)}
+
+.jembatan{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.jembatan .kartu{padding:20px;gap:6px;background:var(--tint);border-color:var(--tint2)}
+.jembatan .kartu b{font-size:15px}
+.jembatan .kartu span{font-size:14px;color:var(--teks3)}
+
+.ajak{background:var(--navy);border-radius:28px;padding:56px 32px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.ajak h2{color:#fff;max-width:720px}
+.ajak p{color:var(--tint2);max-width:600px;font-size:17px}
+.ajak .aksi{justify-content:center}
+
+@media (max-width:760px){
+  .hero{padding:40px 0 56px}
+  .hero .lead{font-size:17px}
+  .harga .besar .angka{font-size:44px}
+  .jalur .kartu{padding:26px}
+}
+</style>
+</head>
+<body>
+
+<div class="strip-induk"><div class="wrap"><span>Benerin Bisnis adalah bagian dari <a href="../">beneranbenerin</a></span><span>Mau mulai bisnis dari nol? <a href="../beneran-bisnis/">Ke Beneran Bisnis →</a></span></div></div>
+
+<header class="atas">
+<div class="wrap">
+<a class="logo" href="./" aria-label="Benerin Bisnis, beranda"><img src="../assets/logo-benerinbisnis.png" alt="benerin bisnis" width="99" height="48"></a>
+<nav aria-label="Menu Benerin Bisnis">
+<a href="#cara-kerja">Cara kerja</a><a href="#area">10 area</a><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#faq">FAQ</a>
+</nav>
+<a class="btn btn-navy" href="cek-kesehatan/">Cek Kesehatan Bisnis</a>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="wrap">
+<div class="kiri">
+<span class="badge">Untuk pemilik usaha FnB · Jawa Tengah &amp; DIY</span>
+<h1>Kalau kamu libur seminggu, <span class="biru">bisnismu <span class="sorot">masih jalan?</span></span></h1>
+<p class="lead">Bisnis FnB-mu tetap jalan, tanpa harus kamu pegang semuanya. Kami bantu benahi uang, menu, dapur, dan tim dengan cara yang jujur dan terukur.</p>
+<div class="aksi">
+<a class="btn btn-biru" href="cek-kesehatan/">Cek kesehatan bisnis, gratis</a>
+<a class="btn btn-garis" href="#cara-kerja">Lihat cara kerjanya</a>
+</div>
+<p class="catatan"><span>±4 menit, 20 pertanyaan</span><span>Hasil langsung keluar</span><span>Tanpa kewajiban lanjut</span></p>
+</div>
+<div class="kanan">
+<img src="../assets/ilustrasi-kedai.svg" alt="Ilustrasi gerobak kedai dengan es teh, termos, wajan, rantang, dan HP pemilik yang penuh notifikasi" width="540" height="460" style="width:100%;height:auto;display:block">
+</div>
+</div>
+</section>
+
+<section class="sec sec-putih" id="gejala">
+<div class="wrap">
+<div class="judul">
+<h2>Usahamu laris, tapi kok capek terus?</h2>
+<p>Banyak bisnis FnB yang sudah jalan, bahkan untung, tapi semuanya masih bergantung pada pemiliknya. Coba hitung, berapa yang kamu alami.</p>
+</div>
+<div class="grid gejala">
+<div class="kartu"><span class="ikon" style="background:#FFE680" aria-hidden="true">💸</span><div><h3>Omzet ada, uangnya entah ke mana</h3><p>Ramai tiap hari, tapi akhir bulan nggak tahu untung bersihnya berapa.</p></div></div>
+<div class="kartu"><span class="ikon" style="background:#FFE3EC" aria-hidden="true">🍲</span><div><h3>Rasa beda tiap yang masak</h3><p>Enak kalau kamu atau koki utama yang pegang. Kalau bukan, pembeli komplain.</p></div></div>
+<div class="kartu"><span class="ikon" style="background:#D9E3FF" aria-hidden="true">📦</span><div><h3>Bahan habis pas jam ramai</h3><p>Stok dicek pakai feeling. Kadang kurang, kadang banyak yang terbuang.</p></div></div>
+<div class="kartu"><span class="ikon" style="background:#E9DEFF" aria-hidden="true">🚪</span><div><h3>Karyawan keluar-masuk</h3><p>Baru selesai diajari, sudah pamit. Kamu mulai lagi dari nol.</p></div></div>
+<div class="kartu"><span class="ikon" style="background:#FFE3EC" aria-hidden="true">📱</span><div><h3>HP bunyi terus, walau lagi libur</h3><p>Semua pertanyaan dan masalah larinya ke kamu.</p></div></div>
+<div class="kartu"><span class="ikon" style="background:#D9F5E7" aria-hidden="true">🔁</span><div><h3>Masalah yang sama datang lagi</h3><p>Salah pesanan, telat buka, bahan habis. Selesai hari ini, muncul lagi bulan depan.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="sec sec-navy" id="cara-kerja">
+<div class="wrap">
+<div class="judul">
+<h2>Diagnosa dulu, baru dibenahi</h2>
+<p>Kami nggak langsung jualan paket. Kita cari dulu bagian mana yang paling bocor, baru sepakati apa yang dikerjakan.</p>
+</div>
+<div class="grid langkah">
+<div class="kartu"><span class="no">01</span><span class="tag">Gratis</span><h3>Cek Kesehatan Bisnis</h3><p>Kuis 20 pertanyaan khusus FnB. Hasilnya skor 10 area dan 3 bagian yang paling bocor.</p></div>
+<div class="kartu"><span class="no">02</span><span class="tag">Gratis</span><h3>Ngobrol 30 menit</h3><p>Lewat telepon atau video. Kamu cerita, kami gali, lalu kami rangkum apa yang perlu dibenahi duluan.</p></div>
+<div class="kartu"><span class="no">03</span><span class="tag biru">Mulai Rp750rb</span><h3>Audit + laporan tertulis</h3><p>Kami bedah 10 area usahamu. Laporannya jadi milikmu, mau dikerjakan sendiri pun boleh.</p></div>
+<div class="kartu"><span class="no">04</span><span class="tag biru">Sesuai kebutuhan</span><h3>Benerin</h3><p>Dikerjakan sesuai hasil audit: lewat dokumen, atau tim kami datang langsung ke outlet.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="area">
+<div class="wrap">
+<div class="judul">
+<span class="badge">Peta Benerin</span>
+<h2>10 area yang kami cek dan benahi</h2>
+<p>Masalah yang kelihatan di satu tempat sering sumbernya di tempat lain. Karena itu kami selalu melihat bisnismu secara utuh.</p>
+</div>
+<div class="grid area">
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#D9E3FF"/><path d="M30 18l-4 8-8 4 4-8z" fill="#FFD23F"/></svg><h3>Owner &amp; Arah</h3><p>Target yang jelas dan peranmu yang bisa dioper ke tim.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="6" fill="#FFD23F"/><path d="M6 21h36" /><rect x="28" y="25" width="14" height="9" rx="3" fill="#fff"/><path d="M12 14l18-7 3 7"/></svg><h3>Uang</h3><p>Kas harian, laba rugi bulanan, dan gaji untuk dirimu sendiri.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="22" cy="30" rx="17" ry="8" fill="#FFE3EC"/><path d="M10 28c0-8 6-13 12-13s12 5 12 13" fill="#FF5C8A"/><path d="M34 10l8 0 0 8-10 10-8-8z" fill="#FFD23F"/><circle cx="38" cy="14" r="1.5" fill="#0A1B52"/></svg><h3>Menu &amp; Harga</h3><p>Food cost per menu, resep standar, dan harga dine-in vs ojol.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h8l16-10v28L16 28H8z" fill="#013FF4"/><path d="M16 28l3 11h6l-2-9"/><path d="M38 18c2 2 2 10 0 12" /></svg><h3>Pemasaran &amp; Penjualan</h3><p>Sumber pembeli, kanal jualan, dan promo yang terukur.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 40S7 30 7 18a8 8 0 0 1 17-3 8 8 0 0 1 17 3c0 12-17 22-17 22z" fill="#FF5C8A"/></svg><h3>Pelanggan</h3><p>Komplain, ulasan, dan cara membuat pembeli datang lagi.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h32v12a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z" fill="#D9E3FF"/><path d="M4 22h4M40 22h4"/><path d="M18 14c0-3 3-3 3-6M27 14c0-3 3-3 3-6"/><path d="M16 29l4 4 8-8"/></svg><h3>Operasional</h3><p>SOP dapur &amp; bar, checklist harian, stok, dan waste.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="17" r="6" fill="#FFD23F"/><circle cx="32" cy="17" r="6" fill="#7B3FF2"/><path d="M5 38c0-7 5-11 11-11s11 4 11 11z" fill="#FFD23F"/><path d="M21 38c0-7 5-11 11-11s11 4 11 11z" fill="#7B3FF2"/></svg><h3>Orang</h3><p>Struktur, job desc, shift, training, dan leader per outlet.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#fff"/><rect x="13" y="26" width="6" height="10" fill="#013FF4"/><rect x="21" y="20" width="6" height="16" fill="#FFD23F"/><rect x="29" y="13" width="6" height="23" fill="#1FAA6B"/></svg><h3>Angka &amp; Kontrol</h3><p>3–5 angka kunci yang dicek tiap minggu, bukan pakai feeling.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="6" fill="#fff"/><path d="M7 19h34" /><rect x="7" y="10" width="34" height="9" rx="4" fill="#FF5C8A"/><path d="M15 6v8M33 6v8"/><path d="M17 30l4 4 9-9"/></svg><h3>Ritme &amp; Masalah</h3><p>Briefing rutin dan cara menyelesaikan masalah sampai akarnya.</p></div>
+<div class="kartu"><svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="22" width="32" height="18" rx="4" fill="#013FF4"/><rect x="12" y="8" width="24" height="14" rx="3" fill="#fff"/><path d="M17 14h14"/><path d="M14 30h4M22 30h4M30 30h4"/></svg><h3>Legal, Alat &amp; Risiko</h3><p>Izin dasar, aplikasi kasir, dan data yang nggak cuma ada di HP-mu.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec sec-putih" id="layanan">
+<div class="wrap">
+<div class="judul">
+<h2>Dua cara membenahi bisnismu</h2>
+<p>Pilih sesuai kebutuhan dan anggaran. Yang mana pun, kamu tahu persis apa yang dikerjakan dan apa ukuran berhasilnya.</p>
+</div>
+<div class="grid jalur">
+<div class="kartu">
+<span class="label">JALUR A</span>
+<h3>Benerin Dokumen</h3>
+<p>Tim kami menyusun sistem kerjamu dari wawancara dan data yang kamu kirim, dikerjakan jarak jauh.</p>
+<ul><li>SOP, resep standar, format kas, job desc, dan lainnya sesuai modul</li><li>1 sesi review dan maksimal 2 kali revisi</li><li>Sesi serah terima: kami jelaskan cara memakainya</li><li>Bisa melayani dari luar Jawa Tengah &amp; DIY</li></ul>
+<p class="cocok">Cocok kalau timmu sudah cukup rapi dan kamu sanggup menerapkan sendiri.</p>
+</div>
+<div class="kartu gelap">
+<span class="label">JALUR B</span>
+<h3>Pendampingan Lapangan</h3>
+<p>Semua isi Jalur A, ditambah tim kami datang ke outletmu seminggu sekali sampai sistemnya benar-benar jalan.</p>
+<ul><li>Amati jam ramai, tata ulang alur kerja</li><li>Latih karyawan langsung di tempat</li><li>Kawal checklist dan laporan sampai jadi kebiasaan</li><li>Diukur sebelum dan sesudah dengan angka yang disepakati</li></ul>
+<p class="cocok">Cocok kalau kamu ingin benar-benar lepas dari operasional harian.</p>
+</div>
+</div>
+
+<div class="judul" style="margin:72px 0 32px">
+<h2>Bundel yang paling sering dibutuhkan</h2>
+<p>Isi tetap diracik dari hasil audit. Bundel ini hanya titik awal untuk keluhan yang paling umum.</p>
+</div>
+<div class="grid bundel">
+<div class="kartu"><h3>Benerin Dapur</h3><div class="modul"><span>Menu &amp; Harga</span><span>Operasional</span></div><p class="keluhan">"Rasanya beda-beda, stok kacau, food cost nggak jelas."</p></div>
+<div class="kartu"><h3>Benerin Uang</h3><div class="modul"><span>Uang</span><span>Angka &amp; Kontrol</span></div><p class="keluhan">"Omzet ada, tapi uangnya ke mana?"</p></div>
+<div class="kartu"><h3>Benerin Tim</h3><div class="modul"><span>Orang</span><span>Ritme &amp; Masalah</span></div><p class="keluhan">"Karyawan keluar-masuk, semua masalah lari ke saya."</p></div>
+<div class="kartu unggul"><h3>Lepas Tangan</h3><div class="modul"><span>Semua 10 area</span><span>90 hari</span></div><p class="keluhan">"Saya ingin usaha ini jalan tanpa saya pegang setiap hari."</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="harga">
+<div class="wrap">
+<div class="judul">
+<h2>Harga terbuka, tanpa biaya tersembunyi</h2>
+<p>Kami tampilkan harga di sini supaya kamu bisa menimbang sejak awal. Tanpa harga coret, tanpa "promo hari ini saja".</p>
+</div>
+<div class="harga">
+<div class="besar">
+<span class="deko" aria-hidden="true" style="width:180px;height:180px;background:#0032C4;right:-50px;top:-50px"></span>
+<span class="deko" aria-hidden="true" style="width:46px;height:46px;background:#FFD23F;right:40px;bottom:30px"></span>
+<span style="font-weight:700;color:#FFD23F;position:relative">Mulai dari</span>
+<div class="angka" style="position:relative">Rp1,5 jt<small>untuk 1 modul, usaha 1 outlet</small></div>
+<p style="position:relative">Harga akhir mengikuti hasil audit, jumlah modul, jalur yang dipilih, dan ukuran usahamu. Semuanya ditulis jelas di proposal sebelum kamu memutuskan.</p>
+<a class="btn btn-kuning" href="cek-kesehatan/" style="align-self:flex-start;position:relative">Mulai dari cek kesehatan</a>
+</div>
+<div class="rinci">
+<div class="baris"><span class="titik" style="background:#1FAA6B"></span><div><b>Cek Kesehatan &amp; ngobrol 30 menit: gratis</b><span>Kamu dapat gambaran awal tanpa kewajiban lanjut.</span></div></div>
+<div class="baris"><span class="titik" style="background:#013FF4"></span><div><b>Audit mulai Rp750rb</b><span>Biayanya dipotong dari harga paket kalau kamu lanjut.</span></div></div>
+<div class="baris"><span class="titik" style="background:#FFD23F"></span><div><b>Menyesuaikan ukuran usaha</b><span>Usaha dengan lebih banyak outlet atau karyawan butuh kerja lebih banyak, jadi harganya ikut menyesuaikan.</span></div></div>
+<div class="baris"><span class="titik" style="background:#FF5C8A"></span><div><b>Di luar Jawa Tengah &amp; DIY</b><span>Pendampingan lapangan ditambah biaya perjalanan dan akomodasi sesuai biaya nyata, ditulis terpisah.</span></div></div>
+<div class="baris"><span class="titik" style="background:#7B3FF2"></span><div><b>Bayar bertahap</b><span>Jalur A: DP 50%, pelunasan saat serah terima. Jalur B: dibayar per bulan.</span></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec sec-putih">
+<div class="wrap buku">
+<div class="kiri"><div class="sampul-buku" aria-hidden="true"><span class="kecil">BENERIN BISNIS</span><span class="besar">Buku <span>Panduan</span> Bisnis</span><span class="kecil">[nama usahamu]</span></div></div>
+<div class="kanan">
+<span class="badge">Yang kamu pegang di akhir</span>
+<h2>Semua sistemmu, dalam satu buku</h2>
+<p style="color:var(--teks2);font-size:17px">Setiap dokumen yang kami susun bersama kamu dikumpulkan jadi satu Buku Panduan Bisnis. Isinya milikmu, dan bisa dipakai melatih karyawan baru kapan saja.</p>
+<ul><li>Resep standar dan food cost per menu</li><li>SOP buka, tutup, dapur, dan kasir</li><li>Format kas harian dan laporan bulanan</li><li>Struktur tim, job desc, dan jadwal shift</li><li>Angka kunci yang dicek tiap minggu</li></ul>
+<p style="font-size:14px;color:var(--teks3)">Isi buku mengikuti modul yang kamu ambil.</p>
+</div>
+</div>
+</section>
+
+<section class="sec" id="jembatan">
+<div class="wrap">
+<div class="judul">
+<h2>Yang di luar keahlian kami, kami jembatani</h2>
+<p>Kami fokus pada manajemen dan operasional. Kalau kebutuhanmu menyentuh bidang lain, kami bantu rumuskan dan kenalkan ke ahlinya. Kalau kami menerima komisi rujukan, kami sampaikan terbuka.</p>
+</div>
+<div class="grid jembatan">
+<div class="kartu"><b>Pajak</b><span>Konsultan pajak</span></div>
+<div class="kartu"><b>Hukum &amp; sengketa</b><span>Advokat / konsultan hukum</span></div>
+<div class="kartu"><b>Akta CV / PT</b><span>Notaris</span></div>
+<div class="kartu"><b>Sertifikasi halal</b><span>Pendamping &amp; lembaga halal sesuai jalurnya</span></div>
+<div class="kartu"><b>Merek</b><span>Konsultan kekayaan intelektual atau DJKI</span></div>
+<div class="kartu"><b>Pinjaman</b><span>Lembaga keuangan resmi. Kami bukan perantara pinjaman.</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec sec-tint" id="faq">
+<div class="wrap">
+<div class="judul"><h2>Pertanyaan yang sering muncul</h2></div>
+<div class="faq">
+<details><summary>Apakah ada jaminan omzet naik?</summary><p>Tidak. Kami tidak menjanjikan angka omzet, karena hasil usaha juga bergantung pada pelaksanaan dan kondisi pasar. Yang kami janjikan: pekerjaan yang dikerjakan dan ukuran berhasil yang disepakati di proposal, misalnya selisih kas terkendali, food cost sesuai target, atau jam kerjamu di operasional berkurang.</p></details>
+<details><summary>Data keuangan dan resep saya aman?</summary><p>Sebelum audit, kami menandatangani perjanjian kerahasiaan (NDA). Data hanya dipakai untuk pekerjaanmu, hanya diakses tim yang menangani, dan tidak dibagikan ke pihak lain tanpa izin tertulismu.</p></details>
+<details><summary>Usaha saya masih kecil, cocok nggak?</summary><p>Cocok selama usahamu sudah berjalan dan punya pembeli. Ukuran usaha bebas, dari 1 gerobak sampai beberapa outlet. Harga menyesuaikan ukuran usaha.</p></details>
+<details><summary>Saya di luar Jawa Tengah dan DIY, bisa?</summary><p>Bisa. Jalur A (dokumen) dikerjakan jarak jauh dari mana saja. Untuk pendampingan lapangan, ditambah biaya perjalanan dan akomodasi sesuai biaya nyata.</p></details>
+<details><summary>Kalau setelah audit saya mau kerjakan sendiri?</summary><p>Boleh. Laporan audit jadi milikmu. Kalau butuh panduan menyusun SOP sendiri, ada juga ebook SOP Beneran Bisnis di <a href="../beneran-bisnis/katalog.html">Beneran Bisnis</a>.</p></details>
+<details><summary>Kenapa belum ada testimoni di halaman ini?</summary><p>Karena Benerin Bisnis baru dimulai, dan kami tidak mau memasang testimoni karangan. Studi kasus akan kami tampilkan setelah klien pertama selesai, dengan izin mereka.</p></details>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="ajak">
+<span class="deko" aria-hidden="true" style="width:120px;height:120px;background:#FFD23F;left:-40px;bottom:-40px"></span>
+<span class="deko" aria-hidden="true" style="width:60px;height:60px;border:8px solid #013FF4;right:40px;top:30px"></span>
+<h2 style="position:relative">Mulai dari 4 menit: cek bagian mana yang paling bocor.</h2>
+<p style="position:relative">Gratis, tanpa kewajiban lanjut. Hasilnya langsung keluar, dan kamu bisa memutuskan sendiri langkah berikutnya.</p>
+<div class="aksi" style="position:relative">
+<a class="btn btn-kuning" href="cek-kesehatan/">Cek Kesehatan Bisnis</a>
+<a class="btn btn-garis-putih" href="https://wa.me/" data-wa="kosong">Tanya lewat WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="kaki">
+<div class="wrap">
+<div class="baris">
+<div class="kol" style="max-width:420px">
+<img src="../assets/logo-benerinbisnis-putih.png" alt="benerin bisnis" width="132" height="64" style="height:64px;width:auto;align-self:flex-start">
+<p style="font-size:15px">Bantu benahi bisnis FnB yang sudah jalan, supaya tetap jalan tanpa harus kamu pegang semuanya.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:48px">
+<div class="kol"><b>Benerin Bisnis</b><a href="cek-kesehatan/">Cek Kesehatan Bisnis</a><a href="#cara-kerja">Cara kerja</a><a href="#layanan">Layanan</a><a href="#harga">Harga</a><a href="#faq">FAQ</a></div>
+<div class="kol"><b>beneranbenerin</b><a href="../">Beranda</a><a href="../beneran-bisnis/">Beneran Bisnis</a><span>WhatsApp: [nomor menyusul]</span></div>
+</div>
+</div>
+<div class="bawah"><span>© 2026 beneranbenerin. Bangun yang beneran, benerin yang berantakan.</span><span>Kebijakan Privasi · Syarat &amp; Ketentuan</span></div>
+</div>
+</footer>
+
+</body>
+</html>
