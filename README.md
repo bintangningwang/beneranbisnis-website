@@ -21,3 +21,7 @@ Website statis untuk beneranbisnis.id: belajar bangun bisnis dari nol, tanpa mod
 
 ## Online gratis dengan GitHub Pages
 Settings → Pages → Source: *Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
+
+## Domain
+Website ini tayang di https://bisnis.beneranbenerin.id (GitHub Pages + file `CNAME`).
+DNS: record CNAME `bisnis` → `bintangningwang.github.io`.
