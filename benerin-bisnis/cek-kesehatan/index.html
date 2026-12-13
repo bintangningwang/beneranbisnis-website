@@ -4,18 +4,457 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cek Kesehatan Bisnis FnB | Benerin Bisnis</title>
-<meta name="robots" content="noindex">
+<meta name="description" content="Cek kesehatan bisnis FnB-mu dalam ±4 menit: 20 pertanyaan, skor 10 area, dan 3 bagian yang paling bocor. Gratis.">
+<meta property="og:title" content="Cek Kesehatan Bisnis FnB, gratis ±4 menit">
+<meta property="og:description" content="20 pertanyaan, skor 10 area, dan 3 bagian usahamu yang paling bocor.">
+<meta property="og:image" content="https://beneranbenerin.id/assets/pratinjau-benerinbisnis.png">
 <link rel="icon" type="image/png" href="../../assets/favicon-benerinbisnis.png">
+<link rel="apple-touch-icon" href="../../assets/apple-favicon-benerinbisnis.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
 <link rel="stylesheet" href="../../assets/bb.css">
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}
+.atas .wrap{flex-wrap:nowrap}
+.atas .keluar{font-size:14px;font-weight:700;text-decoration:none;color:var(--teks3);min-height:44px;display:inline-flex;align-items:center}
+.panggung{flex:1;width:100%;max-width:720px;margin:0 auto;padding:28px 20px 48px;display:flex;flex-direction:column}
+
+/* progres 10 modul */
+.progres{display:none;flex-direction:column;gap:10px;margin-bottom:26px}
+.progres.tampil{display:flex}
+.progres .baris{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--teks3)}
+.progres .segmen{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+.progres .seg{height:8px;border-radius:999px;background:var(--tint2);overflow:hidden;position:relative}
+.progres .seg i{position:absolute;inset:0;width:0;background:var(--biru);border-radius:999px;transition:width .35s ease}
+.progres .seg.aktif{outline:2px solid var(--kuning);outline-offset:2px}
+
+.layar{display:flex;flex-direction:column;gap:20px;animation:masuk .35s ease both}
+@keyframes masuk{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+.layar.mundur{animation-name:masuk-kiri}
+@keyframes masuk-kiri{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+
+/* intro */
+.intro{text-align:center;align-items:center}
+.intro img{width:min(320px,80%);height:auto}
+.intro h1{font-size:40px}
+.intro .lead{font-size:18px;color:var(--teks2);max-width:560px}
+.fakta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.fakta span{font-size:14px;font-weight:700;background:#fff;border:1px solid var(--garis);border-radius:999px;padding:8px 14px}
+.catat-privasi{font-size:13px;color:var(--teks3);max-width:520px}
+
+/* pertanyaan */
+.modul-label{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:800;color:var(--biru)}
+.modul-label svg{width:34px;height:34px;flex:none}
+.tanya{font-family:'Fredoka',sans-serif;font-size:30px;font-weight:600;line-height:1.25}
+.pilihan{display:flex;flex-direction:column;gap:12px}
+.pilih{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:64px;padding:14px 18px;background:#fff;border:2px solid var(--garis);border-radius:16px;font:inherit;font-size:16px;font-weight:600;color:var(--teks);cursor:pointer;transition:transform .15s ease,border-color .15s ease,background .15s ease,box-shadow .15s ease}
+.pilih:hover{border-color:var(--tint3);transform:translateY(-2px);box-shadow:0 6px 14px rgba(1,63,244,.1)}
+.pilih .bulat{flex:none;width:26px;height:26px;border-radius:999px;border:2px solid var(--tint3);display:grid;place-items:center;transition:all .15s}
+.pilih.dipilih{border-color:var(--biru);background:var(--tint)}
+.pilih.dipilih .bulat{background:var(--biru);border-color:var(--biru)}
+.pilih.dipilih .bulat::after{content:'';width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.pilih.pop{animation:pop .3s ease}
+@keyframes pop{50%{transform:scale(1.03)}}
+.navbawah{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:4px}
+.kembali{background:none;border:0;font:inherit;font-weight:700;color:var(--teks3);cursor:pointer;min-height:44px;padding:0 4px}
+.kembali:hover{color:var(--biru)}
+.kembali[hidden]{display:inline-block;visibility:hidden}
+
+/* jeda modul */
+.jeda{text-align:center;align-items:center;padding-top:20px}
+.jeda .ikon-besar{width:110px;height:110px;border-radius:32px;display:grid;place-items:center;background:#fff;border:2px solid var(--garis);box-shadow:8px 8px 0 var(--kuning)}
+.jeda .ikon-besar svg{width:64px;height:64px}
+.jeda .ke{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--biru)}
+.jeda h2{font-size:34px}
+.jeda p{font-size:17px;color:var(--teks2);max-width:520px}
+
+/* profil */
+.form{display:flex;flex-direction:column;gap:16px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+.form label small{font-weight:500;color:var(--teks3)}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;padding:12px 14px;border:2px solid var(--garis);border-radius:12px;background:#fff;color:var(--teks);min-height:50px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--biru)}
+.form .dua{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip-grup{display:flex;flex-wrap:wrap;gap:8px}
+.chip-grup label{flex-direction:row;align-items:center;gap:8px;font-weight:600;background:#fff;border:2px solid var(--garis);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px}
+.chip-grup input{min-height:0;width:18px;height:18px;accent-color:var(--biru)}
+.kotak-izin{background:var(--tint);border:1px solid var(--tint2);border-radius:14px;padding:16px;font-size:14px;color:var(--teks2);display:flex;flex-direction:column;gap:10px}
+.kotak-izin label{flex-direction:row;align-items:flex-start;gap:10px;font-weight:600}
+.kotak-izin input{min-height:0;width:20px;height:20px;margin-top:2px;accent-color:var(--biru);flex:none}
+
+/* hasil */
+.rapor{display:flex;flex-direction:column;gap:22px}
+.kartu-skor{background:var(--navy);color:#fff;border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;position:relative;overflow:hidden}
+.kartu-skor .kecil{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--kuning)}
+.gauge{width:240px;max-width:80%}
+.gauge .nilai{font-family:'Fredoka',sans-serif;font-size:54px;font-weight:700;fill:#fff}
+.kartu-skor .level{font-family:'Fredoka',sans-serif;font-size:26px;font-weight:600;padding:4px 16px;border-radius:999px;color:var(--navy)}
+.kartu-skor p{color:var(--tint2);max-width:520px;font-size:15px}
+.blok{background:#fff;border:1px solid var(--garis);border-radius:20px;padding:22px}
+.blok h2{font-size:24px;margin-bottom:14px}
+.batang{display:flex;flex-direction:column;gap:10px}
+.batang .b{display:grid;grid-template-columns:150px 1fr 38px;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.batang .rel{height:12px;background:var(--tint);border-radius:999px;overflow:hidden}
+.batang .isi{height:100%;width:0;border-radius:999px;transition:width .8s ease}
+.batang .angka{text-align:right;font-weight:800}
+.bocor{display:flex;flex-direction:column;gap:12px}
+.bocor .k{border:2px solid var(--garis);border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.bocor .k svg{width:40px;height:40px;flex:none}
+.bocor .k b{font-size:16px}
+.bocor .k p{font-size:14px;color:var(--teks3);margin-top:4px}
+.bocor .k .benah{font-size:13px;color:var(--teks2);margin-top:6px}
+.bocor .k .benah b{font-size:inherit}
+.saran{background:var(--kuning);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.saran .kecil{font-size:13px;font-weight:800;letter-spacing:.06em}
+.saran h2{font-size:28px}
+.saran p{color:var(--teks2)}
+.saran .aksi{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.aksi-bawah{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ket-wa{font-size:13px;color:var(--teks2)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.on{opacity:1}
+
+@media (max-width:640px){
+  .tanya{font-size:24px}
+  .intro h1{font-size:32px}
+  .jeda h2{font-size:28px}
+  .batang .b{grid-template-columns:110px 1fr 32px;font-size:13px}
+  .form .dua{grid-template-columns:1fr}
+}
+@media print{
+  .atas,.progres,.aksi-bawah,.saran .aksi,.toast{display:none!important}
+  body{background:#fff}
+  .layar{animation:none}
+}
+</style>
 </head>
 <body>
-<header class="atas"><div class="wrap"><a class="logo" href="../"><img src="../../assets/logo-benerinbisnis.png" alt="benerin bisnis" width="99" height="48"></a><a class="btn btn-garis" href="../">← Kembali</a></div></header>
-<main class="sec"><div class="wrap" style="max-width:720px;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center">
-<span class="badge" style="align-self:center">Segera dibuka</span>
-<h1 style="font-size:40px">Cek Kesehatan Bisnis sedang kami siapkan</h1>
-<p style="font-size:18px;color:var(--teks3)">20 pertanyaan khusus usaha FnB, ±4 menit, hasilnya skor 10 area dan 3 bagian yang paling bocor. Sambil menunggu, kamu bisa melihat cara kerja Benerin Bisnis.</p>
-<a class="btn btn-biru" href="../#cara-kerja">Lihat cara kerja</a>
-</div></main>
+<header class="atas">
+<div class="wrap">
+<a class="logo" href="../" aria-label="Benerin Bisnis"><img src="../../assets/logo-benerinbisnis.png" alt="benerin bisnis" width="99" height="48"></a>
+<a class="keluar" href="../">Tentang Benerin Bisnis</a>
+</div>
+</header>
+
+<main class="panggung">
+<div class="progres" id="progres" aria-hidden="true">
+<div class="baris"><span id="progres-modul">Owner &amp; Arah</span><span id="progres-angka">0/20</span></div>
+<div class="segmen" id="segmen"></div>
+</div>
+<div id="layar" aria-live="polite"></div>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+<script>
+/* ====== Pengaturan ======
+   WA_CS: nomor WhatsApp CS format internasional tanpa + (mis. '6281234567890'). Kosong = tombol WA belum aktif.
+   ALAMAT_DATA: URL Google Apps Script untuk menyimpan jawaban + persetujuan. Kosong = tidak ada data yang dikirim ke mana pun.
+*/
+const WA_CS = '';
+const ALAMAT_DATA = '';
+const VERSI_PERSETUJUAN = 'v1-2026-12';
+const KUNCI = 'bb_cek_fnb_v1';
+
+const IKON = {
+ m1:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="#D9E3FF"/><path d="M30 18l-4 8-8 4 4-8z" fill="#FFD23F"/></svg>',
+ m2:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="26" rx="6" fill="#FFD23F"/><path d="M6 21h36"/><rect x="28" y="25" width="14" height="9" rx="3" fill="#fff"/><path d="M12 14l18-7 3 7"/></svg>',
+ m3:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="22" cy="30" rx="17" ry="8" fill="#FFE3EC"/><path d="M10 28c0-8 6-13 12-13s12 5 12 13" fill="#FF5C8A"/><path d="M34 10l8 0 0 8-10 10-8-8z" fill="#FFD23F"/><circle cx="38" cy="14" r="1.5" fill="#0A1B52"/></svg>',
+ m4:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h8l16-10v28L16 28H8z" fill="#013FF4"/><path d="M16 28l3 11h6l-2-9"/><path d="M38 18c2 2 2 10 0 12"/></svg>',
+ m5:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 40S7 30 7 18a8 8 0 0 1 17-3 8 8 0 0 1 17 3c0 12-17 22-17 22z" fill="#FF5C8A"/></svg>',
+ m6:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 20h32v12a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z" fill="#D9E3FF"/><path d="M4 22h4M40 22h4"/><path d="M18 14c0-3 3-3 3-6M27 14c0-3 3-3 3-6"/><path d="M16 29l4 4 8-8"/></svg>',
+ m7:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="17" r="6" fill="#FFD23F"/><circle cx="32" cy="17" r="6" fill="#7B3FF2"/><path d="M5 38c0-7 5-11 11-11s11 4 11 11z" fill="#FFD23F"/><path d="M21 38c0-7 5-11 11-11s11 4 11 11z" fill="#7B3FF2"/></svg>',
+ m8:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="8" fill="#fff"/><rect x="13" y="26" width="6" height="10" fill="#013FF4"/><rect x="21" y="20" width="6" height="16" fill="#FFD23F"/><rect x="29" y="13" width="6" height="23" fill="#1FAA6B"/></svg>',
+ m9:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="6" fill="#fff"/><rect x="7" y="10" width="34" height="9" rx="4" fill="#FF5C8A"/><path d="M15 6v8M33 6v8"/><path d="M17 30l4 4 9-9"/></svg>',
+ m10:'<svg viewBox="0 0 48 48" fill="none" stroke="#0A1B52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="22" width="32" height="18" rx="4" fill="#013FF4"/><rect x="12" y="8" width="24" height="14" rx="3" fill="#fff"/><path d="M17 14h14"/><path d="M14 30h4M22 30h4M30 30h4"/></svg>'
+};
+
+const MODUL = [
+ {id:'m1',nama:'Owner & Arah',penting:'Bisnis yang sehat tahu mau ke mana, dan tidak semua keputusan harus menunggu kamu.',bocor:'Usaha masih sangat bergantung padamu, dan arah usahanya belum jelas bagi tim.',benah:'target 1 tahun, peta tugas yang bisa dioper, aturan wewenang keputusan.',
+  q:[{t:'Target usahamu tahun depan?',o:['Belum kepikiran','Ada, tapi di kepalaku saja','Sudah kutulis, tapi tim belum tahu','Tertulis, dan tim tahu targetnya']},
+     {t:'Kalau kamu tidak bisa ke outlet 1 minggu…',o:['Usaha tutup atau kacau','Tetap buka, tapi HP-ku bunyi terus','Jalan, sesekali ditelepon','Jalan normal, aku cukup baca laporan']}]},
+ {id:'m2',nama:'Uang',penting:'Ramai belum tentu untung. Yang menentukan adalah uang yang tercatat dan terpisah.',bocor:'Uang usaha belum terpisah atau belum tercatat rapi, jadi untung bersihnya sulit diketahui.',benah:'alur kas harian, laporan untung-rugi bulanan, aturan gaji owner.',
+  q:[{t:'Uang usaha dan uang pribadi…',o:['Satu dompet atau satu rekening','Beda rekening, tapi sering saling pakai','Terpisah, tapi aku belum menggaji diriku sendiri','Terpisah, dan aku menggaji diri sendiri tetap']},
+     {t:'Kalau ditanya untung bersih bulan lalu…',o:['Tidak tahu','Kira-kira dari saldo rekening','Ada catatan, tapi belum direkap rutin','Ada laporan untung-rugi tiap bulan']}]},
+ {id:'m3',nama:'Menu & Harga',penting:'Di FnB, untung ditentukan dari takaran dan food cost tiap menu.',bocor:'Food cost dan takaran belum terkunci, jadi untung per menu dan rasa bisa naik-turun.',benah:'kartu resep standar, HPP & food cost per menu, analisis menu, harga dine-in vs ojol.',
+  q:[{t:'HPP atau food cost tiap menu…',o:['Belum pernah dihitung','Pernah dihitung kira-kira, sekali di awal','Dihitung, tapi tidak diperbarui saat harga bahan naik','Dihitung dan diperbarui rutin']},
+     {t:'Rasa dan porsi kalau yang masak beda orang…',o:['Sering beda, ada komplain','Sama kalau aku atau koki utama yang masak','Ada takaran tertulis, tapi tidak selalu dipakai','Ada resep standar yang dipakai semua orang']}]},
+ {id:'m4',nama:'Pemasaran & Penjualan',penting:'Tahu dari mana pembeli datang membuatmu tidak bergantung pada satu jalan.',bocor:'Sumber pembeli belum terbaca, atau terlalu bergantung pada satu kanal.',benah:'peta sumber pembeli, strategi kanal, kalender promo, SOP pesanan WA.',
+  q:[{t:'Sumber pembelimu…',o:['Tidak tahu pasti','Hampir semua dari satu kanal, misalnya ojol saja','Ada beberapa kanal, tapi tidak tahu mana yang paling untung','Tahu porsi dan untung tiap kanal']},
+     {t:'Promo atau konten…',o:['Jarang atau tidak ada','Dadakan, kalau aku sempat','Ada rencana, tapi sering bolong','Terjadwal dan dikerjakan tim']}]},
+ {id:'m5',nama:'Pelanggan',penting:'Pembeli yang datang lagi jauh lebih murah daripada mencari pembeli baru.',bocor:'Komplain dan pembeli lama belum dikelola, jadi peluang pembeli datang lagi terlewat.',benah:'standar layanan, SOP komplain, template balas ulasan, program pembeli ulang.',
+  q:[{t:'Kalau ada komplain…',o:['Sering tidak tertangani','Aku sendiri yang turun tangan','Ada aturan, tapi tim masih bertanya ke aku','Tim menyelesaikan sesuai prosedur']},
+     {t:'Pembeli lama…',o:['Tidak dicatat','Kenal di kepala saja','Ada datanya, tapi tidak dipakai','Ada data dan program agar mereka beli lagi']}]},
+ {id:'m6',nama:'Operasional',penting:'Dapur yang punya cara kerja sama akan tetap jalan, siapa pun yang sedang shift.',bocor:'Cara kerja di dapur atau bar dan urusan stok masih bergantung pada orang tertentu.',benah:'SOP buka/tutup & dapur, checklist harian, stok minimum, form waste.',
+  q:[{t:'Cara kerja di dapur atau bar (buka, persiapan, tutup)…',o:['Tiap orang beda-beda','Ikut contoh dari aku','Ada SOP tertulis, tapi jarang dipakai','Ada SOP dan checklist harian yang diisi']},
+     {t:'Stok bahan…',o:['Sering habis mendadak atau terbuang','Aku yang cek dan belanja sendiri','Dicatat, tapi tidak rutin','Ada stok minimum, dicatat, dan dibelanjakan tim']}]},
+ {id:'m7',nama:'Orang',penting:'Tim yang tahu tugasnya adalah kunci supaya kamu bisa melepas operasional.',bocor:'Pembagian tugas dan cara melatih karyawan belum jelas, jadi semua kembali ke kamu.',benah:'struktur & job desc, pola shift, alur rekrut & training, leader per shift.',
+  q:[{t:'Tugas tiap karyawan…',o:['Saling bantu tanpa pembagian jelas','Aku yang atur hari itu juga','Ada pembagian tertulis, tapi sering dilanggar','Ada job desc dan ada leader per shift']},
+     {t:'Karyawan baru…',o:['Langsung kerja, belajar sendiri','Aku yang ajari langsung','Ada panduan, tapi tidak lengkap','Ada alur rekrut dan masa training yang jelas']}]},
+ {id:'m8',nama:'Angka & Kontrol',penting:'Beberapa angka kunci cukup untuk tahu kondisi usaha tanpa harus datang setiap hari.',bocor:'Kondisi usaha masih dipantau dengan datang langsung atau perasaan, belum lewat angka.',benah:'3–5 angka kunci FnB, scorecard mingguan, format laporan harian.',
+  q:[{t:'Angka yang kamu pantau rutin…',o:['Tidak ada','Omzet saja, kalau ingat','Beberapa angka, tapi tidak tiap minggu','Ada 3–5 angka kunci yang dicek tiap minggu']},
+     {t:'Kamu tahu kondisi outlet dari…',o:['Datang dan melihat sendiri','Tanya karyawan lewat WA','Laporan, tapi tidak rutin','Laporan harian atau mingguan dengan format tetap']}]},
+ {id:'m9',nama:'Ritme & Masalah',penting:'Ritme rapat yang singkat membuat masalah selesai sebelum membesar.',bocor:'Belum ada ritme rutin dengan tim, jadi masalah yang sama terus berulang.',benah:'briefing harian 10 menit, rapat mingguan, target 90 hari, catatan masalah.',
+  q:[{t:'Rapat dengan tim…',o:['Tidak pernah','Kalau ada masalah saja','Pernah dijadwalkan, tapi sering batal','Rutin (briefing harian dan/atau mingguan)']},
+     {t:'Masalah yang sama (telat, salah pesanan, bahan habis)…',o:['Terus berulang','Selesai kalau aku turun tangan','Jarang berulang, tapi tidak ada catatan','Dicatat, dicari akar masalahnya, lalu tidak berulang']}]},
+ {id:'m10',nama:'Legal, Alat & Risiko',penting:'Izin yang lengkap dan data yang aman melindungi usahamu dari masalah tak terduga.',bocor:'Izin atau pencatatan data masih rawan, misalnya data hanya ada di HP owner.',benah:'checklist legalitas, rekomendasi aplikasi kasir & stok, aturan cadangan data.',
+  q:[{t:'Izin usaha (NIB, izin produk, halal sesuai jenis usaha)…',o:['Belum ada','Sebagian, tidak tahu yang kurang apa','Tahu yang kurang, sedang diurus','Lengkap']},
+     {t:'Catatan transaksi dan data usaha…',o:['Tidak dicatat, atau nota kertas','Di HP-ku saja','Di aplikasi kasir, tapi hanya aku yang paham','Di aplikasi atau sheet, ada cadangan, dan tim bisa memakainya']}]}
+];
+const BUNDEL = {
+ dapur:{nama:'Benerin Dapur',isi:'Menu & Harga + Operasional',kalimat:'Kunci takaran, food cost, dan cara kerja dapur supaya rasa dan stok tidak bergantung pada satu orang.'},
+ uang:{nama:'Benerin Uang',isi:'Uang + Angka & Kontrol',kalimat:'Rapikan alur kas dan laporan supaya kamu tahu untung bersihnya tiap bulan.'},
+ tim:{nama:'Benerin Tim',isi:'Orang + Ritme & Masalah',kalimat:'Bagi tugas yang jelas, siapkan leader, dan bangun ritme rapat supaya masalah tidak lari ke kamu terus.'},
+ lepas:{nama:'Lepas Tangan',isi:'Semua 10 area, 90 hari',kalimat:'Banyak area yang perlu dibenahi sekaligus. Sebaiknya dimulai dengan Audit supaya urutannya tepat.'}
+};
+const PETA_BUNDEL = {m3:'dapur',m6:'dapur',m2:'uang',m8:'uang',m7:'tim',m9:'tim'};
+const LEVEL = [
+ {maks:30,nama:'Berantakan',warna:'#FF5C8A',teks:'Banyak bagian usahamu belum punya sistem. Kabar baiknya, ini justru tahap yang paling cepat terasa hasilnya kalau dibenahi.'},
+ {maks:55,nama:'Di kepala owner',warna:'#FFD23F',teks:'Usahamu jalan, tapi banyak hal masih tersimpan di kepalamu. Itulah kenapa semuanya terasa melelahkan.'},
+ {maks:80,nama:'Mulai rapi',warna:'#B3C6FF',teks:'Sebagian sistem sudah tertulis. Tinggal dibuat rutin dan dijalankan tim tanpa kamu.'},
+ {maks:100,nama:'Bener',warna:'#1FAA6B',teks:'Usahamu sudah punya sistem yang jalan tanpa kamu. Pertahankan ritmenya, dan cek lagi area yang paling rendah.'}
+];
+
+// daftar layar
+const LAYAR = [{jenis:'intro'}];
+MODUL.forEach((m,mi)=>{LAYAR.push({jenis:'jeda',mi});m.q.forEach((q,qi)=>LAYAR.push({jenis:'q',mi,qi,no:mi*2+qi}))});
+LAYAR.push({jenis:'profil'});LAYAR.push({jenis:'hasil'});
+
+let S = {pos:0,jawab:Array(20).fill(0),profil:{},izin:{}};
+try{const s=JSON.parse(localStorage.getItem(KUNCI)||'null');if(s&&Array.isArray(s.jawab)&&s.jawab.length===20)S=Object.assign(S,s)}catch(e){}
+function simpan(){try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch(e){}}
+
+const el=id=>document.getElementById(id);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GERAK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const segmen = el('segmen');
+MODUL.forEach(()=>{const d=document.createElement('div');d.className='seg';d.innerHTML='<i></i>';segmen.appendChild(d)});
+
+function toast(t){const x=el('toast');x.textContent=t;x.classList.add('on');setTimeout(()=>x.classList.remove('on'),2200)}
+
+function progres(){
+  const L=LAYAR[S.pos];const tampil=L.jenis==='q'||L.jenis==='jeda';
+  el('progres').classList.toggle('tampil',tampil);
+  if(!tampil)return;
+  const n=S.jawab.filter(Boolean).length;el('progres-angka').textContent=n+'/20';
+  el('progres-modul').textContent=MODUL[L.mi].nama;
+  [...segmen.children].forEach((s,i)=>{const a=(S.jawab[i*2]?1:0)+(S.jawab[i*2+1]?1:0);s.firstChild.style.width=(a*50)+'%';s.classList.toggle('aktif',i===L.mi)});
+}
+
+function ke(pos,mundur){S.pos=Math.max(0,Math.min(LAYAR.length-1,pos));simpan();render(mundur);window.scrollTo({top:0,behavior:GERAK?'smooth':'auto'})}
+
+function render(mundur){
+  const L=LAYAR[S.pos];const box=el('layar');let h='';
+  if(L.jenis==='intro'){
+    const ada=S.jawab.some(Boolean);
+    h=`<section class="layar intro">
+      <img src="../../assets/ilustrasi-kedai.svg" alt="" width="540" height="460">
+      <span class="badge" style="align-self:center">Gratis · khusus usaha FnB</span>
+      <h1>Cek Kesehatan Bisnis</h1>
+      <p class="lead">Jawab jujur sesuai kondisi usahamu <b>sekarang</b>, bukan kondisi yang kamu harapkan. Hasilnya: skor 10 area dan 3 bagian yang paling bocor.</p>
+      <div class="fakta"><span>⏱️ ±4 menit</span><span>📝 20 pertanyaan</span><span>📊 Hasil langsung keluar</span></div>
+      <div class="aksi" style="justify-content:center;display:flex;flex-wrap:wrap;gap:10px">
+        <button class="btn btn-biru" id="mulai">${ada?'Lanjutkan':'Mulai cek'}</button>
+        ${ada?'<button class="btn btn-garis" id="ulang">Mulai dari awal</button>':''}
+      </div>
+      <p class="catat-privasi">Jawabanmu tersimpan di perangkat ini supaya bisa dilanjutkan kalau terputus. ${ALAMAT_DATA?'Data baru dikirim ke tim kami kalau kamu menyetujuinya di akhir.':'Tidak ada data yang dikirim ke mana pun kecuali kamu sendiri yang mengirimkannya lewat WhatsApp.'}</p>
+    </section>`;
+  }else if(L.jenis==='jeda'){
+    const m=MODUL[L.mi];
+    h=`<section class="layar jeda">
+      <div class="ikon-besar">${IKON[m.id]}</div>
+      <span class="ke">AREA ${L.mi+1} DARI 10</span>
+      <h2>${esc(m.nama)}</h2>
+      <p>${esc(m.penting)}</p>
+      <button class="btn btn-biru" id="lanjut-jeda">Lanjut</button>
+      <button class="kembali" id="kembali">← Kembali</button>
+    </section>`;
+  }else if(L.jenis==='q'){
+    const m=MODUL[L.mi],q=m.q[L.qi],pil=S.jawab[L.no];
+    h=`<section class="layar">
+      <div class="modul-label">${IKON[m.id]}<span>Pertanyaan ${L.no+1} · ${esc(m.nama)}</span></div>
+      <h2 class="tanya" id="tanya-${L.no}">${esc(q.t)}</h2>
+      <div class="pilihan" role="radiogroup" aria-labelledby="tanya-${L.no}">
+        ${q.o.map((o,i)=>`<button class="pilih${pil===i+1?' dipilih':''}" role="radio" aria-checked="${pil===i+1}" data-v="${i+1}"><span class="bulat"></span><span>${esc(o)}</span></button>`).join('')}
+      </div>
+      <div class="navbawah"><button class="kembali" id="kembali">← Kembali</button>${pil?'<button class="btn btn-garis" id="lanjut-q" style="min-height:44px">Lanjut →</button>':''}</div>
+    </section>`;
+  }else if(L.jenis==='profil'){
+    const p=S.profil||{},iz=S.izin||{};const kanal=p.kanal||[];
+    const jenis=['Kedai kopi / minuman','Resto / rumah makan','Angkringan / warung','Katering','Oleh-oleh / produk kemasan','Frozen food','Lainnya'];
+    h=`<section class="layar">
+      <span class="badge">Hampir selesai</span>
+      <h2 style="font-size:32px">Sedikit tentang usahamu</h2>
+      <p style="color:var(--teks2)">Supaya hasilnya lebih pas dibaca. Kolom yang tidak ingin kamu isi boleh dilewati.</p>
+      <form class="form" id="form-profil" novalidate>
+        <div class="dua"><label>Namamu<input name="nama" autocomplete="given-name" value="${esc(p.nama)}" placeholder="mis. Rina"></label>
+        <label>Nama usaha<input name="usaha" value="${esc(p.usaha)}" placeholder="mis. Kopi Sore"></label></div>
+        <div class="dua"><label>Kota / kabupaten<input name="kota" value="${esc(p.kota)}" placeholder="mis. Sleman"></label>
+        <label>Jenis usaha<select name="jenis"><option value="">Pilih</option>${jenis.map(j=>`<option${p.jenis===j?' selected':''}>${j}</option>`).join('')}</select></label></div>
+        <div class="dua"><label>Jumlah outlet<select name="outlet"><option value="">Pilih</option>${['1','2','3–5','Lebih dari 5'].map(j=>`<option${p.outlet===j?' selected':''}>${j}</option>`).join('')}</select></label>
+        <label>Jumlah karyawan<select name="karyawan"><option value="">Pilih</option>${['Belum ada','1–5','6–15','16–30','Lebih dari 30'].map(j=>`<option${p.karyawan===j?' selected':''}>${j}</option>`).join('')}</select></label></div>
+        <label>Umur usaha<select name="umur"><option value="">Pilih</option>${['Kurang dari 1 tahun','1–3 tahun','Lebih dari 3 tahun'].map(j=>`<option${p.umur===j?' selected':''}>${j}</option>`).join('')}</select></label>
+        <div style="display:flex;flex-direction:column;gap:8px"><b style="font-size:15px">Kanal jualan <small style="font-weight:500;color:var(--teks3)">(boleh lebih dari satu)</small></b>
+        <div class="chip-grup">${['Dine-in / datang langsung','Ojol (GoFood, GrabFood, ShopeeFood)','Pesanan WA','Marketplace'].map(k=>`<label><input type="checkbox" name="kanal" value="${k}"${kanal.includes(k)?' checked':''}>${k}</label>`).join('')}</div></div>
+        <label>Apa yang paling bikin kamu capek sekarang?<textarea name="capek" rows="3" placeholder="Ceritakan singkat saja">${esc(p.capek)}</textarea></label>
+        ${ALAMAT_DATA?`<label>Nomor WhatsApp <small>Diisi kalau kamu ingin dihubungi tim kami</small><input name="wa" inputmode="tel" autocomplete="tel" value="${esc(p.wa)}" placeholder="08xx"></label>
+        <div class="kotak-izin">
+          <p><b>Data yang kamu isi</b> (nama, nama usaha, kota, nomor WhatsApp, jawaban kuis) dipakai tim Benerin Bisnis untuk menghitung hasil Cek Kesehatan Bisnis, menghubungimu lewat WhatsApp untuk membahas hasilnya, dan memperbaiki layanan kami dalam bentuk data gabungan tanpa nama. Data tidak dijual dan tidak dibagikan ke pihak lain tanpa izinmu, disimpan paling lama 12 bulan lalu dihapus. Kamu bisa minta lihat, ubah, atau hapus data, atau menarik persetujuan kapan saja; kami hentikan pemakaiannya paling lambat 3×24 jam.</p>
+          <label><input type="checkbox" name="izin_hubungi"${iz.hubungi?' checked':''}>Saya setuju data saya diproses untuk menghitung hasil kuis dan dihubungi tim Benerin Bisnis lewat WhatsApp terkait hasil ini.</label>
+          <label><input type="checkbox" name="izin_info"${iz.info?' checked':''}>Saya bersedia menerima info program Benerin Bisnis. (opsional)</label>
+          <p style="font-size:13px">Tanpa centang, hasil kuis tetap ditampilkan. Kami hanya tidak menghubungimu.</p>
+        </div>`:''}
+        <div class="navbawah"><button type="button" class="kembali" id="kembali">← Kembali</button><button class="btn btn-biru" type="submit">Lihat hasilku</button></div>
+      </form>
+    </section>`;
+  }else{
+    h=hasilHTML();
+  }
+  box.innerHTML=h;
+  const s=box.firstElementChild; if(s&&mundur)s.classList.add('mundur');
+  progres(); pasang(L);
+}
+
+function pasang(L){
+  const kb=el('kembali');if(kb)kb.onclick=()=>ke(S.pos-1,true);
+  if(L.jenis==='intro'){
+    el('mulai').onclick=()=>{ if(S.jawab.some(Boolean)){const i=S.jawab.findIndex(v=>!v);ke(i<0?LAYAR.length-2:LAYAR.findIndex(x=>x.jenis==='q'&&x.no===i))}else ke(1)};
+    const u=el('ulang');if(u)u.onclick=()=>{S={pos:0,jawab:Array(20).fill(0),profil:{},izin:{}};simpan();ke(1)};
+  }
+  if(L.jenis==='jeda'){el('lanjut-jeda').onclick=()=>ke(S.pos+1);el('lanjut-jeda').focus({preventScroll:true})}
+  if(L.jenis==='q'){
+    const lq=el('lanjut-q');if(lq)lq.onclick=()=>ke(S.pos+1);
+    document.querySelectorAll('.pilih').forEach(b=>b.onclick=()=>{
+      document.querySelectorAll('.pilih').forEach(x=>{x.classList.remove('dipilih');x.setAttribute('aria-checked','false')});
+      b.classList.add('dipilih','pop');b.setAttribute('aria-checked','true');
+      S.jawab[L.no]=+b.dataset.v;simpan();progres();
+      setTimeout(()=>ke(S.pos+1),GERAK?320:60);
+    });
+  }
+  if(L.jenis==='profil'){
+    el('form-profil').onsubmit=e=>{
+      e.preventDefault();const f=new FormData(e.target);
+      S.profil={nama:f.get('nama')?.trim(),usaha:f.get('usaha')?.trim(),kota:f.get('kota')?.trim(),jenis:f.get('jenis'),outlet:f.get('outlet'),karyawan:f.get('karyawan'),umur:f.get('umur'),kanal:f.getAll('kanal'),capek:f.get('capek')?.trim(),wa:(f.get('wa')||'').trim()};
+      S.izin={hubungi:!!f.get('izin_hubungi'),info:!!f.get('izin_info'),waktu:new Date().toISOString(),versi:VERSI_PERSETUJUAN};
+      const kurang=S.jawab.findIndex(v=>!v);
+      if(kurang>=0){toast('Pertanyaan '+(kurang+1)+' belum dijawab');ke(LAYAR.findIndex(x=>x.jenis==='q'&&x.no===kurang));return}
+      kirimData();ke(S.pos+1);
+    };
+  }
+  if(L.jenis==='hasil'){
+    requestAnimationFrame(()=>setTimeout(()=>{
+      document.querySelectorAll('.batang .isi').forEach(x=>x.style.width=x.dataset.w);
+      const g=document.querySelector('.gauge .busur');if(g)g.style.strokeDashoffset=g.dataset.off;
+      const n=document.querySelector('.gauge .nilai');if(n)hitung(n,+n.dataset.v);
+    },80));
+    el('unduh').onclick=unduhPDF;
+    el('salin').onclick=()=>{navigator.clipboard?.writeText(pesanWA()).then(()=>toast('Ringkasan tersalin'),()=>toast('Gagal menyalin'))};
+    el('ulang-cek').onclick=()=>{if(confirmUlang()){S={pos:0,jawab:Array(20).fill(0),profil:S.profil,izin:{}};simpan();ke(0)}};
+    el('ubah').onclick=()=>ke(1);
+  }
+}
+function confirmUlang(){return true}
+function hitung(n,v){if(!GERAK){n.textContent=v;return}let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.round(v/30));if(i>=v){i=v;clearInterval(t)}n.textContent=i},28)}
+
+function nilai(){
+  const per=MODUL.map((m,i)=>({i,id:m.id,nama:m.nama,skor:S.jawab[i*2]+S.jawab[i*2+1]}));
+  const jumlah=per.reduce((a,b)=>a+b.skor,0);
+  const total=Math.round((jumlah-20)/60*100);
+  const level=LEVEL.find(l=>total<=l.maks);
+  const urut=[...per].sort((a,b)=>a.skor-b.skor||a.i-b.i);
+  const bocor=urut.slice(0,3);
+  const banyakRendah=per.filter(p=>p.skor<=4).length;
+  let saran;
+  if(total<=30||banyakRendah>=5){saran={tipe:'bundel',k:'lepas'}}
+  else{
+    const kb=bocor.map(b=>PETA_BUNDEL[b.id]).filter(Boolean);
+    if(kb.length){saran={tipe:'bundel',k:kb[0],lain:[...new Set(kb.slice(1))].filter(x=>x!==kb[0])}}
+    else saran={tipe:'modul',m:bocor.map(b=>b.nama)};
+  }
+  const satuan=bocor.filter(b=>!PETA_BUNDEL[b.id]).map(b=>b.nama);
+  return {per,total,level,bocor,saran,satuan};
+}
+function pesanWA(){
+  const r=nilai(),p=S.profil||{};
+  return `Halo, saya ${p.nama||'[nama]'}${p.usaha?' dari '+p.usaha:''}${p.kota?' ('+p.kota+')':''}. Skor Cek Kesehatan Bisnis saya ${r.total} (${r.level.nama}). Paling bocor: ${r.bocor.map(b=>b.nama).join(', ')}. Saya mau konsultasi.`;
+}
+function hasilHTML(){
+  const r=nilai(),p=S.profil||{};
+  const R=90,K=Math.PI*R,off=K*(1-r.total/100);
+  let judul,isi,kalimat;
+  if(r.saran.tipe==='bundel'){const b=BUNDEL[r.saran.k];judul=b.nama;isi=b.isi;kalimat=b.kalimat}
+  else{judul='Modul satuan';isi=r.saran.m.join(' · ');kalimat='Area yang paling bocor di usahamu bisa dibenahi satu per satu, mulai dari yang paling rendah.'}
+  const tambahan=[];
+  if(r.saran.lain&&r.saran.lain.length)tambahan.push('Juga perlu dilihat: '+r.saran.lain.map(k=>BUNDEL[k].nama).join(', ')+'.');
+  if(r.saran.tipe==='bundel'&&r.saran.k!=='lepas'&&r.satuan.length)tambahan.push('Ditambah modul '+r.satuan.join(' dan ')+'.');
+  const waAktif=!!WA_CS;
+  return `<section class="layar rapor" id="rapor">
+    <div class="kartu-skor">
+      <span class="deko" aria-hidden="true" style="width:120px;height:120px;background:#142A6E;right:-30px;top:-30px"></span>
+      <span class="kecil" style="position:relative">HASIL CEK KESEHATAN BISNIS${p.usaha?' · '+esc(p.usaha).toUpperCase():''}</span>
+      <svg class="gauge" viewBox="0 0 220 130" role="img" aria-label="Skor ${r.total} dari 100" style="position:relative">
+        <path d="M20 115 A90 90 0 0 1 200 115" fill="none" stroke="#2A4391" stroke-width="18" stroke-linecap="round"/>
+        <path class="busur" d="M20 115 A90 90 0 0 1 200 115" fill="none" stroke="${r.level.warna}" stroke-width="18" stroke-linecap="round" stroke-dasharray="${K.toFixed(1)}" stroke-dashoffset="${GERAK?K.toFixed(1):off.toFixed(1)}" data-off="${off.toFixed(1)}" style="transition:stroke-dashoffset 1s ease"/>
+        <text class="nilai" x="110" y="108" text-anchor="middle" data-v="${r.total}">${GERAK?0:r.total}</text>
+      </svg>
+      <span class="level" style="background:${r.level.warna};position:relative">${r.level.nama}</span>
+      <p style="position:relative">${r.level.teks}</p>
+    </div>
+
+    <div class="blok">
+      <h2>Skor 10 area</h2>
+      <div class="batang">${r.per.map(x=>{const w=Math.round((x.skor-2)/6*100);const c=x.skor<=4?'#FF5C8A':x.skor<=6?'#FFD23F':'#1FAA6B';return `<div class="b"><span>${esc(x.nama)}</span><div class="rel"><div class="isi" style="background:${c}${GERAK?'':';width:'+Math.max(w,4)+'%'}" data-w="${Math.max(w,4)}%"></div></div><span class="angka">${x.skor}/8</span></div>`}).join('')}</div>
+    </div>
+
+    <div class="blok">
+      <h2>3 bagian yang paling bocor</h2>
+      <div class="bocor">${r.bocor.map(b=>{const m=MODUL[b.i];return `<div class="k">${IKON[m.id]}<div><b>${esc(m.nama)} · ${b.skor}/8</b><p>${esc(m.bocor)}</p><p class="benah"><b>Yang biasanya dibenahi:</b> ${esc(m.benah)}</p></div></div>`}).join('')}</div>
+    </div>
+
+    <div class="saran">
+      <span class="kecil">YANG KAMI SARANKAN</span>
+      <h2>${esc(judul)}</h2>
+      <p><b>${esc(isi)}</b></p>
+      <p>${esc(kalimat)} ${esc(tambahan.join(' '))}</p>
+      <p style="font-size:14px">Ini gambaran awal dari jawabanmu. Langkah berikutnya: ngobrol gratis 30 menit supaya kami bisa memahami kondisi usahamu yang sebenarnya.</p>
+      <div class="aksi">
+        ${waAktif?`<a class="btn btn-navy" href="https://wa.me/${WA_CS}?text=${encodeURIComponent(pesanWA())}" target="_blank" rel="noopener">Konsultasi gratis via WhatsApp</a><a class="btn btn-garis" href="../#harga">Lihat layanan &amp; harga</a>`:`<a class="btn btn-navy" href="../#harga">Lihat layanan &amp; harga</a>`}
+      </div>
+      ${waAktif?'':'<p class="ket-wa">Konsultasi lewat WhatsApp segera dibuka. Sementara itu, simpan hasil ini atau salin ringkasannya supaya bisa langsung dikirim nanti.</p>'}
+    </div>
+
+    <div class="aksi-bawah">
+      <button class="btn btn-biru" id="unduh" type="button">Unduh hasil (PDF)</button>
+      <button class="btn btn-garis" id="salin" type="button">Salin ringkasan</button>
+      <button class="btn btn-garis" id="ubah" type="button">Ubah jawaban</button>
+      <button class="btn btn-garis" id="ulang-cek" type="button">Cek ulang dari awal</button>
+    </div>
+    <p style="font-size:13px;color:var(--teks3);text-align:center">Hasil ini berdasarkan jawabanmu sendiri dan bersifat gambaran awal, bukan penilaian akhir. © 2026 beneranbenerin</p>
+  </section>`;
+}
+function unduhPDF(){
+  const r=el('rapor');
+  document.querySelectorAll('.batang .isi').forEach(x=>x.style.width=x.dataset.w);
+  const g=document.querySelector('.gauge .busur');if(g)g.style.strokeDashoffset=g.dataset.off;
+  const n=document.querySelector('.gauge .nilai');if(n)n.textContent=n.dataset.v;
+  const nama='Cek Kesehatan Bisnis'+(S.profil?.usaha?' - '+S.profil.usaha.replace(/[^\p{L}\p{N} ._-]/gu,''):'')+'.pdf';
+  if(window.html2pdf){
+    toast('Menyiapkan PDF…');
+    html2pdf().set({margin:[10,10,10,10],filename:nama,image:{type:'jpeg',quality:.95},html2canvas:{scale:2,useCORS:true},jsPDF:{unit:'mm',format:'a4'},pagebreak:{mode:['avoid-all']}})
+      .from(r).save().catch(()=>window.print());
+  }else window.print();
+}
+function kirimData(){
+  if(!ALAMAT_DATA||!S.izin?.hubungi)return;
+  const r=nilai();
+  const data={waktu:new Date().toISOString(),profil:S.profil,jawaban:S.jawab,skor:r.total,level:r.level.nama,per_area:r.per.map(p=>p.skor),bocor:r.bocor.map(b=>b.nama),saran:r.saran,persetujuan:S.izin};
+  try{fetch(ALAMAT_DATA,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(data)})}catch(e){}
+}
+document.addEventListener('keydown',e=>{
+  const L=LAYAR[S.pos];
+  if(L.jenis==='q'&&['1','2','3','4'].includes(e.key)){const b=document.querySelector(`.pilih[data-v="${e.key}"]`);if(b)b.click()}
+});
+// buka langsung di hasil kalau sudah lengkap & sebelumnya di hasil
+render();
+</script>
 </body>
 </html>

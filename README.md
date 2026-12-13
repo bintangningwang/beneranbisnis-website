@@ -6,7 +6,7 @@ Website statis brand induk **beneranbenerin**: *Bangun yang beneran, benerin yan
 - `index.html` Beranda induk (dua pintu: Beneran Bisnis & Benerin Bisnis)
 - `beneran-bisnis/` Situs Beneran Bisnis (bangun bisnis dari nol tanpa resign): beranda, katalog, produk, paket, asisten, tentang, lembar kerja, Prompt Generator, SOP Generator
 - `benerin-bisnis/` Halaman Benerin Bisnis (benahi bisnis FnB yang sudah jalan)
-  - `cek-kesehatan/` Kuis Cek Kesehatan Bisnis FnB (sementara halaman "segera dibuka")
+  - `cek-kesehatan/` Kuis Cek Kesehatan Bisnis FnB: 20 pertanyaan, skor 10 area, 3 titik bocor, rekomendasi bundel. Atur `WA_CS` (nomor CS) dan `ALAMAT_DATA` (Google Apps Script) di bagian atas skrip.
 - `assets/` Logo, favicon, ilustrasi, gambar pratinjau, `bb.css` (gaya bersama beranda induk & Benerin Bisnis)
 - File `*.html` di root selain `index.html` = halaman pengalih dari alamat lama ke `beneran-bisnis/` (menjaga `#anchor`).
 
