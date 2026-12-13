@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lembar Kerja Interaktif - 30 Hari Jualan Pertama | beneranbisnis.id</title>
+<meta name="description" content="Lembar kerja interaktif khusus pembeli ebook 30 Hari Jualan Pertama">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>
+:root{--ac:#013FF4;--ink:#FFFFFF}
+body{margin:0;background:#FAFAF7}
+a{color:#013FF4}a:hover{color:#0032C4}
+*{box-sizing:border-box}
+.wrap{max-width:860px;margin:0 auto;padding:32px 24px 64px}
+.card{background:#FFFFFF;border:1px solid #E7E5DF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.06em;color:#013FF4;text-transform:uppercase}
+h1{margin:0;font-size:40px;font-weight:800;letter-spacing:-1px;line-height:1.15}
+h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-.3px;line-height:1.25}
+h3{margin:0;font-size:17px;font-weight:700}
+p{margin:0;line-height:1.6}
+.muted{color:#57534E}
+.small{font-size:14px}
+.step{display:flex;flex-direction:column;gap:22px}
+.step .eyebrow{color:var(--ac)}
+.step[data-step="4"] .eyebrow{color:#A16207}
+#form-lembar{border-top:6px solid var(--ac)}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label,.legend{font-weight:700;font-size:15px;line-height:1.45}
+.req{color:#E11D48;font-weight:800}
+.hint{font-size:13px;color:#78716C;line-height:1.5;font-weight:500}
+input[type=text],input[type=number],input[type=date],textarea,select{font:inherit;font-size:16px;color:#0A1B52;background:#FFFFFF;border:1.5px solid #D6D3D1;border-radius:12px;padding:12px 14px;width:100%}
+textarea{min-height:96px;resize:vertical;line-height:1.5}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-shadow:0 0 0 3px #D9E3FF}
+input[type=range]{width:100%;accent-color:var(--ac)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.choice{display:flex;gap:10px;align-items:flex-start;border:1.5px solid #E7E5DF;border-radius:14px;padding:14px;cursor:pointer;font-size:15px;line-height:1.45;background:#FFFFFF;font-weight:500}
+.choice:has(input:checked){border-color:#013FF4;background:#EEF3FF}
+.choice input{margin-top:3px;accent-color:#013FF4;width:18px;height:18px;flex:none}
+.choice small{display:block;color:#78716C;font-size:13px;margin-top:2px}
+.choice.hijau:has(input:checked){border-color:#16A34A;background:#F0FDF4}
+.choice.kuning:has(input:checked){border-color:#CA8A04;background:#FEFCE8}
+.choice.merah:has(input:checked){border-color:#E11D48;background:#FFF1F2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font:inherit;font-weight:700;font-size:16px;border:0;cursor:pointer;text-decoration:none;text-align:center}
+.btn-sm{min-height:40px;padding:0 14px;font-size:14px;border-radius:10px}
+.btn-dark{background:#0A1B52;color:#FFFFFF}
+.btn-yellow{background:#FFD23F;color:#0A1B52;font-weight:800}
+.btn-ghost{background:transparent;color:#44403C;border:1.5px solid #D6D3D1}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.between{justify-content:space-between}
+.progress{height:10px;background:#E7E5DF;border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:var(--ac);border-radius:999px;transition:width .3s,background .3s}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps button{font:inherit;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px;background:#F5F5F4;color:#78716C;border:0;cursor:pointer}
+.steps button.on{background:var(--ac);color:var(--ink)}
+.steps button.done{background:#D9E3FF;color:#013FF4}
+.steps button.done::after{content:" ✓"}
+.quote{border-left:4px solid #FFD23F;background:#FEFCE8;padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;line-height:1.55;color:#44403C;font-style:italic}
+.calc{background:#EEF3FF;border:1.5px solid #B3C6FF;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.calc .line{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px dashed #B3C6FF;padding-bottom:8px}
+.calc .line:last-child{border-bottom:0;padding-bottom:0}
+.calc .line b{color:#013FF4;text-align:right}
+.calc .big b{font-size:22px}
+.calc .neg b{color:#E11D48}
+.calc-title{font-size:12px;font-weight:800;letter-spacing:.06em;color:#013FF4;text-transform:uppercase}
+.note{border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.55}
+.note.info{background:#EFF6FF;color:#1E3A8A}
+.note.warn{background:#FFF7ED;color:#9A3412}
+.note.ok{background:#F0FDF4;color:#166534}
+.note.bad{background:#FFF1F2;color:#9F1239}
+.wajib{border:1.5px dashed #FDA4AF;background:#FFF1F2;color:#9F1239;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.5}
+.wajib.ok{border-color:#86EFAC;background:#F0FDF4;color:#166534}
+.error{color:#B91C1C;font-size:14px;font-weight:600;min-height:20px}
+.hidden{display:none!important}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.ring{width:132px;height:132px;flex:none}
+.level{font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;display:inline-block;align-self:flex-start}
+.fb{display:flex;flex-direction:column;gap:12px}
+.fb-item{border:1px solid #E7E5DF;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;background:#FFFFFF}
+.fb-head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px}
+.tag.ok{background:#DCFCE7;color:#166534}
+.tag.mid{background:#FEF9C3;color:#854D0E}
+.tag.low{background:#FFE4E6;color:#9F1239}
+.bar{height:6px;background:#F0EEE9;border-radius:999px;overflow:hidden}
+.bar>div{height:100%;border-radius:999px;transition:width .4s}
+.clean{margin:0;padding-left:22px;line-height:1.6}
+.clean li{margin:0 0 10px}
+.saved{font-size:13px;color:#78716C}
+.chk{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;border-bottom:1px solid #F0EEE9;padding:10px 0;font-size:15px;line-height:1.45}
+.seg{display:inline-flex;border:1.5px solid #D6D3D1;border-radius:10px;overflow:hidden;flex-wrap:wrap}
+.seg label{padding:8px 12px;font-size:13px;font-weight:700;cursor:pointer;color:#57534E;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:#013FF4;color:#FFFFFF}
+.seg label.no:has(input:checked){background:#E11D48}
+.daygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px}
+.day{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;border:1.5px solid #E7E5DF;border-radius:12px;padding:9px 4px;cursor:pointer;font-size:13px;font-weight:800;text-align:center;background:#FFFFFF}
+.day input{position:absolute;opacity:0;pointer-events:none}
+.day small{font-size:11px;color:#78716C;font-weight:600}
+.day:has(input:checked){background:var(--ac);border-color:var(--ac);color:var(--ink)}
+.day:has(input:checked) small{color:var(--ink);opacity:.85}
+.day:has(input:focus-visible){box-shadow:0 0 0 3px #D9E3FF}
+.cekpesan{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.cekpesan div{display:flex;gap:8px;align-items:flex-start}
+.cekpesan .y{color:#166534;font-weight:700}
+.cekpesan .n{color:#9F1239}
+.lamp{border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.lamp .dot{width:30px;height:30px;border-radius:50%;flex:none;margin-top:2px;box-shadow:0 0 0 5px rgba(255,255,255,.6)}
+.lamp.hijau{background:#F0FDF4;color:#14532D}.lamp.hijau .dot{background:#16A34A}
+.lamp.kuning{background:#FEFCE8;color:#713F12}.lamp.kuning .dot{background:#EAB308}
+.lamp.merah{background:#FFF1F2;color:#881337}.lamp.merah .dot{background:#E11D48}
+.lamp ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.55}
+.chart{display:flex;flex-direction:column;gap:8px}
+.chart .cr{display:grid;grid-template-columns:86px 1fr 112px;gap:10px;align-items:center;font-size:14px}
+.chart .cb{height:14px;background:#F0EEE9;border-radius:999px;overflow:hidden}
+.chart .cb>div{height:100%;border-radius:999px}
+.chart .cv{text-align:right;font-weight:700}
+table.rapor{width:100%;border-collapse:collapse;font-size:14px}
+table.rapor th{background:#0032C4;color:#FFFFFF;text-align:left;padding:8px 10px;font-size:12px}
+table.rapor td{padding:8px 10px;border-bottom:1px solid #E7E5DF;vertical-align:top;line-height:1.5}
+table.rapor td:first-child{font-weight:700;width:30%}
+.tbl-wrap{overflow-x:auto}
+.offer{background:#142A6E;border:1.5px solid #FFD23F;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;color:#E2E8F0;box-shadow:0 0 0 3px rgba(255,210,63,.3)}
+.offer .price{font-size:28px;font-weight:800;color:#FFD23F}
+.offer ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:#CBD5E1}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+@media (max-width:640px){h1{font-size:30px!important;letter-spacing:-.5px!important}h2{font-size:21px}.card{padding:20px}.wrap{padding:20px 14px 48px}.chart .cr{grid-template-columns:70px 1fr 96px;font-size:13px}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FAFAF7">
+
+<header style="font-family: 'Plus Jakarta Sans', sans-serif; color: #0A1B52; background: #FFFFFF; border-bottom: 1px solid #E7E5DF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<a href="index.html" style="display: flex; align-items: center; text-decoration: none"><img src="logo-beneranbisnis.png" alt="beneranbisnis" style="height:44px;width:auto;display:block"></a>
+<span style="font-size:13px;font-weight:700;color:#013FF4;background:#EEF3FF;padding:8px 12px;border-radius:999px">Lembar Kerja Pembeli</span>
+</div>
+</header>
+
+<main class="wrap">
+
+<section id="pembuka">
+  <div class="card" style="gap:16px;margin-bottom:20px;background:#0A1B52;border-color:#0A1B52;color:#FFFFFF">
+    <span class="eyebrow" style="color:#FFD23F">Khusus pembeli ebook</span>
+    <h1 style="color:#FFFFFF">Lembar Kerja Interaktif<br><span style="color:#FFD23F">30 Hari Jualan Pertama</span></h1>
+    <p style="color:#D9E3FF">Enam lembar yang menemani 30 harimu: Kesiapan H-1, satu lembar untuk setiap minggu, dan Rapor 30 Hari. Laba riil per unit, repeat order, kuota kloter, laba bersih riil, alokasi laba, dan target bulan kedua dihitung otomatis. Setelah keenam lembar terisi, kesimpulan dan <b style="color:#FFFFFF">Laporan 30 Hari</b> langsung tampil dan bisa diunduh sebagai PDF.</p>
+    <p style="color:#D9E3FF;font-size:14px">Isi bertahap: Lembar 1 di malam H-1, lalu satu lembar di akhir tiap minggu (cukup 15 menit). Kolom bertanda <b style="color:#FFD23F">*</b> wajib diisi. Jawaban tersimpan otomatis di browser perangkat ini saja, tidak dikirim ke mana pun. Simpan link halaman ini di bookmark ponselmu.</p>
+  </div>
+</section>
+
+<section id="lembar" aria-live="polite">
+  <div class="card" style="gap:14px;margin-bottom:20px">
+    <div class="row between">
+      <div><span class="eyebrow" id="lbl-langkah">Lembar 1 dari 6</span><h2 style="margin-top:4px" id="lbl-judul">Kesiapan H-1</h2></div>
+      <span class="saved" id="status-simpan">Tersimpan otomatis</span>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="progress-bar" style="width:0%"></div></div>
+    <div class="steps" id="step-labels" role="tablist" aria-label="Pilih lembar kerja"></div>
+    <div class="row between small muted"><span id="lbl-isi">0 dari 6 lembar sudah lengkap</span><span id="lbl-hari">0 dari 30 kartu hari dijalankan</span></div>
+  </div>
+
+  <form id="form-lembar" class="card" novalidate autocomplete="off">
+
+    <!-- ===== LEMBAR 1 · H-1 ===== -->
+    <div class="step" data-step="1" data-id="h-1" data-tab="H-1" data-judul="Bab 1 · Kesiapan H-1">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 1 · Bab 1 · Isi di malam H-1</span><h2>Gladi resik sebelum pintu dibuka</h2></div>
+      <div class="quote">Jangan pernah menjadikan pembeli pertama sebagai kelinci percobaan untuk produk yang belum matang.</div>
+      <div class="grid2">
+        <div class="field"><label for="nama">Nama panggilan <span class="hint">(untuk laporan)</span></label><input id="nama" name="nama" type="text" maxlength="40" placeholder="Contoh: Rina"></div>
+        <div class="field"><label for="peran">Kamu menjalankan usaha sebagai</label>
+          <select id="peran" name="peran"><option value="">Pilih salah satu</option><option value="karyawan">Karyawan</option><option value="irt">Ibu rumah tangga</option><option value="mahasiswa">Mahasiswa</option><option value="freelancer">Freelancer</option><option value="lain">Lainnya</option></select></div>
+      </div>
+      <div class="note info hidden" id="tip-peran"></div>
+      <div class="grid2">
+        <div class="field"><label for="produk">Produk utama yang dijual <span class="req">*</span></label><input id="produk" name="produk" type="text" maxlength="80" placeholder="Contoh: Rice bowl ayam sambal matah" data-w data-l="Produk utama"></div>
+        <div class="field"><label for="jenis">Jenis usaha</label>
+          <select id="jenis" name="jenis"><option value="">Pilih salah satu</option><option value="kuliner">Makanan / minuman</option><option value="barang">Barang (pakaian, kerajinan, dll.)</option><option value="jasa">Jasa</option><option value="lain">Lainnya</option></select></div>
+      </div>
+      <div class="grid3">
+        <div class="field"><label for="satuan">Satuan jual</label><input id="satuan" name="satuan" type="text" maxlength="20" placeholder="porsi / pcs / pasang"></div>
+        <div class="field"><label for="harga">Harga jual per <span class="lbl-satuan">unit</span> (Rp) <span class="req">*</span></label><input id="harga" name="harga" type="number" inputmode="numeric" min="0" step="500" placeholder="Contoh 22000" data-w data-l="Harga jual"></div>
+        <div class="field"><label for="mulai">Tanggal Hari 1 <span class="req">*</span></label><input id="mulai" name="mulai" type="date" data-w data-l="Tanggal Hari 1"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="jam_layanan">Jam melayani pesanan <span class="req">*</span></label><input id="jam_layanan" name="jam_layanan" type="text" maxlength="80" placeholder="Contoh: PO 19.00–21.00, antar 11.45" data-w data-l="Jam melayani pesanan"></div>
+        <div class="field"><label for="jml_varian">Jumlah varian di hari pertama</label><input id="jml_varian" name="jml_varian" type="number" inputmode="numeric" min="1" max="30" step="1" placeholder="Disarankan 1–3"></div>
+      </div>
+      <div id="fb-varian"></div>
+
+      <div class="field">
+        <span class="legend">1. Checklist ringkas H-1 sebelum tidur <span class="req">*</span></span>
+        <span class="hint">Jujur saja. “Belum” di malam ini lebih murah daripada kacau di Hari 1.</span>
+        <div id="kesiapan-list" data-g="k" data-l="Checklist H-1 (5 poin)"></div>
+        <div class="calc" id="calc-kesiapan"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">2. Lembar contekan produk</span>
+        <span class="hint">Tulis seperti pemandu museum yang hafal ceritanya. Baca ulang sebelum tidur.</span>
+        <div class="field"><label for="contekan">Komposisi atau cara kerja <span class="req">*</span></label><textarea id="contekan" name="contekan" maxlength="400" placeholder="Contoh: nasi putih 180 gr, ayam fillet 100 gr dimasak pagi, sambal matah segar tanpa pengawet." data-w data-l="Komposisi atau cara kerja"></textarea></div>
+        <div class="grid2">
+          <div class="field"><label for="cara_simpan">Cara simpan atau pakai</label><input id="cara_simpan" name="cara_simpan" type="text" maxlength="150" placeholder="Contoh: hangatkan 1 menit di microwave"></div>
+          <div class="field"><label for="daya_tahan">Daya tahan</label><input id="daya_tahan" name="daya_tahan" type="text" maxlength="150" placeholder="Contoh: suhu ruang 6 jam, kulkas 2 hari"></div>
+        </div>
+        <div class="field"><label for="batasan">Dua batasan jujur <span class="req">*</span></label><input id="batasan" name="batasan" type="text" maxlength="200" placeholder="Contoh: pedas sedang, mengandung kacang" data-w data-l="Dua batasan jujur"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">3. Modal kasir (uang kembalian)</span>
+        <div class="grid2">
+          <input id="modal_kasir" name="modal_kasir" type="number" inputmode="numeric" min="0" step="1000" placeholder="Disarankan 150000–300000">
+          <div class="choices" style="grid-template-columns:1fr"><label class="choice"><input type="checkbox" name="kasir_pisah" value="ya">Disimpan di dompet khusus kasir, terpisah dari uang pribadi</label></div>
+        </div>
+        <div id="fb-kasir"></div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 2 · MINGGU 1 ===== -->
+    <div class="step hidden" data-step="2" data-id="minggu-1" data-tab="Minggu 1" data-judul="Bab 2 · Minggu 1 (Hari 1–7)">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 2 · Bab 2 · Isi di Hari 7</span><h2>Peluncuran &amp; first impression</h2></div>
+      <div class="quote">Kesan pertama tidak harus mewah, tetapi harus rapi, tepat janji, ramah, dan meyakinkan.</div>
+      <div class="field"><span class="legend">Kartu hari yang sudah kamu jalankan</span><div class="daygrid" id="hari-m1"></div></div>
+
+      <div class="field">
+        <label for="pesan">1. Pesan penawaran personal yang kamu kirim <span class="req">*</span></label>
+        <span class="hint">Tempel pesan aslinya. Cek otomatis di bawah membaca 5 hal yang membuat pesan terasa personal, bukan spam.</span>
+        <textarea id="pesan" name="pesan" maxlength="700" placeholder="Halo Mas Andi, mulai hari ini saya buka PO makan siang ayam sambal matah rumahan, porsi lengkap Rp22.000, siap antar jam 11.45. Kalau hari ini butuh makan siang praktis tanpa keluar kantor, kabari saja ya." data-w data-l="Pesan penawaran"></textarea>
+        <div class="row"><button class="btn btn-ghost btn-sm" type="button" id="btn-contoh-pesan">Buatkan contoh dari jawabanku</button></div>
+        <div class="calc"><span class="calc-title">Cek pesan 5 poin</span><div class="cekpesan" id="cek-pesan"></div></div>
+      </div>
+      <div class="field"><label for="kenalan">Jumlah kenalan yang kamu kirimi pesan</label><input id="kenalan" name="kenalan" type="number" inputmode="numeric" min="0" step="1" placeholder="Saran ebook: 15–20 orang yang relevan"></div>
+
+      <div class="field">
+        <span class="legend">2. Rekap Minggu 1</span>
+        <div class="grid3">
+          <div class="field"><label for="m1_omzet">Omzet (Rp) <span class="req">*</span></label><input id="m1_omzet" name="m1_omzet" type="number" inputmode="numeric" min="0" step="1000" placeholder="Contoh 1450000" data-w data-l="Omzet Minggu 1"></div>
+          <div class="field"><label for="m1_belanja">Belanja bahan &amp; kemasan (Rp) <span class="req">*</span></label><input id="m1_belanja" name="m1_belanja" type="number" inputmode="numeric" min="0" step="1000" placeholder="Contoh 820000" data-w data-l="Belanja Minggu 1"></div>
+          <div class="field"><label for="m1_pembeli">Jumlah pembeli <span class="req">*</span></label><input id="m1_pembeli" name="m1_pembeli" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 18" data-w data-l="Pembeli Minggu 1"></div>
+        </div>
+        <div class="calc" id="calc-m1"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="jam_ramai">Jam pesanan paling ramai</label><input id="jam_ramai" name="jam_ramai" type="text" maxlength="60" placeholder="Contoh: 11.00–12.30"></div>
+        <div class="field"><label for="titik_macet">Titik paling macet minggu ini</label><input id="titik_macet" name="titik_macet" type="text" maxlength="120" placeholder="Contoh: balas chat lambat saat memasak"></div>
+      </div>
+      <div class="field"><label for="tanya_sering">3 pertanyaan pembeli yang paling sering muncul</label><textarea id="tanya_sering" name="tanya_sering" maxlength="400" style="min-height:80px" placeholder="1. Pedasnya bisa dikurangi? 2. Bisa antar ke lantai 5? 3. Bayar bisa QRIS?"></textarea></div>
+      <div class="field">
+        <span class="legend">3. Tepat dua perbaikan konkret untuk Minggu 2 <span class="req">*</span></span>
+        <input id="perbaikan1" name="perbaikan1" type="text" maxlength="140" placeholder="Perbaikan 1, contoh: pasang balasan cepat WhatsApp berisi menu, harga, jam kirim" data-w data-l="Perbaikan 1">
+        <input id="perbaikan2" name="perbaikan2" type="text" maxlength="140" placeholder="Perbaikan 2, contoh: lipat 15 dus sebelum jam buka" data-w data-l="Perbaikan 2">
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 3 · MINGGU 2 ===== -->
+    <div class="step hidden" data-step="3" data-id="minggu-2" data-tab="Minggu 2" data-judul="Bab 3 · Minggu 2 (Hari 8–14)">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 3 · Bab 3 · Isi di Hari 14</span><h2>Kualitas, konsistensi &amp; laba riil</h2></div>
+      <div class="quote">Pembeli yang datang kembali berhak mendapatkan standar yang sama persis dengan saat pertama kali membeli.</div>
+      <div class="field"><span class="legend">Kartu hari yang sudah kamu jalankan</span><div class="daygrid" id="hari-m2"></div></div>
+
+      <div class="field"><label for="standar">1. Standar baku produk utama <span class="req">*</span></label><span class="hint">Takaran, ukuran, atau langkah layanan, beserta waktu pengerjaan. Tulis sampai orang lain bisa mengikutinya.</span><textarea id="standar" name="standar" maxlength="500" placeholder="Contoh: 1 porsi = nasi 180 gr, ayam 100 gr, sambal 2 sdm, waktu kemas 2 menit." data-w data-l="Standar baku"></textarea></div>
+
+      <div class="field">
+        <span class="legend">2. Audit kebocoran kecil: laba “kira-kira” vs laba riil per <span class="lbl-satuan">unit</span></span>
+        <div class="row"><span class="small muted" style="font-weight:700">Isi contoh dari ebook:</span><button class="btn btn-ghost btn-sm" type="button" id="btn-contoh-bocor">Rice bowl Rp8.000 → Rp5.500</button></div>
+        <div class="field"><label for="laba_kira">Laba “kira-kira” per <span class="lbl-satuan">unit</span> yang selama ini kamu bayangkan (Rp) <span class="req">*</span></label><input id="laba_kira" name="laba_kira" type="number" inputmode="numeric" min="0" step="100" placeholder="Contoh 8000" data-w data-l="Laba kira-kira per unit"></div>
+        <span class="hint">Biaya kecil per unit yang belum masuk hitungan (isi 0 kalau memang tidak ada):</span>
+        <div class="grid3">
+          <div class="field"><label for="bk_plastik">Plastik / kantong</label><input id="bk_plastik" name="bk_plastik" type="number" inputmode="numeric" min="0" step="50" placeholder="500"></div>
+          <div class="field"><label for="bk_stiker">Stiker / label</label><input id="bk_stiker" name="bk_stiker" type="number" inputmode="numeric" min="0" step="50" placeholder="300"></div>
+          <div class="field"><label for="bk_gas">Gas / listrik / air</label><input id="bk_gas" name="bk_gas" type="number" inputmode="numeric" min="0" step="50" placeholder="700"></div>
+          <div class="field"><label for="bk_susut">Bahan susut / terbuang</label><input id="bk_susut" name="bk_susut" type="number" inputmode="numeric" min="0" step="50" placeholder="1000"></div>
+          <div class="field"><label for="bk_lain">Lainnya (admin, kuota)</label><input id="bk_lain" name="bk_lain" type="number" inputmode="numeric" min="0" step="50" placeholder="0"></div>
+          <div class="field"><label for="unit_bulan"><span class="lbl-satuan">Unit</span> terjual sebulan</label><input id="unit_bulan" name="unit_bulan" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 200"></div>
+        </div>
+        <div class="calc" id="calc-bocor"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">3. Uji paket hemat (bundling)</span>
+        <div class="grid3">
+          <div class="field"><label for="bd_nama">Nama paket</label><input id="bd_nama" name="bd_nama" type="text" maxlength="80" placeholder="Paket Makan Siang Berdua"></div>
+          <div class="field"><label for="bd_isi">Isi (berapa <span class="lbl-satuan">unit</span>)</label><input id="bd_isi" name="bd_isi" type="number" inputmode="numeric" min="0" step="1" placeholder="2"></div>
+          <div class="field"><label for="bd_harga">Harga paket (Rp)</label><input id="bd_harga" name="bd_harga" type="number" inputmode="numeric" min="0" step="500" placeholder="40000"></div>
+        </div>
+        <div class="calc" id="calc-bundling"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">4. Rekap Minggu 2</span>
+        <div class="grid3">
+          <div class="field"><label for="m2_omzet">Omzet (Rp) <span class="req">*</span></label><input id="m2_omzet" name="m2_omzet" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Omzet Minggu 2"></div>
+          <div class="field"><label for="m2_belanja">Belanja bahan &amp; kemasan (Rp) <span class="req">*</span></label><input id="m2_belanja" name="m2_belanja" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Belanja Minggu 2"></div>
+          <div class="field"><label for="m2_pembeli">Jumlah pembeli <span class="req">*</span></label><input id="m2_pembeli" name="m2_pembeli" type="number" inputmode="numeric" min="0" step="1" data-w data-l="Pembeli Minggu 2"></div>
+        </div>
+        <div class="calc" id="calc-m2"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="laris">Produk paling laris <span class="req">*</span></label><input id="laris" name="laris" type="text" maxlength="100" placeholder="Contoh: ayam sambal matah" data-w data-l="Produk paling laris"></div>
+        <div class="field"><label for="lambat">Produk / varian paling lambat</label><input id="lambat" name="lambat" type="text" maxlength="100" placeholder="Contoh: varian cumi"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="followup">Pembeli Minggu 1 yang sudah kamu sapa ulang (Hari 10)</label><input id="followup" name="followup" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 12"></div>
+        <div class="field"><span class="legend">Energimu minggu ini (Hari 13)</span><div class="seg" id="seg-energi2"></div></div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 4 · MINGGU 3 ===== -->
+    <div class="step hidden" data-step="4" data-id="minggu-3" data-tab="Minggu 3" data-judul="Bab 4 · Minggu 3 (Hari 15–21)">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 4 · Bab 4 · Isi di Hari 21</span><h2>Mencari pola repeat order</h2></div>
+      <div class="quote">Bisnis yang sehat bukan yang pembelinya selalu orang baru, melainkan yang pembeli lamanya mau kembali membeli berulang kali.</div>
+      <div class="field"><span class="legend">Kartu hari yang sudah kamu jalankan</span><div class="daygrid" id="hari-m3"></div></div>
+
+      <div class="field">
+        <span class="legend">1. Hitung repeat order (3 minggu)</span>
+        <span class="hint">Hitung orangnya, bukan jumlah transaksinya. Satu orang yang membeli 5 kali tetap dihitung satu.</span>
+        <div class="grid3">
+          <div class="field"><label for="total_pembeli">Total pembeli berbeda <span class="req">*</span></label><input id="total_pembeli" name="total_pembeli" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 30" data-w data-l="Total pembeli berbeda"></div>
+          <div class="field"><label for="pembeli_ulang">Yang membeli ≥2 kali <span class="req">*</span></label><input id="pembeli_ulang" name="pembeli_ulang" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 11" data-w data-l="Pembeli ulang"></div>
+          <div class="field"><label for="siklus">Produkmu biasanya dibeli</label><select id="siklus" name="siklus"><option value="">Pilih</option><option value="harian">Hampir tiap hari</option><option value="mingguan">Seminggu sekali</option><option value="bulanan">Sebulan sekali atau lebih jarang</option></select></div>
+        </div>
+        <div class="calc" id="calc-repeat"></div>
+      </div>
+      <div class="field"><label for="kesamaan">2. Dua kesamaan terkuat pembeli loyalmu <span class="req">*</span></label><input id="kesamaan" name="kesamaan" type="text" maxlength="200" placeholder="Contoh: ibu pekerja, pesan pukul 16.00 untuk lauk makan malam" data-w data-l="Kesamaan pembeli loyal"></div>
+      <div class="field"><label for="ragu">3. Pertanyaan yang membuat calon pembeli ragu, dan jawabanmu</label><textarea id="ragu" name="ragu" maxlength="500" style="min-height:80px" placeholder="Ongkir? Gratis antar radius 2 km, di atas itu flat Rp5.000. Minimal order? 1 porsi."></textarea></div>
+      <div class="grid2">
+        <div class="field"><label for="jam_putus">Jam pembelimu memutuskan belanja</label><input id="jam_putus" name="jam_putus" type="text" maxlength="60" placeholder="Contoh: 10.00–11.00"></div>
+        <div class="field"><label for="jam_unggah">Jam kamu mengunggah pengingat</label><input id="jam_unggah" name="jam_unggah" type="text" maxlength="60" placeholder="Contoh: 09.45"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">4. Simulasi lonjakan: kuota per kloter</span>
+        <div class="grid3">
+          <div class="field"><label for="kapasitas">Kapasitas maksimal per jam <span class="req">*</span></label><input id="kapasitas" name="kapasitas" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 20" data-w data-l="Kapasitas per jam"></div>
+          <div class="field"><label for="kl_durasi">Lama produksi per kloter (jam)</label><input id="kl_durasi" name="kl_durasi" type="number" inputmode="decimal" min="0" step="0.5" placeholder="1"></div>
+          <div class="field"><label for="kl_jumlah">Jumlah kloter per hari</label><input id="kl_jumlah" name="kl_jumlah" type="number" inputmode="numeric" min="0" step="1" placeholder="2"></div>
+        </div>
+        <div class="field"><label for="pesanan_hari">Rata-rata pesanan per hari minggu ini</label><input id="pesanan_hari" name="pesanan_hari" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 12"></div>
+        <div class="calc" id="calc-kuota"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="apresiasi">Bentuk apresiasi pelanggan lama &amp; batas biayanya</label><input id="apresiasi" name="apresiasi" type="text" maxlength="140" placeholder="Contoh: kartu ucapan tulisan tangan, bonus camilan di pesanan ke-3, maks Rp3.000"></div>
+        <div class="field"><span class="legend">Sudah punya kontak pemasok cadangan?</span><div class="seg"><label><input type="radio" name="pemasok" value="ya">Sudah</label><label class="no"><input type="radio" name="pemasok" value="belum">Belum</label></div></div>
+      </div>
+      <div class="field">
+        <span class="legend">5. Rekap Minggu 3</span>
+        <div class="grid3">
+          <div class="field"><label for="m3_omzet">Omzet (Rp) <span class="req">*</span></label><input id="m3_omzet" name="m3_omzet" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Omzet Minggu 3"></div>
+          <div class="field"><label for="m3_belanja">Belanja bahan &amp; kemasan (Rp) <span class="req">*</span></label><input id="m3_belanja" name="m3_belanja" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Belanja Minggu 3"></div>
+          <div class="field"><label for="m3_pembeli">Jumlah pembeli</label><input id="m3_pembeli" name="m3_pembeli" type="number" inputmode="numeric" min="0" step="1"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 5 · MINGGU 4 ===== -->
+    <div class="step hidden" data-step="5" data-id="minggu-4" data-tab="Minggu 4" data-judul="Bab 5 · Minggu 4 (Hari 22–30)">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 5 · Bab 5 · Isi di Hari 26–29</span><h2>Laba bersih riil &amp; rencana bulan kedua</h2></div>
+      <div class="quote">Angka ini mungkin belum besar, tetapi sehat, nyata, dan bebas utang.</div>
+      <div class="field"><span class="legend">Kartu hari yang sudah kamu jalankan</span><div class="daygrid" id="hari-m4"></div></div>
+
+      <div class="field">
+        <span class="legend">1. Rekap Minggu 4 (Hari 22–30)</span>
+        <div class="grid3">
+          <div class="field"><label for="m4_omzet">Omzet (Rp) <span class="req">*</span></label><input id="m4_omzet" name="m4_omzet" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Omzet Minggu 4"></div>
+          <div class="field"><label for="m4_belanja">Belanja bahan &amp; kemasan (Rp) <span class="req">*</span></label><input id="m4_belanja" name="m4_belanja" type="number" inputmode="numeric" min="0" step="1000" data-w data-l="Belanja Minggu 4"></div>
+          <div class="field"><label for="m4_pembeli">Jumlah pembeli</label><input id="m4_pembeli" name="m4_pembeli" type="number" inputmode="numeric" min="0" step="1"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="legend">2. Rapor laba rugi riil bulan pertama (Hari 26)</span>
+        <span class="hint">Omzet dan belanja Minggu 1–4 dijumlah otomatis dari lembar sebelumnya.</span>
+        <div class="grid2">
+          <div class="field"><label for="sisa_stok">Nilai sisa stok yang masih layak (Rp) <span class="hint">dari stock opname Hari 25</span></label><input id="sisa_stok" name="sisa_stok" type="number" inputmode="numeric" min="0" step="1000" placeholder="Contoh 250000"></div>
+          <div class="field"><label for="operasional">Biaya operasional 30 hari (Rp) <span class="req">*</span></label><input id="operasional" name="operasional" type="number" inputmode="numeric" min="0" step="1000" placeholder="Gas, listrik, kuota, transport, promosi" data-w data-l="Biaya operasional"></div>
+        </div>
+        <div class="field"><label for="upah">Nilai upah kerjamu sendiri (Rp) <span class="req">*</span></label><input id="upah" name="upah" type="number" inputmode="numeric" min="0" step="1000" placeholder="Contoh 1200000" data-w data-l="Upah pemilik"></div>
+        <div class="grid3">
+          <div class="field"><label for="jam_kerja">Jam kerja usaha per hari</label><input id="jam_kerja" name="jam_kerja" type="number" inputmode="decimal" min="0" step="0.5" placeholder="Contoh 3"></div>
+          <div class="field"><label for="tarif_jam">Tarif wajar per jam (Rp)</label><input id="tarif_jam" name="tarif_jam" type="number" inputmode="numeric" min="0" step="500" placeholder="Contoh 15000"></div>
+          <div class="field" style="justify-content:flex-end"><button class="btn btn-ghost btn-sm" type="button" id="btn-hitung-upah" style="min-height:50px">Hitung upah dari jam kerja</button></div>
+        </div>
+        <div class="calc" id="calc-laba"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">3. Alokasi laba (prinsip bootstrapping) <span class="req">*</span></span>
+        <div class="grid3">
+          <div class="field"><label for="al_putar">Diputar lagi (%)</label><input id="al_putar" name="al_putar" type="number" inputmode="numeric" min="0" max="100" step="5" placeholder="60" data-w data-l="Alokasi diputar"></div>
+          <div class="field"><label for="al_cadangan">Dana cadangan (%)</label><input id="al_cadangan" name="al_cadangan" type="number" inputmode="numeric" min="0" max="100" step="5" placeholder="25" data-w data-l="Alokasi cadangan"></div>
+          <div class="field"><label for="al_apresiasi">Apresiasi pribadi (%)</label><input id="al_apresiasi" name="al_apresiasi" type="number" inputmode="numeric" min="0" max="100" step="5" placeholder="15" data-w data-l="Alokasi apresiasi"></div>
+        </div>
+        <div class="row"><button class="btn btn-ghost btn-sm" type="button" id="btn-alokasi">Pakai contoh 60/25/15</button></div>
+        <div class="calc" id="calc-alokasi"></div>
+      </div>
+
+      <div class="field"><label for="pangkas">4. Produk atau cara promosi yang kamu pangkas <span class="req">*</span></label><input id="pangkas" name="pangkas" type="text" maxlength="140" placeholder="Contoh: hentikan varian cumi; berhenti promosi di grup yang tidak relevan" data-w data-l="Yang dipangkas"></div>
+      <div class="field">
+        <span class="legend">5. Maksimal 3 perbaikan sistem bulan kedua, urut dari yang paling berdampak <span class="req">*</span></span>
+        <input id="pb2_1" name="pb2_1" type="text" maxlength="140" placeholder="1. Contoh: formulir pesanan singkat agar alamat & varian tidak salah catat" data-w data-l="Perbaikan bulan kedua">
+        <input id="pb2_2" name="pb2_2" type="text" maxlength="140" placeholder="2. (opsional)">
+        <input id="pb2_3" name="pb2_3" type="text" maxlength="140" placeholder="3. (opsional)">
+      </div>
+
+      <div class="field">
+        <span class="legend">6. Target realistis bulan kedua (Hari 29)</span>
+        <div class="grid2">
+          <div class="field"><label for="unit_total">Total <span class="lbl-satuan">unit</span> terjual 30 hari <span class="req">*</span></label><input id="unit_total" name="unit_total" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 240" data-w data-l="Total unit terjual"></div>
+          <div class="field"><label for="hari_jual">Jumlah hari benar-benar berjualan <span class="req">*</span></label><input id="hari_jual" name="hari_jual" type="number" inputmode="numeric" min="1" max="31" step="1" placeholder="Contoh 22 (kalau tidak buka tiap hari)" data-w data-l="Hari berjualan"></div>
+        </div>
+        <div class="field"><label for="kali">Kenaikan target: <b id="lbl-kali">1,3×</b> <span class="hint">(saran ebook 1,2–1,5× rata-rata)</span></label><input id="kali" name="kali" type="range" min="1" max="2" step="0.05" value="1.3"></div>
+        <div class="field"><label for="target_repeat">Target repeat order bulan kedua (%)</label><input id="target_repeat" name="target_repeat" type="number" inputmode="numeric" min="0" max="100" step="5" placeholder="Contoh 40"></div>
+        <div class="calc" id="calc-target"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="testimoni">Testimoni jujur yang terkumpul (seizin pembeli)</label><input id="testimoni" name="testimoni" type="number" inputmode="numeric" min="0" step="1" placeholder="Contoh 6"></div>
+        <div class="field"><label for="pelajaran">3 hal yang kamu pelajari selama 30 hari</label><input id="pelajaran" name="pelajaran" type="text" maxlength="250" placeholder="Contoh: tepat janji, takaran baku, unggah sebelum jam lapar"></div>
+      </div>
+    </div>
+
+    <!-- ===== LEMBAR 6 · RAPOR ===== -->
+    <div class="step hidden" data-step="6" data-id="rapor" data-tab="Rapor" data-judul="Bab 6 · Rapor 30 Hari">
+      <div class="field" style="gap:4px"><span class="eyebrow">Lembar 6 · Bab 6 · Isi di Hari 30</span><h2>Baca rapor 30 harimu</h2></div>
+      <div class="quote">Jangan memandang rapor ini sebagai vonis lulus atau gagal, pandanglah sebagai peta bacaan lapangan.</div>
+
+      <div class="field">
+        <span class="legend">Tabel rapor 30 hari (terisi otomatis)</span>
+        <div class="tbl-wrap" id="rapor-tabel"></div>
+      </div>
+      <div class="field">
+        <span class="legend">Omzet per hari, Minggu 1–4</span>
+        <span class="hint">Dibandingkan per hari karena Minggu 4 berisi 9 hari.</span>
+        <div class="chart" id="chart-omzet"></div>
+      </div>
+      <div class="field">
+        <span class="legend">Lampu rapor menurut angkamu</span>
+        <div id="lampu-auto"></div>
+      </div>
+
+      <div class="field">
+        <span class="legend">1. Menurutmu sendiri, lampu mana yang paling menggambarkan usahamu? <span class="req">*</span></span>
+        <div class="choices" data-g="lampu_pilih" data-w data-l="Pilihan lampu rapor">
+          <label class="choice hijau"><input type="radio" name="lampu_pilih" value="hijau"><span><b>🟢 Hijau</b><small>Lanjutkan dan perkuat.</small></span></label>
+          <label class="choice kuning"><input type="radio" name="lampu_pilih" value="kuning"><span><b>🟡 Kuning</b><small>Perbaiki satu hal dulu.</small></span></label>
+          <label class="choice merah"><input type="radio" name="lampu_pilih" value="merah"><span><b>🔴 Merah</b><small>Berhenti sejenak dan telusuri.</small></span></label>
+        </div>
+        <div id="fb-lampu"></div>
+        <label for="alasan_lampu">Alasannya <span class="req">*</span></label><textarea id="alasan_lampu" name="alasan_lampu" maxlength="400" style="min-height:80px" placeholder="Contoh: laba positif sebelum upah, tapi habis setelah upah dihitung. Repeat order 22%." data-w data-l="Alasan lampu"></textarea>
+      </div>
+      <div class="field"><label for="kendala">2. 1–2 kendala operasional terbesar yang dibereskan di awal bulan kedua <span class="req">*</span></label><input id="kendala" name="kendala" type="text" maxlength="180" placeholder="Contoh: pesanan menumpuk jam 11.30, bahan habis mendadak" data-w data-l="Kendala terbesar"></div>
+      <div class="field">
+        <span class="legend">3. Ritme kerjamu di akhir bulan <span class="req">*</span></span>
+        <span class="hint">1 = sangat lelah, 5 = segar dan masih terjaga.</span>
+        <div class="seg" id="seg-energi" data-g="energi" data-w data-l="Energi akhir bulan"></div>
+      </div>
+      <div class="field"><label for="target_utama">4. Satu target utama bulan kedua <span class="req">*</span></label><input id="target_utama" name="target_utama" type="text" maxlength="160" placeholder="Contoh: stabil 11 porsi/hari dengan repeat order 40%" data-w data-l="Target utama bulan kedua"></div>
+      <div class="choices" style="grid-template-columns:1fr"><label class="choice"><input type="checkbox" name="komitmen" value="ya"><span>Aku memilih paling banyak tiga perbaikan dan satu target utama. Bulan kedua yang rapi lebih berharga daripada bulan kedua yang ramai tetapi berantakan.</span></label></div>
+    </div>
+
+    <div class="wajib" id="wajib-info" role="status"></div>
+    <div class="error" id="form-error" role="alert"></div>
+    <div class="row between">
+      <button class="btn btn-ghost" type="button" id="btn-kembali">Kembali</button>
+      <div class="row">
+        <button class="btn btn-dark" type="button" id="btn-lanjut">Lanjut</button>
+        <button class="btn btn-yellow hidden" type="button" id="btn-hasil">Lihat hasil &amp; Laporan 30 Hari</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<section id="hasil" class="hidden" aria-live="polite">
+  <div class="card">
+    <span class="eyebrow">Hasil Lembar Kerja</span>
+    <div class="score">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#F0EEE9" stroke-width="12"/>
+        <circle id="ring-val" cx="60" cy="60" r="50" fill="none" stroke="#013FF4" stroke-width="12" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16" transform="rotate(-90 60 60)" style="transition:stroke-dashoffset .8s"/>
+        <text id="ring-text" x="60" y="58" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="30" font-weight="800" fill="#0A1B52">0</text>
+        <text x="60" y="80" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#78716C">kebiasaan</text>
+      </svg>
+      <div style="flex:1 1 280px;display:flex;flex-direction:column;gap:8px">
+        <span class="level" id="level-badge"></span>
+        <h1 id="hasil-judul" style="font-size:30px"></h1>
+        <p class="muted" id="hasil-ringkas"></p>
+      </div>
+    </div>
+    <div id="hasil-lampu"></div>
+  </div>
+  <div class="card" style="margin-top:20px;border:2px solid #0032C4">
+    <span class="eyebrow" style="color:#0032C4">Kesimpulan</span>
+    <h2>Gambaran 30 hari pertamamu</h2>
+    <div id="kesimpulan" style="display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.65"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Angka kunci</h2>
+    <div class="calc" id="angka-kunci"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Umpan balik per lembar</h2>
+    <div class="fb" id="umpan-balik"></div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Tiga langkah prioritas awal bulan kedua</h2>
+    <ol class="clean" id="langkah"></ol>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h2>Unduh Laporan 30 Hari</h2>
+    <p class="muted small">Laporan PDF berisi skor, lampu rapor, kesimpulan, tabel rapor 30 hari, omzet per minggu, laba bersih riil, alokasi laba, target bulan kedua, dan seluruh jawabanmu di enam lembar. Simpan dan buka lagi di akhir bulan kedua untuk membandingkan.</p>
+    <div class="row">
+      <button class="btn btn-yellow" type="button" id="btn-pdf">Unduh Laporan 30 Hari (PDF)</button>
+      <button class="btn btn-ghost" type="button" id="btn-edit">Ubah jawaban</button>
+      <button class="btn btn-ghost" type="button" id="btn-reset">Mulai dari awal</button>
+    </div>
+    <div class="error" id="pdf-error" role="alert"></div>
+  </div>
+  <div class="card" style="margin-top:20px;background:#0A1B52;border-color:#0A1B52;color:#FFFFFF" id="upsell">
+    <span class="eyebrow" style="color:#FFD23F">Rapor bulan pertamamu sudah lengkap · langkah selanjutnya</span>
+    <h2 id="upsell-judul" style="color:#FFFFFF">Bulan kedua tidak dimulai dari nol lagi.</h2>
+    <p style="color:#CBD5E1" id="upsell-teks"></p>
+    <div class="offer">
+      <span style="font-size:12px;font-weight:800;letter-spacing:.06em;color:#FFD23F;text-transform:uppercase">Untuk pemilik Paket Pro</span>
+      <b style="font-size:19px;color:#FFFFFF">Upgrade ke Paket Lengkap</b>
+      <span class="price">Rp50rb</span>
+      <ul>
+        <li>Asisten AI Bisnis di Telegram: hitung ulang harga &amp; laba, susun balasan chat dan promosi, kapan pun</li>
+        <li>10 template konten Canva untuk bukti sosial, menu, dan pengumuman PO</li>
+        <li>Pendampingan WhatsApp 1 bulan, menemani bulan keduamu</li>
+      </ul>
+      <span style="font-size:13px;color:#94A3B8">Cukup bayar selisihnya. Isi Pro yang sudah kamu punya tetap milikmu.</span>
+    </div>
+    <div class="row">
+      <a class="btn btn-yellow" id="btn-upsell" href="paket.html#upgrade">Lanjutkan bisnismu dari 0 sekarang</a>
+      <a href="paket.html" style="font-size:14px;color:#94A3B8">Membeli ebook ini satuan? Lihat semua paket</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="font-family: 'Plus Jakarta Sans', sans-serif; background: #0A1B52; color: #CBD5E1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 28px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; max-width: 420px">
+<img src="logo-beneranbisnis-putih.png" alt="beneranbisnis" style="height:44px;width:auto;display:block;align-self:flex-start;object-fit:contain">
+<p style="margin: 0; font-size: 15px; line-height: 1.6">Belajar bangun bisnis dari nol, dengan cara yang jujur dan beneran jalan.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><span style="font-size: 15px">Instagram: [@beneranbisnis]</span><span style="font-size: 15px">TikTok: [@beneranbisnis]</span><span style="font-size: 15px">WhatsApp: [08xx-xxxx-xxxx]</span></div>
+</div>
+<div style="border-top: 1px solid #2A4391; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #94A3B8">
+<span>© 2026 beneranbisnis.id, bagian dari <a href="../" style="color: #FFD23F; font-weight: 700; text-decoration: none">beneranbenerin</a>. Pembayaran diproses melalui Lynk.id.</span>
+<span>Kebijakan Privasi · Syarat &amp; Ketentuan</span>
+</div>
+</div>
+</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var KUNCI = 'bb_lk_30hari_v1';
+  var TOTAL = 6;
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('form-lembar');
+  var steps = [].slice.call(document.querySelectorAll('.step'));
+  var langkah = 1, dataTerakhir = null, hasilTerakhir = null;
+
+  /* ---------- util ---------- */
+  function num(v) { var n = parseFloat(String(v == null ? '' : v).replace(',', '.')); return isFinite(n) ? n : 0; }
+  function rupiah(n) { return (n < 0 ? '−' : '') + 'Rp' + Math.round(Math.abs(n || 0)).toLocaleString('id-ID'); }
+  function persen(x) { return (Math.round(x * 1000) / 10).toLocaleString('id-ID') + '%'; }
+  function angka(x, d) { return (Math.round(x * (d ? 10 : 1)) / (d ? 10 : 1)).toLocaleString('id-ID'); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function len(s) { return String(s || '').trim().length; }
+  function simpanLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  function muatLS(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+  function hapusLS(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function isoLokal(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function tambahHari(s, n) { var d = new Date(s + 'T00:00:00'); if (isNaN(d)) return ''; d.setDate(d.getDate() + n); return isoLokal(d); }
+  function tglID(s) { if (!s) return ''; var d = new Date(s + 'T00:00:00'); return isNaN(d) ? s : d.toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }); }
+  function tglPendek(s) { var d = new Date(s + 'T00:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('id-ID', { day: 'numeric', month: 'short' }); }
+  function line(a, b, cls) { return '<div class="line' + (cls ? ' ' + cls : '') + '"><span>' + a + '</span><b>' + b + '</b></div>'; }
+  function note(k, t) { return '<div class="note ' + k + '">' + t + '</div>'; }
+
+  /* ---------- data tetap ---------- */
+  var AKSEN = [['#013FF4', '#FFFFFF'], ['#7B3FF2', '#FFFFFF'], ['#E8457A', '#FFFFFF'], ['#FFD23F', '#0A1B52'], ['#0A1B52', '#FFFFFF'], ['#0032C4', '#FFFFFF']];
+  var KESIAPAN = [
+    'Produk sudah lulus uji coba akhir (rasa atau fungsi konsisten, diuji minimal 3 kali)',
+    'Hafal bahan, cara simpan atau pakai, dan batasan produk',
+    'Kemasan dan label tersusun rapi',
+    'Uang kembalian kecil dan QRIS atau rekening siap',
+    'Buku kas dan format balasan chat siap pakai'
+  ];
+  var SATUAN = { kuliner: 'porsi', barang: 'pcs', jasa: 'layanan', lain: 'unit' };
+  var JENIS = { kuliner: 'makanan / minuman', barang: 'barang', jasa: 'jasa', lain: 'lainnya' };
+  var PERAN = { karyawan: 'karyawan', irt: 'ibu rumah tangga', mahasiswa: 'mahasiswa', freelancer: 'freelancer', lain: 'pemilik usaha' };
+  var TIP = {
+    karyawan: 'Karyawan: buka PO di malam hari, produksi pagi sebelum berangkat atau akhir pekan. Jangan melayani pesanan saat jam kerja dan jangan memakai fasilitas kantor.',
+    irt: 'Ibu rumah tangga: bekerja saat anak sekolah atau tidur siang, kirim di jam jemput sekolah. Modal dari dana yang disepakati bersama pasangan, bukan uang belanja pokok.',
+    mahasiswa: 'Mahasiswa: buka PO hanya di hari yang kuliahnya longgar. Jangan memakai dana kuliah atau beasiswa; tugas tetap prioritas.',
+    freelancer: 'Freelancer: pakai blok waktu tetap di luar jam proyek, misalnya 07.00–09.00. Tenggat klien tetap aman; siapkan kuota pesanan yang realistis.',
+    lain: 'Tidak buka setiap hari? Tidak masalah. Ikuti urutan Hari 1–30 apa adanya; di hari tanpa penjualan, jalankan bagian persiapan, pencatatan, dan evaluasi dari kartunya.'
+  };
+  var MINGGU = [[1, 7], [8, 14], [15, 21], [22, 30]];
+  var CEK = ['Menyapa dengan nama orangnya', 'Menyebut produknya', 'Menyebut harga', 'Menyebut waktu siap atau antar', 'Ada ajakan atau cara memesan'];
+  var LAMPU = {
+    hijau: { nama: 'Hijau', judul: 'Lanjutkan dan perkuat', langkah: 'pertahankan standar, naikkan kapasitas pelan-pelan.' },
+    kuning: { nama: 'Kuning', judul: 'Perbaiki satu hal dulu', langkah: 'cek HPP dan harga, lalu perluas ke satu komunitas baru.' },
+    merah: { nama: 'Merah', judul: 'Berhenti sejenak dan telusuri', langkah: 'jangan menambah modal dulu. Kembali ke Bab 1: apakah produk benar-benar “selesai” dan harganya sudah menutup HPP riil?' }
+  };
+
+  /* ---------- render bagian dinamis ---------- */
+  $('kesiapan-list').innerHTML = KESIAPAN.map(function (t, i) {
+    return '<div class="chk"><span>' + (i + 1) + '. ' + esc(t) + '</span><div class="seg"><label class="no"><input type="radio" name="k' + i + '" value="belum">Belum</label><label><input type="radio" name="k' + i + '" value="sudah">Sudah</label></div></div>';
+  }).join('');
+  MINGGU.forEach(function (m, w) {
+    var h = '';
+    for (var i = m[0]; i <= m[1]; i++) h += '<label class="day"><input type="checkbox" name="hari" value="' + i + '">Hari ' + i + '<small data-tgl="' + i + '">&nbsp;</small></label>';
+    $('hari-m' + (w + 1)).innerHTML = h;
+  });
+  function segEnergi(nama) { return [1, 2, 3, 4, 5].map(function (n) { return '<label' + (n <= 2 ? ' class="no"' : '') + '><input type="radio" name="' + nama + '" value="' + n + '">' + n + '</label>'; }).join(''); }
+  $('seg-energi2').innerHTML = segEnergi('energi2');
+  $('seg-energi').innerHTML = segEnergi('energi');
+  $('step-labels').innerHTML = steps.map(function (s, i) { return '<button type="button" role="tab" data-go="' + (i + 1) + '">' + s.getAttribute('data-tab') + '</button>'; }).join('');
+  [].forEach.call($('step-labels').querySelectorAll('button'), function (b) { b.addEventListener('click', function () { bukaLangkah(+b.getAttribute('data-go')); }); });
+
+  /* ---------- simpan & muat ---------- */
+  function ambilData() {
+    var d = {};
+    [].forEach.call(form.elements, function (el) {
+      if (!el.name) return;
+      if (el.type === 'checkbox') { if (!d[el.name]) d[el.name] = []; if (el.checked) d[el.name].push(el.value); }
+      else if (el.type === 'radio') { if (el.checked) d[el.name] = el.value; else if (!(el.name in d)) d[el.name] = ''; }
+      else d[el.name] = el.value.trim();
+    });
+    d.langkah = langkah;
+    return d;
+  }
+  function isiForm(d) {
+    [].forEach.call(form.elements, function (el) {
+      if (!el.name || !(el.name in d)) return;
+      var v = d[el.name];
+      if (el.type === 'checkbox') el.checked = Array.isArray(v) && v.indexOf(el.value) > -1;
+      else if (el.type === 'radio') el.checked = v === el.value;
+      else el.value = v == null ? '' : v;
+    });
+  }
+  var timer = null;
+  function simpan() {
+    clearTimeout(timer);
+    timer = setTimeout(function () { var ok = simpanLS(KUNCI, ambilData()); $('status-simpan').textContent = ok ? 'Tersimpan otomatis ✓' : 'Browser tidak mengizinkan penyimpanan'; }, 250);
+  }
+
+  /* ---------- hitungan ---------- */
+  function satuan(d) { return d.satuan || SATUAN[d.jenis] || 'unit'; }
+  function cekPesan(d) {
+    var p = String(d.pesan || ''), pl = p.toLowerCase();
+    var g = /(assalamu'?alaikum|selamat (pagi|siang|sore|malam)|hallo|halo|hai|hei|hi|pagi|siang|sore|malam)/i.exec(p), sapa = /\[nama\]/i.test(p);
+    if (!sapa && g) { var sisa = p.slice(g.index + g[0].length).replace(/^[\s,!]+(?:(?:kakak|kak|mas|mbak|mba|ibu|bu|bapak|pak|bang|dek|om|tante|teh)\s+)?/i, ''); sapa = /^[A-Z]/.test(sisa) && sisa.length < p.length; }
+    var kata = String(d.produk || '').toLowerCase().split(/[^a-z0-9à-ÿ]+/).filter(function (w) { return w.length >= 4; });
+    var produk = kata.some(function (w) { return pl.indexOf(w) > -1; }) || /(menu|porsi|paket|produk|layanan|jasa|po\b)/i.test(p);
+    var harga = /rp\s?\.?\s?\d|\d+\s?(rb|ribu|k)\b|\d{1,3}\.\d{3}/i.test(p);
+    var waktu = /(jam|pukul)\s?\d|\d{1,2}[.:]\d{2}|besok|hari ini|siap (antar|kirim|diambil|ambil)|pagi ini|siang ini|sore ini/i.test(p);
+    var ajak = /(kabari|kabarin|pesan|order|balas|chat|japri|wa\b|whatsapp|ketik|isi format|hubungi|daftar)/i.test(p);
+    return [sapa, produk, harga, waktu, ajak];
+  }
+  function lampu(d, t) {
+    var bulanan = d.siklus === 'bulanan', thr = bulanan ? 0.15 : 0.3, thrLow = bulanan ? 0.05 : 0.15;
+    var en = num(d.energi), a = [];
+    var adaData = t.omzet > 0;
+    a.push(t.sebelumUpah < 0 ? 'Rugi ' + rupiah(-t.sebelumUpah) + ' bahkan sebelum upahmu dihitung.' : t.laba < 0 ? 'Laba ' + rupiah(t.sebelumUpah) + ' sebelum upah, tetapi minus ' + rupiah(-t.laba) + ' setelah upahmu dihitung.' : 'Laba bersih ' + rupiah(t.laba) + ' setelah upahmu dihitung.');
+    if (t.tp) a.push('Repeat order ' + persen(t.rep) + (bulanan ? ' (produk dibeli bulanan, patokan lebih rendah).' : '.'));
+    if (t.harianM[0] && t.harianM[3]) a.push('Omzet per hari Minggu 4 ' + (t.harianM[3] >= t.harianM[0] ? 'sama atau lebih tinggi' : 'lebih rendah') + ' dari Minggu 1 (' + rupiah(t.harianM[3]) + ' vs ' + rupiah(t.harianM[0]) + ').');
+    if (en) a.push('Energi akhir bulan ' + en + ' dari 5.');
+    var id;
+    if (!adaData) id = '';
+    else if (t.sebelumUpah < 0 || (t.tp && t.rep < thrLow && en && en <= 2)) id = 'merah';
+    else if (t.laba >= 0 && (!t.tp || t.rep >= thr) && (!t.harianM[0] || t.harianM[3] >= t.harianM[0]) && (!en || en >= 3)) id = 'hijau';
+    else id = 'kuning';
+    return { id: id, alasan: a };
+  }
+  function hitung(d) {
+    var t = {};
+    t.harga = num(d.harga);
+    t.om = [1, 2, 3, 4].map(function (i) { return num(d['m' + i + '_omzet']); });
+    t.bl = [1, 2, 3, 4].map(function (i) { return num(d['m' + i + '_belanja']); });
+    t.pb = [1, 2, 3, 4].map(function (i) { return num(d['m' + i + '_pembeli']); });
+    t.harianM = t.om.map(function (o, i) { return o / (i === 3 ? 9 : 7); });
+    t.omzet = t.om.reduce(function (a, b) { return a + b; }, 0);
+    t.belanja = t.bl.reduce(function (a, b) { return a + b; }, 0);
+    t.sisa = num(d.sisa_stok); t.terpakai = Math.max(0, t.belanja - t.sisa); t.ops = num(d.operasional); t.upah = num(d.upah);
+    t.sebelumUpah = t.omzet - t.terpakai - t.ops; t.laba = t.sebelumUpah - t.upah;
+    t.bk = ['bk_plastik', 'bk_stiker', 'bk_gas', 'bk_susut', 'bk_lain'].reduce(function (s, k) { return s + num(d[k]); }, 0);
+    t.labaKira = num(d.laba_kira); t.labaRiilUnit = t.labaKira - t.bk; t.bocorBulan = t.bk * num(d.unit_bulan);
+    t.bdIsi = num(d.bd_isi); t.bdHarga = num(d.bd_harga); t.bdNormal = t.harga * t.bdIsi; t.bdPot = t.bdNormal - t.bdHarga; t.bdPct = t.bdNormal ? t.bdPot / t.bdNormal : 0; t.bdLaba = (t.labaKira ? t.labaRiilUnit : 0) * t.bdIsi - t.bdPot;
+    t.tp = num(d.total_pembeli); t.ru = Math.min(num(d.pembeli_ulang), t.tp || num(d.pembeli_ulang)); t.rep = t.tp ? t.ru / t.tp : 0;
+    t.kap = num(d.kapasitas); t.klDur = num(d.kl_durasi) || 1; t.klJml = num(d.kl_jumlah) || 1; t.kuota = Math.floor(t.kap * t.klDur); t.kuotaHari = t.kuota * t.klJml; t.pesHari = num(d.pesanan_hari);
+    t.al = [num(d.al_putar), num(d.al_cadangan), num(d.al_apresiasi)]; t.alSum = t.al[0] + t.al[1] + t.al[2];
+    t.alRp = t.al.map(function (p) { return t.laba > 0 ? t.laba * p / 100 : 0; });
+    t.unit = num(d.unit_total); t.hari = num(d.hari_jual); t.rata = t.hari ? t.unit / t.hari : 0; t.kali = num(d.kali) || 1.3; t.target = t.rata * t.kali;
+    t.hariDone = (d.hari || []).length;
+    t.perbaikan = ['pb2_1', 'pb2_2', 'pb2_3'].filter(function (k) { return len(d[k]); }).length;
+    t.kesiapan = KESIAPAN.filter(function (x, i) { return d['k' + i] === 'sudah'; }).length;
+    t.lampu = lampu(d, t);
+    return t;
+  }
+
+  /* ---------- tampilan langsung ---------- */
+  function perbaruiLangsung() {
+    var d = ambilData(), t = hitung(d), st = esc(satuan(d));
+    [].forEach.call(document.querySelectorAll('.lbl-satuan'), function (s) { s.textContent = satuan(d); });
+    $('tip-peran').classList.toggle('hidden', !TIP[d.peran]); if (TIP[d.peran]) $('tip-peran').textContent = TIP[d.peran];
+    [].forEach.call(document.querySelectorAll('[data-tgl]'), function (s) { s.textContent = d.mulai ? tglPendek(tambahHari(d.mulai, +s.getAttribute('data-tgl') - 1)) : ' '; });
+
+    // Lembar 1
+    var jv = num(d.jml_varian);
+    $('fb-varian').innerHTML = jv > 3 ? note('warn', 'Kamu memulai dengan ' + jv + ' varian. Ebook menyarankan 1–3 produk yang sudah matang dulu; varian yang belum diuji paling sering bermasalah di minggu pertama.') : '';
+    var belum = KESIAPAN.filter(function (x, i) { return d['k' + i] === 'belum'; }).length;
+    $('calc-kesiapan').innerHTML = line('Kesiapan H-1', t.kesiapan + ' dari 5 sudah', 'big') + (belum ? line('Masih belum', belum + ' poin, bereskan sebelum Hari 1') : '');
+    var mk = num(d.modal_kasir);
+    $('fb-kasir').innerHTML = !mk ? '' : mk < 150000 ? note('warn', 'Modal kasir ' + rupiah(mk) + ' mungkin kurang kalau banyak yang bayar tunai dengan uang besar. Patokan ebook: sekitar Rp150.000–Rp300.000 pecahan kecil.') : mk > 300000 ? note('info', 'Modal kasir ' + rupiah(mk) + ' sudah lebih dari cukup. Pastikan pecahannya kecil (Rp2.000–Rp20.000).') : note('ok', 'Modal kasir ' + rupiah(mk) + ' sudah sesuai patokan. Simpan di dompet khusus kasir.');
+
+    // Lembar 2
+    var c = cekPesan(d), ada = len(d.pesan);
+    $('cek-pesan').innerHTML = CEK.map(function (x, i) { return '<div class="' + (ada ? (c[i] ? 'y' : 'n') : 'muted') + '"><span>' + (ada ? (c[i] ? '✓' : '○') : '·') + '</span><span>' + x + '</span></div>'; }).join('') +
+      (ada ? '<div class="small muted" style="margin-top:4px">' + c.filter(Boolean).length + ' dari 5 terdeteksi. Deteksi otomatis bisa meleset, jadi anggap ini pengingat, bukan nilai mutlak.</div>' : '<div class="small muted">Tulis pesanmu di atas untuk dicek.</div>');
+    var lk1 = t.om[0] - t.bl[0];
+    $('calc-m1').innerHTML = line('Selisih omzet − belanja Minggu 1', t.om[0] ? rupiah(lk1) : '-', lk1 < 0 ? 'neg' : '') +
+      line('Rata-rata belanja per pembeli', t.pb[0] ? rupiah(t.om[0] / t.pb[0]) : '-') +
+      line('Kenalan yang akhirnya membeli', num(d.kenalan) && t.pb[0] ? persen(Math.min(1, t.pb[0] / num(d.kenalan))) + ' (perkiraan)' : '-');
+
+    // Lembar 3
+    $('calc-bocor').innerHTML = line('Laba “kira-kira” per ' + st, t.labaKira ? rupiah(t.labaKira) : '-') + line('Biaya kecil yang terlewat', t.bk ? '−' + rupiah(t.bk) : '-') +
+      line('Laba riil per ' + st, t.labaKira ? rupiah(t.labaRiilUnit) : '-', 'big' + (t.labaRiilUnit < 0 ? ' neg' : '')) +
+      line('Kebocoran per bulan', t.bocorBulan ? rupiah(t.bocorBulan) + ' (' + angka(num(d.unit_bulan)) + ' ' + st + ')' : 'isi unit terjual sebulan') +
+      (t.labaKira && t.labaRiilUnit <= 0 ? '<div class="note bad">Setelah biaya kecil dihitung, setiap ' + st + ' tidak menyisakan laba. Menaikkan harga Rp1.000 di minggu kedua jauh lebih mudah diterima daripada Rp3.000 di bulan ketiga.</div>' : t.labaKira && t.bk / t.labaKira > 0.25 ? '<div class="note warn">Biaya kecil memakan ' + persen(t.bk / t.labaKira) + ' laba bayanganmu. Seperti semut di toples gula: kecil sendiri-sendiri, besar bersama-sama.</div>' : '');
+    var bdTxt = '';
+    if (t.bdIsi && t.bdHarga && t.harga) {
+      bdTxt = line('Harga normal ' + angka(t.bdIsi) + ' ' + st, rupiah(t.bdNormal)) + line('Potongan paket', rupiah(t.bdPot) + ' (' + persen(t.bdPct) + ')', t.bdPct > 0.1 ? 'neg' : '') + (t.labaKira ? line('Perkiraan laba riil per paket', rupiah(t.bdLaba), t.bdLaba < 0 ? 'neg' : '') : '') +
+        (t.bdPot < 0 ? note('warn', 'Harga paket lebih mahal dari harga normal. Paket hemat seharusnya memberi pembeli sedikit keuntungan.') : t.bdPct > 0.1 ? note('warn', 'Potongan di atas 10%. Ebook menyarankan idealnya ≤10% agar margin tidak terpotong berlebihan.') : note('ok', 'Potongan ' + persen(t.bdPct) + ' masih dalam batas ideal (≤10%). Tawarkan ke pembeli lama lebih dulu.'));
+    } else bdTxt = '<span class="small muted">Isi jumlah isi dan harga paket (harga jual per unit dari Lembar 1) untuk menghitung potongannya.</span>';
+    $('calc-bundling').innerHTML = bdTxt;
+    function bandingkan(a, b) { return a ? (b >= a ? '▲ ' : '▼ ') + persen(Math.abs(b - a) / a) : '-'; }
+    $('calc-m2').innerHTML = line('Omzet Minggu 1 → 2', t.om[1] ? rupiah(t.om[0]) + ' → ' + rupiah(t.om[1]) : '-') + line('Perubahan omzet', t.om[1] ? bandingkan(t.om[0], t.om[1]) : '-') + line('Pembeli Minggu 1 → 2', t.pb[1] ? angka(t.pb[0]) + ' → ' + angka(t.pb[1]) + ' (' + bandingkan(t.pb[0], t.pb[1]) + ')' : '-');
+
+    // Lembar 4
+    var rTxt = line('Repeat order', t.tp ? persen(t.rep) : '-', 'big') + line('Pembeli ulang · total', t.tp ? angka(t.ru) + ' · ' + angka(t.tp) + ' orang' : '-');
+    if (num(d.pembeli_ulang) > t.tp && t.tp) rTxt += note('warn', 'Pembeli ulang tidak mungkin lebih banyak dari total pembeli berbeda. Cek lagi hitungannya.');
+    else if (t.tp) {
+      if (d.siklus === 'bulanan') rTxt += note('info', 'Produkmu dibeli bulanan, jadi repeat order di minggu ketiga wajar masih rendah. Ukuran yang lebih adil: berapa orang yang bilang “nanti aku pesan lagi” dan menepatinya di bulan kedua.');
+      else rTxt += t.rep >= 0.3 ? note('ok', 'Di kisaran 30% atau lebih, ini sinyal awal bahwa produkmu cocok dengan pasarnya. Jaga hal yang membuat mereka kembali sebagai standar baku.') : t.rep >= 0.15 ? note('warn', 'Sudah ada yang kembali, tetapi belum kuat. Pelajari kesamaan pembeli loyal dan berikan apresiasi kecil di pesanan ketiga mereka.') : note('bad', 'Hampir belum ada yang kembali membeli. Tanyakan langsung ke pembeli lama apa yang perlu diperbaiki, sebelum mencari pembeli baru.');
+    }
+    $('calc-repeat').innerHTML = rTxt;
+    var kTxt = line('Kuota per kloter', t.kap ? angka(t.kuota) + ' ' + st : '-', 'big') + line('Kapasitas aman per hari', t.kap ? angka(t.kuotaHari) + ' ' + st + ' (' + angka(t.klJml) + ' kloter)' : '-');
+    if (t.kap && t.pesHari) kTxt += line('Kalau pesanan naik 2×', angka(t.pesHari * 2) + ' ' + st + '/hari') + (t.pesHari * 2 > t.kuotaHari ? note('warn', 'Lonjakan 2× melebihi kapasitas amanmu. Umumkan kuota per kloter dengan jelas sejak sekarang, dan tutup PO saat kuota penuh.') : note('ok', 'Kapasitasmu masih sanggup menampung lonjakan 2× tanpa mengorbankan kualitas.'));
+    $('calc-kuota').innerHTML = kTxt;
+
+    // Lembar 5
+    $('calc-laba').innerHTML = line('Total uang masuk (Minggu 1–4)', rupiah(t.omzet)) + line('Total belanja bahan &amp; kemasan', rupiah(t.belanja)) + line('Bahan terpakai (belanja − sisa stok)', '−' + rupiah(t.terpakai)) + line('Biaya operasional', '−' + rupiah(t.ops)) +
+      line('Laba sebelum upah', rupiah(t.sebelumUpah), t.sebelumUpah < 0 ? 'neg' : '') + line('Nilai upah pemilik', '−' + rupiah(t.upah)) + line('Laba bersih riil', rupiah(t.laba), 'big' + (t.laba < 0 ? ' neg' : '')) +
+      (t.omzet && t.laba < 0 ? note('warn', 'Rugi atau impas di bulan pertama bukan akhir cerita: bulan pertama adalah bulan termahal. Yang berbahaya adalah tidak tahu kenapa rugi. Lembar 6 membantumu menelusurinya.') : '');
+    var aTxt = line('Jumlah persentase', t.alSum ? angka(t.alSum) + '%' : '-', t.alSum && t.alSum !== 100 ? 'neg' : '');
+    if (t.laba > 0) aTxt += line('Diputar lagi (stok &amp; alat)', rupiah(t.alRp[0])) + line('Dana cadangan darurat usaha', rupiah(t.alRp[1])) + line('Apresiasi pribadi', rupiah(t.alRp[2]));
+    if (t.alSum && t.alSum !== 100) aTxt += note('warn', 'Jumlahnya ' + angka(t.alSum) + '%, belum 100%. Sesuaikan agar seluruh laba terbagi.');
+    else if (t.laba > 0 && t.al[1] === 0) aTxt += note('warn', 'Belum ada dana cadangan. Seperti petani yang menyimpan gabah di lumbung, sisihkan sebagian untuk berjaga-jaga.');
+    else if (t.laba <= 0 && t.omzet) aTxt += note('info', 'Belum ada laba bersih untuk dibagi. Persentase ini tetap berguna sebagai aturan main saat laba pertama datang.');
+    else if (t.laba > 0) aTxt += note('ok', 'Pindahkan dana cadangan ke rekening atau kantong terpisah hari ini juga.');
+    $('calc-alokasi').innerHTML = aTxt;
+    $('lbl-kali').textContent = (Math.round(t.kali * 100) / 100).toLocaleString('id-ID') + '×';
+    var tTxt = line('Rata-rata terjual per hari jualan', t.rata ? angka(t.rata, 1) + ' ' + st : '-') + line('Rentang realistis (1,2–1,5×)', t.rata ? angka(t.rata * 1.2, 1) + '–' + angka(t.rata * 1.5, 1) + ' ' + st + '/hari' : '-') + line('Target pilihanmu', t.rata ? angka(t.target, 1) + ' ' + st + '/hari' : '-', 'big') + (num(d.target_repeat) ? line('Target repeat order', angka(num(d.target_repeat)) + '% (sekarang ' + (t.tp ? persen(t.rep) : '-') + ')') : '');
+    if (t.rata && t.kali > 1.5) tTxt += note('warn', 'Target di atas 1,5× rata-rata bulan pertama berisiko jadi angka khayalan. Bulan kedua yang rapi lebih berharga daripada yang ramai tetapi berantakan.');
+    if (t.rata && t.kuotaHari && t.target > t.kuotaHari) tTxt += note('warn', 'Target ' + angka(t.target, 1) + '/hari melebihi kapasitas aman per hari dari Lembar 4 (' + angka(t.kuotaHari) + '). Tambah kloter atau turunkan target.');
+    $('calc-target').innerHTML = tTxt;
+
+    // Lembar 6
+    $('rapor-tabel').innerHTML = tabelRapor(d, t, false);
+    var mx = Math.max.apply(null, t.harianM.concat([1]));
+    $('chart-omzet').innerHTML = t.harianM.map(function (v, i) { return '<div class="cr"><span>Minggu ' + (i + 1) + '</span><div class="cb"><div style="width:' + Math.round(v / mx * 100) + '%;background:' + AKSEN[i + 1][0] + '"></div></div><span class="cv">' + (t.om[i] ? rupiah(v) : '-') + '</span></div>'; }).join('');
+    $('lampu-auto').innerHTML = kartuLampu(t.lampu);
+    var lp = d.lampu_pilih;
+    $('fb-lampu').innerHTML = !lp || !t.lampu.id ? '' : lp === t.lampu.id ? note('ok', 'Pilihanmu sama dengan bacaan angka. Rapor yang jujur lebih berharga daripada rapor yang bagus.') : note('info', 'Angkamu terbaca <b>' + LAMPU[t.lampu.id].nama.toLowerCase() + '</b>, sedangkan kamu memilih <b>' + LAMPU[lp].nama.toLowerCase() + '</b>. Tidak apa-apa, patokan ini bukan aturan baku. Tulis alasanmu di bawah supaya laporanmu tetap jujur.');
+
+    tandaiTerisi(); infoWajib();
+  }
+  function kartuLampu(l) {
+    if (!l.id) return '<div class="note info">Lampu rapor muncul setelah omzet Minggu 1–4 dan angka laba di Lembar 5 terisi.</div>';
+    var L = LAMPU[l.id];
+    return '<div class="lamp ' + l.id + '"><span class="dot" aria-hidden="true"></span><div><b style="font-size:17px">' + L.nama + ' · ' + L.judul + '</b><div style="font-size:14px;margin-top:2px">Langkahmu: ' + esc(L.langkah) + '</div><ul>' + l.alasan.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div>';
+  }
+  function barisRapor(d, t) {
+    var st = satuan(d), tren = t.harianM[0] && t.harianM[3] ? (t.harianM[3] > t.harianM[0] * 1.05 ? 'Menanjak' : t.harianM[3] < t.harianM[0] * 0.95 ? 'Turun' : 'Stabil') + ': ' + rupiah(t.harianM[0]) + '/hari di Minggu 1 → ' + rupiah(t.harianM[3]) + '/hari di Minggu 4.' : '';
+    var rep = t.tp ? angka(t.ru) + ' orang (' + persen(t.rep) + ' dari ' + angka(t.tp) + ')' : '';
+    var pb = ['pb2_1', 'pb2_2', 'pb2_3'].map(function (k) { return d[k]; }).filter(function (x) { return len(x); });
+    return [
+      ['Total omzet masuk', t.omzet ? rupiah(t.omzet) : '', tren],
+      ['Total bahan &amp; operasional terpakai', t.omzet ? rupiah(t.terpakai + t.ops) : '', t.sisa ? 'Sisa stok ' + rupiah(t.sisa) + ' dibawa sebagai stok awal bulan kedua.' : 'Bahan dihitung dari yang terpakai, bukan total belanja.'],
+      ['Laba / rugi bersih riil', t.omzet ? rupiah(t.laba) : '', t.omzet ? (t.laba >= 0 ? 'Upah ' + rupiah(t.upah) + ' sudah dihitung sebagai biaya.' + (t.laba > 0 && t.alSum === 100 ? ' Dibagi ' + t.al.join('/') + '.' : '') : t.sebelumUpah >= 0 ? 'Positif sebelum upah, habis setelah upah. Cek HPP dan harga.' : 'Rugi sebelum upah. Telusuri: volume, HPP, atau harga jual.') : ''],
+      ['1–2 produk paling laris', esc(d.laris), len(d.lambat) ? 'Paling lambat: ' + esc(d.lambat) + (len(d.pangkas) ? '. Dipangkas: ' + esc(d.pangkas) + '.' : '.') : (len(d.pangkas) ? 'Dipangkas: ' + esc(d.pangkas) + '.' : '')],
+      ['Jumlah pelanggan repeat order', rep, len(d.kesamaan) ? 'Kesamaan mereka: ' + esc(d.kesamaan) + '.' : ''],
+      ['Kendala operasional terbesar', esc(d.kendala), pb.length ? 'Perbaikan: ' + pb.map(esc).join('; ') + '.' : ''],
+      ['Target utama bulan ke-2', esc(d.target_utama), t.rata ? angka(t.rata, 1) + ' → ' + angka(t.target, 1) + ' ' + esc(st) + '/hari' + (d.mulai ? ', mulai ' + tglID(tambahHari(d.mulai, 30)) + '.' : '.') : '']
+    ];
+  }
+  function tabelRapor(d, t) {
+    return '<table class="rapor"><thead><tr><th>Indikator utama</th><th>Catatan hasil 30 hari</th><th>Evaluasi &amp; langkah bulan ke-2</th></tr></thead><tbody>' + barisRapor(d, t).map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + (r[1] || '<span class="muted">-</span>') + '</td><td>' + (r[2] || '<span class="muted">-</span>') + '</td></tr>'; }).join('') + '</tbody></table>';
+  }
+
+  /* ---------- wajib & navigasi ---------- */
+  function wajibKosong(n) {
+    var st = steps[n - 1], k = [];
+    [].forEach.call(st.querySelectorAll('[data-w]'), function (el) {
+      var g = el.getAttribute('data-g');
+      if (g) { if (!st.querySelector('input[name="' + g + '"]:checked')) k.push(el.getAttribute('data-l')); }
+      else if (!el.value.trim()) k.push(el.getAttribute('data-l'));
+    });
+    if (n === 1) { var kosongK = KESIAPAN.filter(function (x, i) { return !st.querySelector('input[name="k' + i + '"]:checked'); }).length; if (kosongK) k.push('Checklist H-1 (' + kosongK + ' poin belum dijawab)'); }
+    return k;
+  }
+  function lengkap(n) { return wajibKosong(n).length === 0; }
+  function infoWajib() {
+    var k = wajibKosong(langkah), el = $('wajib-info');
+    el.classList.toggle('ok', !k.length);
+    el.innerHTML = k.length ? '<b>Kolom wajib (*) yang belum diisi di lembar ini:</b> ' + k.map(esc).join(', ') + '.' : '✓ Kolom wajib di lembar ini sudah lengkap.';
+  }
+  function tandaiTerisi() {
+    var c = 0;
+    [].forEach.call($('step-labels').querySelectorAll('button'), function (b, i) { var t = lengkap(i + 1); if (t) c++; b.classList.toggle('done', t && i + 1 !== langkah); });
+    $('lbl-isi').textContent = c + ' dari ' + TOTAL + ' lembar sudah lengkap';
+    $('lbl-hari').textContent = form.querySelectorAll('input[name="hari"]:checked').length + ' dari 30 kartu hari dijalankan';
+  }
+  function bukaLangkah(n, tanpaScroll) {
+    langkah = Math.max(1, Math.min(TOTAL, n));
+    steps.forEach(function (s, i) { s.classList.toggle('hidden', i + 1 !== langkah); });
+    var ak = AKSEN[langkah - 1];
+    document.documentElement.style.setProperty('--ac', ak[0]); document.documentElement.style.setProperty('--ink', ak[1]);
+    [].forEach.call($('step-labels').querySelectorAll('button'), function (b, i) { b.classList.toggle('on', i + 1 === langkah); b.setAttribute('aria-selected', i + 1 === langkah); });
+    $('progress-bar').style.width = (langkah / TOTAL * 100) + '%';
+    $('lbl-langkah').textContent = 'Lembar ' + langkah + ' dari ' + TOTAL;
+    $('lbl-judul').innerHTML = steps[langkah - 1].getAttribute('data-judul');
+    $('btn-kembali').style.visibility = langkah === 1 ? 'hidden' : 'visible';
+    $('btn-lanjut').classList.toggle('hidden', langkah === TOTAL);
+    $('btn-hasil').classList.toggle('hidden', langkah !== TOTAL);
+    $('hasil').classList.add('hidden'); $('lembar').classList.remove('hidden'); $('pembuka').classList.remove('hidden');
+    try { history.replaceState(null, '', '#' + steps[langkah - 1].getAttribute('data-id')); } catch (e) {}
+    perbaruiLangsung(); simpan();
+    if (!tanpaScroll) $('lembar').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function idKeLangkah(h) { h = (h || '').replace('#', ''); for (var i = 0; i < steps.length; i++) if (steps[i].getAttribute('data-id') === h) return i + 1; return 0; }
+  $('btn-lanjut').addEventListener('click', function () { $('form-error').textContent = ''; bukaLangkah(langkah + 1); });
+  $('btn-kembali').addEventListener('click', function () { $('form-error').textContent = ''; bukaLangkah(langkah - 1); });
+  $('btn-hasil').addEventListener('click', function () { tampilHasil(); });
+  form.addEventListener('input', function () { perbaruiLangsung(); simpan(); });
+  form.addEventListener('change', function (e) {
+    if (e.target.id === 'jenis' && !$('satuan').value.trim() && SATUAN[e.target.value]) $('satuan').value = SATUAN[e.target.value];
+    perbaruiLangsung(); simpan();
+  });
+  window.addEventListener('hashchange', function () { var n = idKeLangkah(location.hash); if (n) bukaLangkah(n); else if (location.hash === '#hasil') tampilHasil(); });
+
+  $('btn-contoh-pesan').addEventListener('click', function () {
+    var d = ambilData();
+    var pesan = 'Halo Kak [Nama], mulai hari ini saya buka PO ' + (d.produk || '[produk]') + (num(d.harga) ? ', ' + rupiah(num(d.harga)) + ' per ' + satuan(d) : ', [harga]') + (d.jam_layanan ? '. Jadwal: ' + d.jam_layanan : ', siap [jam]') + '. Kalau berminat, kabari saja ya.';
+    if (len($('pesan').value) && !window.confirm('Ganti pesan yang sudah kamu tulis dengan contoh?')) return;
+    $('pesan').value = pesan; perbaruiLangsung(); simpan();
+  });
+  $('btn-contoh-bocor').addEventListener('click', function () {
+    var v = { laba_kira: 8000, bk_plastik: 500, bk_stiker: 300, bk_gas: 700, bk_susut: 1000, bk_lain: 0, unit_bulan: 200 };
+    Object.keys(v).forEach(function (k) { $(k).value = v[k]; }); perbaruiLangsung(); simpan();
+  });
+  $('btn-alokasi').addEventListener('click', function () { $('al_putar').value = 60; $('al_cadangan').value = 25; $('al_apresiasi').value = 15; perbaruiLangsung(); simpan(); });
+  $('btn-hitung-upah').addEventListener('click', function () {
+    var d = ambilData(), j = num(d.jam_kerja), r = num(d.tarif_jam), h = num(d.hari_jual) || 30;
+    if (!j || !r) { $('form-error').textContent = 'Isi jam kerja per hari dan tarif per jam dulu.'; return; }
+    $('form-error').textContent = ''; $('upah').value = Math.round(j * r * h); perbaruiLangsung(); simpan();
+  });
+
+  /* ---------- penilaian ---------- */
+  function nilai(d) {
+    var t = hitung(d), A = [];
+    function area(id, judul, skor, maks, pesan) { A.push({ id: id, judul: judul, skor: Math.max(0, Math.min(maks, Math.round(skor))), maks: maks, pesan: pesan }); }
+    // 1
+    var s1 = t.kesiapan * 2 + (len(d.contekan) >= 30 ? 2 : len(d.contekan) ? 1 : 0) + (len(d.batasan) ? 1 : 0) + ((num(d.modal_kasir) >= 150000 || (d.kasir_pisah || []).length) ? 1 : 0) + (num(d.jml_varian) && num(d.jml_varian) <= 3 ? 1 : 0);
+    area('h-1', 'Lembar 1 · Kesiapan H-1', s1, 15, t.kesiapan === 5 ? 'Kelima kesiapan H-1 sudah tuntas dan lembar contekan produkmu tertulis. Gladi resikmu rapi.' : (5 - t.kesiapan) + ' dari 5 kesiapan H-1 masih “belum”. Bereskan dulu sebelum menambah pembeli baru; pembeli tidak peduli kamu masih bingung takaran.');
+    // 2
+    var cp = cekPesan(d).filter(Boolean).length;
+    var s2 = cp * 1.6 + (t.om[0] && t.bl[0] && t.pb[0] ? 3 : 0) + (len(d.perbaikan1) && len(d.perbaikan2) ? 2 : 0) + (len(d.tanya_sering) ? 1 : 0) + (len(d.jam_ramai) ? 1 : 0);
+    area('minggu-1', 'Lembar 2 · Minggu 1, first impression', s2, 15, cp >= 4 ? 'Pesan penawaranmu sudah personal (' + cp + '/5 poin). Pertahankan gaya ini untuk komunitas baru di Minggu 2.' : 'Pesan penawaranmu baru memuat ' + cp + ' dari 5 poin. Pesan yang menyebut nama, produk, harga, dan waktu siap tidak terasa seperti spam.');
+    // 3
+    var s3 = (len(d.standar) >= 30 ? 4 : len(d.standar) ? 2 : 0) + (t.bk > 0 ? 4 : 0) + (t.labaKira && t.labaRiilUnit > 0 ? 4 : 0) + (t.bdIsi && t.bdHarga ? (t.bdPct >= 0 && t.bdPct <= 0.1 ? 3 : 1) : 0) + (len(d.laris) ? 2 : 0) + (len(d.lambat) ? 1 : 0) + (d.energi2 ? 2 : 0);
+    area('minggu-2', 'Lembar 3 · Minggu 2, konsistensi & laba riil', s3, 20, !t.bk ? 'Biaya kecil per unit belum dihitung. Plastik, stiker, gas, dan bahan susut sering memangkas laba bayangan sampai sepertiganya.' : t.labaRiilUnit <= 0 ? 'Laba riil per unit sudah habis dimakan biaya kecil. Tinjau harga sekarang, selagi kenaikan kecil masih mudah diterima.' : 'Laba riil per unit ' + rupiah(t.labaRiilUnit) + ' (dari bayangan ' + rupiah(t.labaKira) + '). Angka jujur ini jadi pegangan keputusan harga.');
+    // 4
+    var bul = d.siklus === 'bulanan';
+    var s4 = (bul ? (t.tp ? (t.rep >= 0.15 ? 6 : t.rep > 0 ? 5 : 3) : 0) : (t.tp ? (t.rep >= 0.3 ? 7 : t.rep >= 0.15 ? 4 : t.rep > 0 ? 2 : 0) : 0)) + (len(d.kesamaan) ? 3 : 0) + (t.kap ? 3 : 0) + (len(d.ragu) ? 1 : 0) + (d.pemasok === 'ya' ? 1 : 0);
+    area('minggu-3', 'Lembar 4 · Minggu 3, repeat order', s4, 15, !t.tp ? 'Repeat order belum dihitung.' : (bul ? 'Repeat order ' + persen(t.rep) + '. Untuk produk bulanan, ukur ulang di bulan kedua.' : t.rep >= 0.3 ? 'Repeat order ' + persen(t.rep) + ': sinyal awal kecocokan dengan pasar. Catat apa yang membuat mereka kembali.' : 'Repeat order ' + persen(t.rep) + ', di bawah patokan 30%. Fokus ke pembeli lama: tanya, perbaiki, dan beri apresiasi kecil.'));
+    // 5
+    var s5 = (t.omzet ? (t.laba >= 0 ? 6 : t.sebelumUpah >= 0 ? 3 : 0) : 0) + (t.alSum === 100 ? (t.laba > 0 ? (t.al[1] > 0 ? 4 : 2) : 3) : 0) + (len(d.pangkas) ? 3 : 0) + (t.perbaikan >= 1 && t.perbaikan <= 3 ? 3 : 0) + (t.rata ? (t.kali >= 1.2 && t.kali <= 1.5 ? 4 : 2) : 0);
+    area('minggu-4', 'Lembar 5 · Minggu 4, laba bersih riil & rencana', s5, 20, !t.omzet ? 'Laba bersih riil belum bisa dihitung.' : t.laba >= 0 ? 'Laba bersih riil ' + rupiah(t.laba) + ' setelah upahmu dihitung. Sehat, nyata, dan bisa dibagi dengan disiplin.' : t.sebelumUpah >= 0 ? 'Usaha positif sebelum upah (' + rupiah(t.sebelumUpah) + ') tetapi belum cukup membayar tenagamu. Cek HPP dan harga dulu sebelum menambah volume.' : 'Usaha rugi ' + rupiah(-t.sebelumUpah) + ' bahkan sebelum upah. Telusuri volume pembeli, HPP, dan harga jual.');
+    // 6
+    var s6 = (d.lampu_pilih ? (d.lampu_pilih === t.lampu.id ? 5 : len(d.alasan_lampu) ? 4 : 2) : 0) + (len(d.kendala) ? 3 : 0) + (len(d.target_utama) ? 3 : 0) + (num(d.energi) >= 3 ? 2 : num(d.energi) ? 1 : 0) + ((d.komitmen || []).length ? 2 : 0);
+    area('rapor', 'Lembar 6 · Rapor 30 hari', s6, 15, num(d.energi) && num(d.energi) <= 2 ? 'Energimu di akhir bulan ' + num(d.energi) + '/5. Rapikan jadwal prep, belanja, dan pencatatan sebelum menambah target.' : 'Rapor terbaca dengan jujur: satu kendala terbesar dan satu target utama sudah ditetapkan.');
+
+    var total = A.reduce(function (s, a) { return s + a.skor; }, 0);
+    var lv = total >= 80 ? ['Catatan rapi', '#DCFCE7', '#166534', 'Kebiasaan 30 harimu rapi dan terukur: kesiapan, pencatatan, dan rencana bulan kedua sudah lengkap.']
+      : total >= 60 ? ['Cukup rapi', '#D9E3FF', '#0032C4', 'Sebagian besar kebiasaan penting sudah jalan. Rapikan lembar yang skornya paling rendah sebelum mengejar target lebih besar.']
+      : total >= 40 ? ['Perlu dirapikan', '#FEF9C3', '#854D0E', 'Beberapa kebiasaan dasar belum kokoh. Pilih satu perbaikan paling berdampak, jalankan dua minggu, lalu ukur lagi.']
+      : ['Belum tercatat', '#FFE4E6', '#9F1239', 'Banyak catatan yang belum lengkap. Itu bukan vonis: kembali ke dasar di Bab 1 dan catat dengan jujur.'];
+    var JUDUL = { hijau: 'Bulan pertamamu sehat. Saatnya tumbuh pelan-pelan.', kuning: 'Usahamu jalan, satu hal perlu dibenahi dulu.', merah: 'Bulan pertama yang mahal, dan sekarang kamu tahu kenapa.' };
+    lv.splice(3, 0, JUDUL[t.lampu.id] || 'Rapor 30 harimu sudah terbaca.');
+    var LANGKAH = {
+      'h-1': 'Tuntaskan kesiapan H-1 yang masih “belum” dan lengkapi lembar contekan produk (Lembar 1).',
+      'minggu-1': 'Tulis ulang pesan penawaran agar memuat nama, produk, harga, waktu siap, dan cara memesan (Lembar 2).',
+      'minggu-2': 'Hitung semua biaya kecil per unit dan tulis standar baku yang bisa diikuti orang lain (Lembar 3).',
+      'minggu-3': 'Tandai pembeli yang sudah beli ≥2 kali, cari kesamaannya, dan umumkan kuota per kloter (Lembar 4).',
+      'minggu-4': 'Hitung laba bersih riil lengkap dengan upahmu, lalu tetapkan aturan bagi laba yang jumlahnya 100% (Lembar 5).',
+      'rapor': 'Pilih satu kendala terbesar dan satu target utama bulan kedua, lalu jaga jam kerjamu (Lembar 6).'
+    };
+    var langkahList = [];
+    if (t.lampu.id === 'merah') langkahList.push('Jangan menambah modal dulu. Kembali ke Bab 1: pastikan produk benar-benar “selesai” dan harganya menutup HPP riil' + (t.labaKira ? ' (laba riil per unit sekarang ' + rupiah(t.labaRiilUnit) + ').' : '.'));
+    else if (t.lampu.id === 'kuning') langkahList.push('Perbaiki satu hal dulu: cek HPP dan harga, lalu perluas ke satu komunitas baru yang masih terjangkau pengiriman.');
+    else if (t.lampu.id === 'hijau') langkahList.push('Pertahankan standar baku dan naikkan kapasitas pelan-pelan ke target ' + (t.rata ? angka(t.target, 1) + ' ' + satuan(d) + '/hari' : 'bulan kedua') + '.');
+    A.slice().sort(function (a, b) { return a.skor / a.maks - b.skor / b.maks; }).forEach(function (a) { if (langkahList.length < 3 && a.skor / a.maks < 0.85) langkahList.push(LANGKAH[a.id]); });
+    var cadangan = ['Mulai Hari 1 bulan kedua dengan menjalankan perbaikan pertamamu: ' + (d.pb2_1 || 'perbaikan sistem paling berdampak') + '.', 'Buka lagi Laporan 30 Hari ini di akhir bulan kedua dan bandingkan angkanya.'];
+    while (langkahList.length < 3) langkahList.push(cadangan.shift());
+    return { t: t, areas: A, total: total, level: 'Skor kebiasaan: ' + lv[0], warna: [lv[1], lv[2]], judul: lv[3], ringkas: lv[4], langkah: langkahList };
+  }
+  function kelas(r) { return r >= .75 ? 'ok' : r >= .45 ? 'mid' : 'low'; }
+  function labelTag(r) { return r >= .75 ? 'Kuat' : r >= .45 ? 'Cukup' : 'Perlu dilengkapi'; }
+  function warnaBar(r) { return r >= .75 ? '#013FF4' : r >= .45 ? '#CA8A04' : '#E11D48'; }
+
+  /* ---------- hasil ---------- */
+  function lembarKosong() { var k = []; for (var i = 1; i <= TOTAL; i++) if (!lengkap(i)) k.push(i); return k; }
+  function tampilHasil() {
+    var kosong = lembarKosong();
+    if (kosong.length) {
+      var nm = kosong.map(function (n) { return steps[n - 1].getAttribute('data-tab'); });
+      bukaLangkah(kosong[0]);
+      $('form-error').textContent = 'Kesimpulan terbuka setelah kolom wajib (*) di semua lembar terisi. Belum lengkap: ' + nm.join(', ') + '.';
+      return;
+    }
+    $('form-error').textContent = '';
+    var d = ambilData(), h = nilai(d), t = h.t; dataTerakhir = d; hasilTerakhir = h; simpanLS(KUNCI, d);
+    $('lembar').classList.add('hidden'); $('pembuka').classList.add('hidden'); $('hasil').classList.remove('hidden');
+    try { history.replaceState(null, '', '#hasil'); } catch (e) {}
+    $('ring-val').style.strokeDashoffset = 314.16 * (1 - h.total / 100);
+    $('ring-val').style.stroke = warnaBar(h.total / 100);
+    $('ring-text').textContent = h.total;
+    $('level-badge').textContent = h.level; $('level-badge').style.background = h.warna[0]; $('level-badge').style.color = h.warna[1];
+    $('hasil-judul').textContent = h.judul; $('hasil-ringkas').textContent = h.ringkas;
+    $('hasil-lampu').innerHTML = kartuLampu(t.lampu);
+    $('kesimpulan').innerHTML = kesimpulan(d, h).map(function (k) { return '<p>' + k + '</p>'; }).join('');
+    $('angka-kunci').innerHTML = angkaKunci(d, h).map(function (a) { return line(esc(a[0]), esc(a[1])); }).join('');
+    $('umpan-balik').innerHTML = h.areas.map(function (a) {
+      var r = a.skor / a.maks;
+      return '<div class="fb-item"><div class="fb-head"><h3>' + a.judul + '</h3><span class="tag ' + kelas(r) + '">' + labelTag(r) + ' · ' + a.skor + '/' + a.maks + '</span></div>' +
+        '<div class="bar"><div style="width:' + Math.round(r * 100) + '%;background:' + warnaBar(r) + '"></div></div><p class="muted small">' + esc(a.pesan) + '</p>' +
+        (r < .75 ? '<a href="#' + a.id + '" class="small" style="font-weight:700">Lengkapi lembar ini →</a>' : '') + '</div>';
+    }).join('');
+    $('langkah').innerHTML = h.langkah.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('');
+    var u = alasanUpgrade(d, t);
+    $('upsell-judul').textContent = u[0]; $('upsell-teks').textContent = u[1];
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function alasanUpgrade(d, t) {
+    var en = num(d.energi), ext = en && en <= 2 ? ' Energimu tercatat ' + en + '/5, jadi pekerjaan yang bisa dibantu Asisten AI akan terasa sekali.' : '';
+    if (t.lampu.id === 'merah') return ['Lampu merah lebih ringan ditelusuri berdua.', 'Bulan pertama yang rugi bukan akhir cerita, asal kamu tahu penyebabnya. Paket Lengkap menambahkan pendampingan WhatsApp 1 bulan untuk membedah angkamu bersama, dan Asisten AI di Telegram untuk menghitung ulang HPP serta harga kapan pun.' + ext];
+    if (t.lampu.id === 'kuning') return ['Satu perbaikan yang tepat bisa mengubah warna lampumu.', 'Pendampingan WhatsApp 1 bulan membantumu memilih perbaikan yang paling berdampak, Asisten AI membantu menghitung ulang harga dan menyusun pesan untuk komunitas baru, dan 10 template Canva siap dipakai saat kamu memperluas jangkauan.' + ext];
+    return ['Lampumu hijau. Saatnya tumbuh tanpa kelelahan.', 'Bulan kedua butuh kapasitas lebih tanpa mengorbankan standar. Asisten AI di Telegram membantu menyusun balasan chat, promosi, dan hitungan; 10 template Canva untuk mengunggah bukti sosial; dan pendampingan WhatsApp 1 bulan menjaga targetmu tetap realistis.' + ext];
+  }
+  function kesimpulan(d, h) {
+    var t = h.t, st = esc(satuan(d)), nm = d.nama ? '<b>' + esc(d.nama) + '</b>, ' : '', out = [];
+    out.push(nm + 'kamu menjalankan <b>' + esc(d.produk || 'usahamu') + '</b>' + (PERAN[d.peran] ? ' sebagai ' + PERAN[d.peran] : '') + (d.mulai ? ', mulai ' + tglID(d.mulai) : '') + '. Dalam 30 hari, uang masuk <b>' + rupiah(t.omzet) + '</b>; setelah bahan terpakai ' + rupiah(t.terpakai) + ', operasional ' + rupiah(t.ops) + ', dan upahmu sendiri ' + rupiah(t.upah) + ', ' + (t.laba >= 0 ? 'laba bersih riilnya <b>' + rupiah(t.laba) + '</b>.' : 'hasilnya <b>rugi ' + rupiah(-t.laba) + '</b>' + (t.sebelumUpah >= 0 ? ', walau sebelum upah masih positif ' + rupiah(t.sebelumUpah) + '.' : '.')));
+    if (t.harianM[0] && t.harianM[3]) out.push('Omzet per hari bergerak dari ' + rupiah(t.harianM[0]) + ' di Minggu 1 ke ' + rupiah(t.harianM[3]) + ' di Minggu 4 (' + (t.harianM[3] >= t.harianM[0] ? 'naik ' : 'turun ') + persen(Math.abs(t.harianM[3] - t.harianM[0]) / t.harianM[0]) + ').' + (t.harianM[3] < t.harianM[0] ? ' Pola turun setelah lingkaran kenalan awal habis itu wajar; jawabannya memperluas ke satu komunitas baru, bukan membanting harga.' : ''));
+    if (t.tp) out.push('Dari ' + angka(t.tp) + ' pembeli berbeda, <b>' + angka(t.ru) + ' orang kembali membeli (' + persen(t.rep) + ')</b>' + (len(d.kesamaan) ? ', kebanyakan ' + esc(d.kesamaan) : '') + '.' + (len(d.laris) ? ' Mesin penggerakmu: ' + esc(d.laris) + '.' : ''));
+    if (t.labaKira) out.push('Laba “kira-kira” ' + rupiah(t.labaKira) + ' per ' + st + ' ternyata <b>' + rupiah(t.labaRiilUnit) + '</b> setelah biaya kecil dihitung' + (t.bocorBulan ? ', kebocoran sekitar ' + rupiah(t.bocorBulan) + ' sebulan' : '') + '.');
+    if (t.laba > 0 && t.alSum === 100) out.push('Laba dibagi: ' + rupiah(t.alRp[0]) + ' diputar lagi, ' + rupiah(t.alRp[1]) + ' dana cadangan, dan ' + rupiah(t.alRp[2]) + ' apresiasi pribadi.');
+    if (t.rata) out.push('Rata-rata kamu menjual ' + angka(t.rata, 1) + ' ' + st + ' per hari jualan. Target bulan kedua <b>' + angka(t.target, 1) + ' ' + st + '/hari</b> (' + (Math.round(t.kali * 100) / 100).toLocaleString('id-ID') + '×)' + (len(d.target_utama) ? ', dengan target utama: ' + esc(d.target_utama) : '') + '.');
+    if (t.lampu.id) out.push('Lampu rapor menurut angkamu <b>' + LAMPU[t.lampu.id].nama.toLowerCase() + '</b>' + (d.lampu_pilih && d.lampu_pilih !== t.lampu.id ? ' (kamu menilai ' + LAMPU[d.lampu_pilih].nama.toLowerCase() + ': ' + esc(d.alasan_lampu) + ')' : '') + '. Skor kebiasaan 30 harimu <b>' + h.total + '/100</b>, mengukur kelengkapan dan kedisiplinan catatanmu, bukan besar kecilnya omzet.');
+    return out;
+  }
+  function angkaKunci(d, h) {
+    var t = h.t, st = satuan(d);
+    return [
+      ['Produk', d.produk || '-'],
+      ['Periode', d.mulai ? tglID(d.mulai) + ' – ' + tglID(tambahHari(d.mulai, 29)) : '-'],
+      ['Kartu hari dijalankan', t.hariDone + ' dari 30'],
+      ['Total omzet masuk', rupiah(t.omzet)],
+      ['Bahan terpakai · operasional', rupiah(t.terpakai) + ' · ' + rupiah(t.ops)],
+      ['Laba sebelum upah', rupiah(t.sebelumUpah)],
+      ['Laba bersih riil (setelah upah ' + rupiah(t.upah) + ')', rupiah(t.laba)],
+      ['Laba riil per ' + st, t.labaKira ? rupiah(t.labaRiilUnit) + ' (bayangan ' + rupiah(t.labaKira) + ')' : '-'],
+      ['Repeat order', t.tp ? persen(t.rep) + ' (' + angka(t.ru) + ' dari ' + angka(t.tp) + ' orang)' : '-'],
+      ['Kuota per kloter', t.kap ? angka(t.kuota) + ' ' + st + ' × ' + angka(t.klJml) + ' kloter' : '-'],
+      ['Alokasi laba', t.alSum ? t.al.join(' / ') + '%' : '-'],
+      ['Target bulan kedua', t.rata ? angka(t.rata, 1) + ' → ' + angka(t.target, 1) + ' ' + st + '/hari' : '-'],
+      ['Lampu rapor', t.lampu.id ? LAMPU[t.lampu.id].nama : '-'],
+      ['Bulan kedua dimulai', d.mulai ? tglID(tambahHari(d.mulai, 30)) : '-']
+    ];
+  }
+  $('umpan-balik').addEventListener('click', function (e) { var a = e.target.closest('a'); if (!a) return; e.preventDefault(); bukaLangkah(idKeLangkah(a.getAttribute('href'))); });
+  $('btn-edit').addEventListener('click', function () { bukaLangkah(1); });
+  $('btn-reset').addEventListener('click', function () {
+    if (!window.confirm('Hapus semua jawaban di perangkat ini dan mulai dari awal?')) return;
+    hapusLS(KUNCI); form.reset(); bukaLangkah(1);
+  });
+
+  /* ---------- laporan PDF ---------- */
+  function laporanHTML(d, h) {
+    var t = h.t, tgl = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+    var S = 'font-family:Helvetica,Arial,sans-serif;color:#0A1B52;font-size:10.5pt;line-height:1.5;';
+    var th = 'text-align:left;padding:5px 7px;background:#0032C4;color:#FFFFFF;font-size:9pt;';
+    var td = 'padding:4px 7px;border-bottom:1px solid #E7E5DF;vertical-align:top;font-size:9.5pt;';
+    var H2 = 'font-size:13pt;font-weight:bold;margin:16px 0 6px;color:#0032C4;border-bottom:1.5px solid #D9E3FF;padding-bottom:3px;';
+    var WL = { hijau: ['#F0FDF4', '#16A34A', '#14532D'], kuning: ['#FEFCE8', '#EAB308', '#713F12'], merah: ['#FFF1F2', '#E11D48', '#881337'] };
+    function v(x) { return x ? esc(x) : '<span style="color:#A8A29E">-</span>'; }
+    function tabel(rows) { return '<table style="width:100%;border-collapse:collapse">' + rows.map(function (r) { return '<tr data-pb="1"><td style="' + td + 'width:40%;color:#57534E">' + r[0] + '</td><td style="' + td + '">' + r[1] + '</td></tr>'; }).join('') + '</table>'; }
+    function tabelH(head, rows) { return '<table style="width:100%;border-collapse:collapse"><tr>' + head.map(function (x) { return '<th style="' + th + '">' + x + '</th>'; }).join('') + '</tr>' + rows.map(function (r) { return '<tr data-pb="1">' + r.map(function (c, i) { return '<td style="' + td + (i === 0 ? 'font-weight:bold;' : '') + '">' + (c || '-') + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>'; }
+    function blok(judul, isi) { return '<div data-pb="1" style="page-break-inside:avoid"><div style="' + H2 + '">' + judul + '</div>' + isi + '</div>'; }
+    var st = esc(satuan(d));
+
+    var o = '<div style="' + S + 'padding:4px;width:690px;background:#FFFFFF">';
+    o += '<div style="background:#0A1B52;color:#FFFFFF;border-radius:10px;padding:16px 18px;margin-bottom:12px"><div style="font-size:9pt;color:#FFD23F;font-weight:bold;letter-spacing:1px">LAPORAN 30 HARI · BENERANBISNIS.ID</div><div style="font-size:19pt;font-weight:bold;margin-top:4px">' + v(d.produk || 'Usahaku') + '</div><div style="font-size:10pt;color:#D9E3FF">30 Hari Jualan Pertama · ' + (d.nama ? 'Milik ' + esc(d.nama) + ' · ' : '') + (d.mulai ? tglID(d.mulai) + ' – ' + tglID(tambahHari(d.mulai, 29)) + ' · ' : '') + 'dibuat ' + tgl + '</div></div>';
+    o += '<table style="width:100%;border-collapse:collapse"><tr><td style="width:110px;vertical-align:middle"><div style="width:92px;height:92px;border-radius:50%;border:8px solid ' + warnaBar(h.total / 100) + ';text-align:center;box-sizing:border-box;padding-top:18px"><div style="font-size:22pt;font-weight:bold;line-height:1">' + h.total + '</div><div style="font-size:8pt;color:#78716C">dari 100</div></div></td>' +
+      '<td style="vertical-align:middle"><span style="display:inline-block;font-size:8.5pt;font-weight:bold;padding:3px 8px;border-radius:10px;background:' + h.warna[0] + ';color:' + h.warna[1] + '">' + h.level + '</span><div style="font-size:14pt;font-weight:bold;margin:4px 0">' + esc(h.judul) + '</div><div style="font-size:10pt;color:#44403C">' + esc(h.ringkas) + '</div></td></tr></table>';
+    if (t.lampu.id) { var w = WL[t.lampu.id], L = LAMPU[t.lampu.id]; o += '<div data-pb="1" style="margin-top:10px;background:' + w[0] + ';color:' + w[2] + ';border-left:6px solid ' + w[1] + ';border-radius:8px;padding:10px 14px"><div style="font-weight:bold;font-size:12pt">Lampu rapor: ' + L.nama + ' · ' + L.judul + '</div><div style="font-size:9.5pt">Langkahmu: ' + esc(L.langkah) + '</div><ul style="margin:4px 0 0;padding-left:16px;font-size:9.5pt">' + t.lampu.alasan.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>'; }
+    o += blok('Kesimpulan', kesimpulan(d, h).map(function (k) { return '<p style="margin:0 0 5px;font-size:10pt">' + k + '</p>'; }).join(''));
+    o += blok('Tabel rapor 30 hari', tabelH(['Indikator utama', 'Catatan hasil 30 hari', 'Evaluasi &amp; langkah bulan ke-2'], barisRapor(d, t)));
+    var mx = Math.max.apply(null, t.harianM.concat([1]));
+    o += blok('Omzet per minggu', '<table style="width:100%;border-collapse:collapse">' + t.harianM.map(function (x, i) { return '<tr data-pb="1"><td style="' + td + 'width:16%;font-weight:bold">Minggu ' + (i + 1) + '</td><td style="' + td + '"><div style="height:10px;border-radius:5px;background:' + AKSEN[i + 1][0] + ';width:' + Math.max(2, Math.round(x / mx * 100)) + '%"></div></td><td style="' + td + 'width:26%;text-align:right">' + rupiah(t.om[i]) + ' · ' + rupiah(x) + '/hari</td><td style="' + td + 'width:18%;text-align:right">' + (t.pb[i] ? angka(t.pb[i]) + ' pembeli' : '-') + '</td></tr>'; }).join('') + '</table>');
+    o += blok('Laba bersih riil', tabel([['Total uang masuk', rupiah(t.omzet)], ['Total belanja bahan &amp; kemasan', rupiah(t.belanja)], ['Sisa stok layak', rupiah(t.sisa)], ['Bahan terpakai', '−' + rupiah(t.terpakai)], ['Biaya operasional', '−' + rupiah(t.ops)], ['Laba sebelum upah', rupiah(t.sebelumUpah)], ['Nilai upah pemilik', '−' + rupiah(t.upah)], ['<b>Laba bersih riil</b>', '<b>' + rupiah(t.laba) + '</b>'], ['Alokasi', t.alSum ? t.al.join(' / ') + '%' + (t.laba > 0 ? ': ' + rupiah(t.alRp[0]) + ' diputar · ' + rupiah(t.alRp[1]) + ' cadangan · ' + rupiah(t.alRp[2]) + ' apresiasi' : '') : '-']]));
+    o += blok('Skor &amp; umpan balik per lembar', h.areas.map(function (a) { var q = a.skor / a.maks; return '<div data-pb="1" style="border:1px solid #E7E5DF;border-left:4px solid ' + warnaBar(q) + ';border-radius:6px;padding:6px 10px;margin-bottom:5px"><div style="font-weight:bold;font-size:10pt">' + a.judul + ' <span style="font-weight:normal;color:' + warnaBar(q) + '">· ' + labelTag(q) + ' (' + a.skor + '/' + a.maks + ')</span></div><div style="font-size:9.5pt;color:#44403C">' + esc(a.pesan) + '</div></div>'; }).join(''));
+    o += blok('Tiga langkah prioritas awal bulan kedua', '<ol style="margin:0;padding-left:18px;font-size:10pt">' + h.langkah.map(function (l) { return '<li style="margin:2px 0">' + esc(l) + '</li>'; }).join('') + '</ol>');
+    o += blok('Lembar 1 · Kesiapan H-1', tabel([['Peran · jenis usaha', v(PERAN[d.peran]) + ' · ' + v(JENIS[d.jenis])], ['Harga jual', num(d.harga) ? rupiah(num(d.harga)) + ' per ' + st : '-'], ['Jam melayani', v(d.jam_layanan)], ['Jumlah varian awal', v(d.jml_varian)], ['Modal kasir', num(d.modal_kasir) ? rupiah(num(d.modal_kasir)) + ((d.kasir_pisah || []).length ? ' (dompet terpisah)' : '') : '-']].concat(KESIAPAN.map(function (k, i) { return [esc(k), d['k' + i] === 'sudah' ? '<b style="color:#16A34A">Sudah</b>' : '<b style="color:#E11D48">Belum</b>']; })).concat([['Komposisi / cara kerja', v(d.contekan)], ['Cara simpan · daya tahan', v(d.cara_simpan) + ' · ' + v(d.daya_tahan)], ['Batasan jujur', v(d.batasan)]])));
+    var cp = cekPesan(d);
+    o += blok('Lembar 2 · Minggu 1', tabel([['Pesan penawaran', v(d.pesan)], ['Cek pesan 5 poin', CEK.map(function (x, i) { return (cp[i] ? '✓ ' : '○ ') + x; }).join('<br>')], ['Kenalan dihubungi', v(d.kenalan)], ['Omzet · belanja · pembeli', rupiah(t.om[0]) + ' · ' + rupiah(t.bl[0]) + ' · ' + (t.pb[0] ? angka(t.pb[0]) + ' pembeli' : '-')], ['Jam ramai', v(d.jam_ramai)], ['Titik macet', v(d.titik_macet)], ['Pertanyaan tersering', v(d.tanya_sering)], ['Perbaikan Minggu 2', v(d.perbaikan1) + '<br>' + v(d.perbaikan2)]]));
+    o += blok('Lembar 3 · Minggu 2', tabel([['Standar baku', v(d.standar)], ['Laba kira-kira → riil per ' + st, t.labaKira ? rupiah(t.labaKira) + ' → <b>' + rupiah(t.labaRiilUnit) + '</b>' : '-'], ['Biaya kecil per ' + st, 'plastik ' + rupiah(num(d.bk_plastik)) + ' · stiker ' + rupiah(num(d.bk_stiker)) + ' · gas/listrik ' + rupiah(num(d.bk_gas)) + ' · susut ' + rupiah(num(d.bk_susut)) + ' · lain ' + rupiah(num(d.bk_lain))], ['Kebocoran per bulan', t.bocorBulan ? rupiah(t.bocorBulan) : '-'], ['Paket hemat', t.bdIsi && t.bdHarga ? v(d.bd_nama) + ': ' + angka(t.bdIsi) + ' ' + st + ' = ' + rupiah(t.bdHarga) + ' (potongan ' + persen(t.bdPct) + ')' : '-'], ['Omzet · belanja · pembeli', rupiah(t.om[1]) + ' · ' + rupiah(t.bl[1]) + ' · ' + (t.pb[1] ? angka(t.pb[1]) + ' pembeli' : '-')], ['Paling laris · paling lambat', v(d.laris) + ' · ' + v(d.lambat)], ['Follow-up · energi', v(d.followup) + ' orang · ' + (d.energi2 ? d.energi2 + '/5' : '-')]]));
+    o += blok('Lembar 4 · Minggu 3', tabel([['Repeat order', t.tp ? '<b>' + persen(t.rep) + '</b> (' + angka(t.ru) + ' dari ' + angka(t.tp) + ' orang)' : '-'], ['Kesamaan pembeli loyal', v(d.kesamaan)], ['Pertanyaan ragu &amp; jawaban', v(d.ragu)], ['Jam keputusan · jam unggah', v(d.jam_putus) + ' · ' + v(d.jam_unggah)], ['Kapasitas · kuota per kloter', t.kap ? angka(t.kap) + '/jam · ' + angka(t.kuota) + ' ' + st + ' × ' + angka(t.klJml) + ' kloter' : '-'], ['Apresiasi pelanggan', v(d.apresiasi)], ['Pemasok cadangan', d.pemasok === 'ya' ? 'Sudah' : d.pemasok === 'belum' ? 'Belum' : '-'], ['Omzet · belanja · pembeli', rupiah(t.om[2]) + ' · ' + rupiah(t.bl[2]) + ' · ' + (t.pb[2] ? angka(t.pb[2]) + ' pembeli' : '-')]]));
+    o += blok('Lembar 5 · Minggu 4', tabel([['Omzet · belanja · pembeli', rupiah(t.om[3]) + ' · ' + rupiah(t.bl[3]) + ' · ' + (t.pb[3] ? angka(t.pb[3]) + ' pembeli' : '-')], ['Yang dipangkas', v(d.pangkas)], ['Perbaikan bulan kedua', ['pb2_1', 'pb2_2', 'pb2_3'].filter(function (k) { return len(d[k]); }).map(function (k, i) { return (i + 1) + '. ' + esc(d[k]); }).join('<br>') || '-'], ['Terjual · hari jualan', angka(t.unit) + ' ' + st + ' · ' + angka(t.hari) + ' hari'], ['Target bulan kedua', t.rata ? angka(t.target, 1) + ' ' + st + '/hari' + (num(d.target_repeat) ? ', repeat order ' + num(d.target_repeat) + '%' : '') : '-'], ['Testimoni terkumpul', v(d.testimoni)], ['Pelajaran 30 hari', v(d.pelajaran)]]));
+    o += blok('Lembar 6 · Rapor', tabel([['Lampu pilihanku', d.lampu_pilih ? LAMPU[d.lampu_pilih].nama : '-'], ['Alasan', v(d.alasan_lampu)], ['Kendala terbesar', v(d.kendala)], ['Energi akhir bulan', d.energi ? d.energi + '/5' : '-'], ['Target utama bulan kedua', v(d.target_utama)], ['Komitmen 3 perbaikan + 1 target', (d.komitmen || []).length ? '✔ Disetujui' : '☐ Belum']]));
+    o += '<div data-pb="1" style="margin-top:14px;background:#0A1B52;color:#FFFFFF;border-radius:10px;padding:12px 16px;page-break-inside:avoid"><div style="color:#FFD23F;font-weight:bold;font-size:9pt;letter-spacing:1px">LANJUTKAN BISNISMU DARI 0 SEKARANG</div><div style="font-size:12pt;font-weight:bold;margin:2px 0">Upgrade Paket Pro ke Lengkap: Rp50rb</div><div style="font-size:9.5pt;color:#CBD5E1">Asisten AI Bisnis di Telegram · 10 template konten Canva · pendampingan WhatsApp 1 bulan. Lihat di beneranbenerin.id/beneran-bisnis/paket.html</div></div>';
+    o += '<div style="margin-top:10px;font-size:8pt;color:#78716C">Skor dan lampu rapor adalah alat bantu membaca berdasarkan jawabanmu, bukan vonis atau jaminan keberhasilan usaha. Patokan lampu bukan aturan baku; usaha dengan siklus beli panjang wajar punya repeat order lebih rendah di bulan pertama.</div></div>';
+    return o;
+  }
+  $('btn-pdf').addEventListener('click', function () {
+    var d = dataTerakhir || ambilData(), h = hasilTerakhir || nilai(d);
+    var html = laporanHTML(d, h);
+    var namaFile = 'Laporan-30-Hari' + (d.produk ? '-' + d.produk.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') : '') + '.pdf';
+    var btn = $('btn-pdf'); $('pdf-error').textContent = '';
+    if (window.html2pdf) {
+      btn.disabled = true; btn.textContent = 'Menyiapkan PDF...';
+      var posisi = window.scrollY, kanvas = null; window.scrollTo(0, 0);
+      var selesai = function () { btn.disabled = false; btn.textContent = 'Unduh Laporan 30 Hari (PDF)'; window.scrollTo(0, posisi); };
+      window.html2pdf().set({ margin: [12, 10, 14, 10], filename: namaFile, image: { type: 'jpeg', quality: 0.95 }, html2canvas: { scale: 2, useCORS: true, scrollX: 0, scrollY: 0 }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }, pagebreak: { mode: ['css'], avoid: ['li', 'tr', 'div[data-pb]'] } })
+        .from(html).toPdf()
+        .get('canvas').then(function (c) { kanvas = c; })
+        .get('pdf').then(function (pdf) { buangHalamanKosong(pdf, kanvas, (297 - 12 - 14) / (210 - 10 - 10)); nomorHalaman(pdf); })
+        .save()
+        .then(selesai, function () { selesai(); cetakCadangan(html); });
+    } else cetakCadangan(html);
+  });
+  function nomorHalaman(pdf) {
+    try { var n = pdf.internal.getNumberOfPages(); for (var i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(150); pdf.text('beneranbisnis.id · Laporan 30 Hari · Halaman ' + i + ' dari ' + n, 105, 290, { align: 'center' }); } } catch (e) {}
+  }
+  function buangHalamanKosong(pdf, canvas, rasio) {
+    try {
+      var n = pdf.internal.getNumberOfPages(); if (n < 2 || !canvas) return;
+      var tinggi = Math.floor(canvas.width * rasio), awalY = tinggi * (n - 1), sisa = canvas.height - awalY;
+      if (sisa <= 0) { pdf.deletePage(n); return; }
+      var data = canvas.getContext('2d').getImageData(0, awalY, canvas.width, sisa).data;
+      for (var i = 0; i < data.length; i += 16) { if (data[i] < 245 || data[i + 1] < 245 || data[i + 2] < 245) return; }
+      pdf.deletePage(n);
+    } catch (e) {}
+  }
+  function cetakCadangan(html) {
+    var w = window.open('', '_blank');
+    if (!w) { $('pdf-error').textContent = 'PDF belum bisa dibuat. Izinkan pop-up untuk situs ini lalu coba lagi.'; return; }
+    w.document.write('<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Laporan 30 Hari</title><style>@page{size:A4;margin:12mm}body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style></head><body>' + html + '<script>window.onload=function(){window.print();}<\/script></body></html>');
+    w.document.close();
+  }
+
+  /* ---------- mulai ---------- */
+  var awal = muatLS(KUNCI);
+  if (awal) { isiForm(awal); langkah = awal.langkah || 1; }
+  var dariHash = idKeLangkah(location.hash);
+  if (location.hash === '#hasil' && awal) { bukaLangkah(langkah, true); tampilHasil(); }
+  else bukaLangkah(dariHash || langkah, !dariHash);
+})();
+</script>
+</body>
+</html>
