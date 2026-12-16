@@ -14,7 +14,7 @@ Website statis brand induk **beneranbenerin**: *Bangun yang beneran, benerin yan
 `https://beneranbenerin.id/beneran-bisnis/<nama-file>.html`, mis. `lembar-kerja-615da2f4.html`. Halaman lembar kerja diberi `noindex` dan tidak ditautkan dari halaman lain.
 
 ## Domain
-Belum memakai domain sendiri. Untuk memakai `beneranbenerin.id`: atur DNS domain (A record ke GitHub Pages atau CNAME untuk subdomain), lalu isi Settings → Pages → Custom domain dan tambahkan file `CNAME`. Selama itu situs tetap bisa dibuka di alamat github.io.
+Memakai domain `beneranbenerin.id` (file `CNAME`, 16 Des 2026). DNS di DNSCloud.ID: 4 A record @ ke IP GitHub Pages (proxy mati), CNAME www ke bintangningwang.github.io, TXT verifikasi `_github-pages-challenge-bintangningwang` (jangan dihapus).
 
 ## Online gratis dengan GitHub Pages
 Settings → Pages → Source: *Deploy from a branch* → Branch `main`, folder `/ (root)` → Save.
