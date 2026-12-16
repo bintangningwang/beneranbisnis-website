@@ -17,6 +17,10 @@
 <style>
 body{margin:0;background:#F6F8FF}
 a{color:#013FF4}a:hover{color:#0032C4}
+.gal-th{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 11px 'Plus Jakarta Sans',sans-serif;color:#4A5578}
+.gal-th img{width:76px;height:107px;object-fit:cover;object-position:top;border-radius:10px;border:2px solid #DCE4FA;background:#fff;display:block}
+.gal-th[aria-current="true"] img{border-color:#013FF4}.gal-th[aria-current="true"]{color:#013FF4}
+.gal-th:focus-visible img{outline:3px solid #FFD23F;outline-offset:2px}
 </style>
 <style>@media (max-width:640px){h1{font-size:34px!important;letter-spacing:-0.5px!important}h2{font-size:26px!important}}</style>
 <link rel="icon" type="image/png" href="favicon.png">
@@ -57,16 +61,9 @@ a[style*="min-height"]:hover{transform:translateY(-2px);box-shadow:0 8px 18px rg
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 24px 24px 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<div style="aspect-ratio: 3 / 4; background: #0A1B52; border-radius: 20px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
-<span style="font-size: 14px; color: #8A93AD; text-align: center">beneranbenerin.id</span>
-<span style="font-size: 64px; font-weight: 800; color: #FFFFFF; line-height: 1; letter-spacing: -1px; text-align: center">MULAI DARI <span style="color: #FFD23F">NOL</span></span>
-<span style="font-size: 15px; color: #C9D4F5; text-align: center; line-height: 1.5">Panduan realistis membangun bisnis tanpa bakar uang</span>
-</div>
-<div style="display: flex; gap: 10px">
-<div style="width: 76px; height: 100px; border-radius: 10px; background: #0A1B52; border: 2px solid #013FF4"></div>
-<div style="width: 76px; height: 100px; border-radius: 10px; background: #DCE4FA; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #4A5578; text-align: center">Daftar isi</div>
-<div style="width: 76px; height: 100px; border-radius: 10px; background: #DCE4FA; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #4A5578; text-align: center">Contoh halaman</div>
-</div>
+<a id="gal-link" href="../assets/produk/mulai-dari-nol-sampul.jpg" target="_blank" rel="noopener" title="Buka gambar ukuran penuh" style="display: block; border-radius: 20px; overflow: hidden; background: #FFFFFF; box-shadow: 0 18px 40px rgba(10,27,82,.14); line-height: 0"><img id="gal-main" src="../assets/produk/mulai-dari-nol-sampul.jpg" alt="Sampul ebook Mulai dari Nol" width="840" height="1192" style="width: 100%; height: auto; display: block"></a>
+<div style="display: flex; gap: 10px; flex-wrap: wrap"><button type="button" class="gal-th" data-src="../assets/produk/mulai-dari-nol-sampul.jpg" data-alt="Sampul ebook Mulai dari Nol" aria-label="Tampilkan sampul" aria-current="true"><img src="../assets/produk/mulai-dari-nol-sampul.jpg" alt="" width="76" height="107" loading="lazy"><span>Sampul</span></button><button type="button" class="gal-th" data-src="../assets/produk/mulai-dari-nol-daftar-isi.jpg" data-alt="Daftar isi ebook Mulai dari Nol" aria-label="Tampilkan daftar isi"><img src="../assets/produk/mulai-dari-nol-daftar-isi.jpg" alt="" width="76" height="107" loading="lazy"><span>Daftar isi</span></button><button type="button" class="gal-th" data-src="../assets/produk/mulai-dari-nol-contoh.jpg" data-alt="Contoh halaman ebook Mulai dari Nol" aria-label="Tampilkan contoh halaman"><img src="../assets/produk/mulai-dari-nol-contoh.jpg" alt="" width="76" height="107" loading="lazy"><span>Contoh halaman</span></button></div>
+<p style="margin: 0; font-size: 13px; color: #4A5578">Klik gambar untuk melihat ukuran penuh.</p>
 </div>
 
 <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
@@ -141,5 +138,10 @@ a[style*="min-height"]:hover{transform:translateY(-2px);box-shadow:0 8px 18px rg
 
 </div>
 
+<script>
+document.querySelectorAll('.gal-th').forEach(function(b){b.addEventListener('click',function(){
+var m=document.getElementById('gal-main'),l=document.getElementById('gal-link');m.src=b.dataset.src;m.alt=b.dataset.alt;l.href=b.dataset.src;
+document.querySelectorAll('.gal-th').forEach(function(x){x.removeAttribute('aria-current')});b.setAttribute('aria-current','true');});});
+</script>
 </body>
 </html>
