@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SOP Generator - SOP Beneran Bisnis | beneranbisnis.id</title>
+<title>SOP Generator - SOP Beneran Bisnis | Beneran Bisnis</title>
 <meta name="description" content="SOP Generator khusus pembeli ebook SOP Beneran Bisnis">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="favicon.png">
@@ -218,8 +218,8 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-sh
 <div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; color: #FFFFFF; font-size: 15px">Ikuti kami</span><a href="https://www.instagram.com/kitabeneranbenerin/" target="_blank" rel="noopener" style="color: #D9E3FF; text-decoration: none; font-size: 15px">Instagram: @kitabeneranbenerin</a><a href="https://www.facebook.com/beneranbenerin" target="_blank" rel="noopener" style="color: #D9E3FF; text-decoration: none; font-size: 15px">Facebook: beneranbenerin</a><a href="mailto:halo@beneranbenerin.id" style="color: #D9E3FF; text-decoration: none; font-size: 15px">Email: halo@beneranbenerin.id</a><a href="https://wa.me/6281328111511" target="_blank" rel="noopener" style="color: #D9E3FF; text-decoration: none; font-size: 15px">WhatsApp: 0813-2811-1511</a></div>
 </div>
 <div style="border-top: 1px solid #2A4391; padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #94A3B8">
-<span>© 2026 beneranbisnis.id, bagian dari <a href="../" style="color: #FFD23F; font-weight: 700; text-decoration: none">beneranbenerin</a>. Pembayaran diproses melalui Lynk.id.</span>
-<span>Kebijakan Privasi · Syarat &amp; Ketentuan</span>
+<span>© 2026 Beneran Bisnis, bagian dari <a href="../" style="color: #FFD23F; font-weight: 700; text-decoration: none">beneranbenerin</a>. Pembayaran diproses melalui Lynk.id.</span>
+<span><a href="../kebijakan-privasi/">Kebijakan Privasi</a> · <a href="../syarat-ketentuan/">Syarat &amp; Ketentuan</a></span>
 </div>
 </div>
 </footer>
@@ -462,7 +462,7 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-sh
       '<div style="' + lbl + 'margin-bottom:6px">Langkah-langkahnya</div>' +
       (isi.length ? '<table style="width:100%;border-collapse:collapse">' + isi.map(function (x, i) { var z = opt.pdf ? 32 : 22; return '<tr style="page-break-inside:avoid"><td style="width:' + (z + 10) + 'px;vertical-align:top;padding:0 0 ' + (opt.pdf ? '14px' : '8px') + ' 0"><div style="width:' + z + 'px;height:' + z + 'px;line-height:' + z + 'px;text-align:center;border-radius:6px;background:#FFD23F;color:#0A1B52;font-weight:800;font-size:' + (opt.pdf ? '14pt' : '12px') + '">' + (i + 1) + '</div></td><td style="vertical-align:top;font-size:' + (opt.pdf ? '14.5pt' : '14px') + ';line-height:1.5;padding:' + (opt.pdf ? '3px' : '1px') + ' 0 ' + (opt.pdf ? '14px' : '8px') + ' 0">' + esc(x.replace(/\.\.\./g, '…')) + '</td></tr>'; }).join('') + '</table>' : '<div style="color:#A8A29E;font-size:13px">Belum ada langkah.</div>') +
       '<div style="background:#F0FDF4;border-radius:8px;padding:9px 12px;margin-top:' + (opt.pdf ? '18px' : '10px') + ';font-size:' + (opt.pdf ? '12.5pt' : '13px') + ';color:#14532D;line-height:1.5"><b style="color:#15803D">✓ Tandanya udah beres:</b> ' + (esc(d.beres) || '-') + '</div>' +
-      '<div style="display:flex;justify-content:space-between;gap:10px;margin-top:' + (opt.pdf ? '20px' : '12px') + ';font-size:' + (opt.pdf ? '10pt' : '11px') + ';color:#78716C;flex-wrap:wrap"><span>Dicek ulang paling lambat: <b style="color:#0A1B52">' + cekTgl + '</b></span><span>Dibuat dengan SOP Generator · beneranbisnis.id</span></div>' +
+      '<div style="display:flex;justify-content:space-between;gap:10px;margin-top:' + (opt.pdf ? '20px' : '12px') + ';font-size:' + (opt.pdf ? '10pt' : '11px') + ';color:#78716C;flex-wrap:wrap"><span>Dicek ulang paling lambat: <b style="color:#0A1B52">' + cekTgl + '</b></span><span>Dibuat dengan SOP Generator · beneranbenerin.id</span></div>' +
     '</div>';
   }
   function renderPreview() { $('preview').innerHTML = kartuHTML(st.draf); }
@@ -568,7 +568,7 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:#013FF4;box-sh
     } else cetakCadangan(html, nama);
   }
   function nomorHalaman(pdf) {
-    try { var n = pdf.internal.getNumberOfPages(); if (n < 2) return; for (var i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(150); pdf.text('beneranbisnis.id · Buku SOP · Halaman ' + i + ' dari ' + n, 105, 290, { align: 'center' }); } } catch (e) {}
+    try { var n = pdf.internal.getNumberOfPages(); if (n < 2) return; for (var i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFontSize(8); pdf.setTextColor(150); pdf.text('beneranbenerin.id · Buku SOP · Halaman ' + i + ' dari ' + n, 105, 290, { align: 'center' }); } } catch (e) {}
   }
   function cetakCadangan(html, nama) {
     var w = window.open('', '_blank');

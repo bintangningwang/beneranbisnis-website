@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cek Kesehatan Bisnis FnB | Benerin Bisnis</title>
 <meta name="description" content="Cek kesehatan bisnis FnB-mu dalam ±4 menit: 20 pertanyaan, skor 10 area, dan 3 bagian yang paling bocor. Gratis.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="beneranbenerin">
+<meta property="og:url" content="https://beneranbenerin.id/benerin-bisnis/cek-kesehatan/">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Cek Kesehatan Bisnis FnB, gratis ±4 menit">
 <meta property="og:description" content="20 pertanyaan, skor 10 area, dan 3 bagian usahamu yang paling bocor.">
 <meta property="og:image" content="https://beneranbenerin.id/assets/pratinjau-benerinbisnis.png">
@@ -128,6 +132,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
 </style>
 </head>
 <body>
+<div class="strip-induk"><div class="wrap"><a class="kembali-induk" href="../../">← Kembali ke beneranbenerin.id</a><span>Mau mulai bisnis dari nol? <a href="../../beneran-bisnis/">Ke Beneran Bisnis →</a></span></div></div>
 <header class="atas">
 <div class="wrap">
 <a class="logo" href="../" aria-label="Benerin Bisnis"><img src="../../assets/logo-benerinbisnis.png" alt="benerin bisnis" width="99" height="48"></a>
@@ -256,7 +261,7 @@ function render(mundur){
         <button class="btn btn-biru" id="mulai">${ada?'Lanjutkan':'Mulai cek'}</button>
         ${ada?'<button class="btn btn-garis" id="ulang">Mulai dari awal</button>':''}
       </div>
-      <p class="catat-privasi">Jawabanmu tersimpan di perangkat ini supaya bisa dilanjutkan kalau terputus. ${ALAMAT_DATA?'Data baru dikirim ke tim kami kalau kamu menyetujuinya di akhir.':'Tidak ada data yang dikirim ke mana pun kecuali kamu sendiri yang mengirimkannya lewat WhatsApp.'}</p>
+      <p class="catat-privasi">Jawabanmu tersimpan di perangkat ini supaya bisa dilanjutkan kalau terputus. ${ALAMAT_DATA?'Data baru dikirim ke tim kami kalau kamu menyetujuinya di akhir.':'Tidak ada data yang dikirim ke mana pun kecuali kamu sendiri yang mengirimkannya lewat WhatsApp.'} <a href="../../kebijakan-privasi/">Kebijakan Privasi</a></p>
     </section>`;
   }else if(L.jenis==='jeda'){
     const m=MODUL[L.mi];
@@ -298,7 +303,7 @@ function render(mundur){
         <label>Apa yang paling bikin kamu capek sekarang?<textarea name="capek" rows="3" placeholder="Ceritakan singkat saja">${esc(p.capek)}</textarea></label>
         ${ALAMAT_DATA?`<label>Nomor WhatsApp <small>Diisi kalau kamu ingin dihubungi tim kami</small><input name="wa" inputmode="tel" autocomplete="tel" value="${esc(p.wa)}" placeholder="08xx"></label>
         <div class="kotak-izin">
-          <p><b>Data yang kamu isi</b> (nama, nama usaha, kota, nomor WhatsApp, jawaban kuis) dipakai tim Benerin Bisnis untuk menghitung hasil Cek Kesehatan Bisnis, menghubungimu lewat WhatsApp untuk membahas hasilnya, dan memperbaiki layanan kami dalam bentuk data gabungan tanpa nama. Data tidak dijual dan tidak dibagikan ke pihak lain tanpa izinmu, disimpan paling lama 12 bulan lalu dihapus. Kamu bisa minta lihat, ubah, atau hapus data, atau menarik persetujuan kapan saja; kami hentikan pemakaiannya paling lambat 3×24 jam.</p>
+          <p><b>Data yang kamu isi</b> (nama, nama usaha, kota, nomor WhatsApp, jawaban kuis) dipakai tim Benerin Bisnis untuk menghitung hasil Cek Kesehatan Bisnis, menghubungimu lewat WhatsApp untuk membahas hasilnya, dan memperbaiki layanan kami dalam bentuk data gabungan tanpa nama. Data tidak dijual dan tidak dibagikan ke pihak lain tanpa izinmu, disimpan paling lama 12 bulan lalu dihapus. Kamu bisa minta lihat, ubah, atau hapus data, atau menarik persetujuan kapan saja; kami hentikan pemakaiannya paling lambat 3×24 jam. <a href="../../kebijakan-privasi/" target="_blank">Baca Kebijakan Privasi</a>.</p>
           <label><input type="checkbox" name="izin_hubungi"${iz.hubungi?' checked':''}>Saya setuju data saya diproses untuk menghitung hasil kuis dan dihubungi tim Benerin Bisnis lewat WhatsApp terkait hasil ini.</label>
           <label><input type="checkbox" name="izin_info"${iz.info?' checked':''}>Saya bersedia menerima info program Benerin Bisnis. (opsional)</label>
           <p style="font-size:13px">Tanpa centang, hasil kuis tetap ditampilkan. Kami hanya tidak menghubungimu.</p>

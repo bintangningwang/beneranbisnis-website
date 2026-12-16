@@ -46,6 +46,9 @@ img{max-width:100%}
 .strip-induk{background:var(--navy);color:var(--tint2);font-size:13px}
 .strip-induk .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
 .strip-induk a{color:var(--kuning);font-weight:700;text-decoration:none}
+.strip-induk .wrap{align-items:center}
+.strip-induk a.kembali-induk{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border-radius:999px;background:var(--kuning);color:var(--navy);font-weight:800}
+.strip-induk a.kembali-induk:hover{background:#fff;color:var(--navy)}
 
 /* kartu umum */
 .grid{display:grid;gap:20px}
